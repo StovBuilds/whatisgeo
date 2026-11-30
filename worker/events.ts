@@ -51,6 +51,11 @@ const AI_REFERRER: Array<[RegExp, string]> = [
   [/(gemini|bard)\.google\.com/i, 'Gemini'], [/copilot\.microsoft\.com/i, 'Copilot'], [/chat\.mistral\.ai/i, 'Mistral'],
   [/grok\.com|x\.ai/i, 'Grok'], [/you\.com/i, 'You.com'], [/poe\.com/i, 'Poe'],
 ];
+// Every AI-assistant referral, uncapped (Jack, 30 Nov 2026: "no limits on the AI referrals anywhere").
+// The SQL pre-filters on the assistants' domains so the scan stays small with no LIMIT; assistantFor() still decides.
+const AI_REF_SQL = ['chatgpt.com', 'chat.openai.com', 'perplexity.ai', 'claude.ai', 'gemini.google.com', 'bard.google.com',
+  'copilot.microsoft.com', 'copilot.cloud.microsoft', 'chat.mistral.ai', 'grok.com', 'x.ai', 'you.com', 'poe.com']
+  .map((d) => `referrer LIKE '%${d}%' OR utm_source LIKE '%${d}%'`).join(' OR ');
 function assistantFor(referrer: string, utm: string): string | null {
   for (const [re, name] of AI_REFERRER) if (re.test(referrer) || re.test(utm)) return name;
   return null;
@@ -114,14 +119,14 @@ export async function exportData(request: Request, env: EventsEnv): Promise<Resp
     q(`SELECT json_extract(props,'$.host') AS host, json_extract(props,'$.url') AS url, COUNT(*) AS clicks FROM site_events WHERE ts>=?1 AND ts<?2 AND type='outbound_click' GROUP BY host, url ORDER BY clicks DESC LIMIT 50`, since, until),
     q(`SELECT json_extract(props,'$.depth') AS depth, COUNT(*) AS count FROM site_events WHERE ts>=?1 AND ts<?2 AND type='scroll' GROUP BY depth ORDER BY depth`, since, until),
     q(`SELECT COUNT(*) AS n, AVG(json_extract(props,'$.seconds')) AS avg_seconds, AVG(json_extract(props,'$.max_depth')) AS avg_max_depth FROM site_events WHERE ts>=?1 AND ts<?2 AND type='page_leave'`, since, until),
-    q<{ ts: string; path: string; referrer: string; utm_source: string }>(`SELECT ts, path, referrer, utm_source FROM site_events WHERE ts>=?1 AND ts<?2 AND type='pageview' AND (referrer<>'' OR utm_source<>'') ORDER BY ts DESC LIMIT 500`, since, until),
+    q<{ ts: string; path: string; referrer: string; utm_source: string }>(`SELECT ts, path, referrer, utm_source FROM site_events WHERE ts>=?1 AND ts<?2 AND type='pageview' AND (${AI_REF_SQL}) ORDER BY ts DESC`, since, until),
     q(`SELECT json_extract(props,'$.outcome') AS outcome, COUNT(*) AS count FROM site_events WHERE ts>=?1 AND ts<?2 AND type='signup' GROUP BY outcome ORDER BY count DESC`, since, until),
     q(`SELECT json_extract(props,'$.id') AS id, COUNT(*) AS clicks, COUNT(DISTINCT session_id) AS sessions FROM site_events WHERE ts>=?1 AND ts<?2 AND type='cta_click' GROUP BY id ORDER BY clicks DESC LIMIT 30`, since, until),
     q(`SELECT COUNT(*) AS n FROM (${ENGAGED})`, since, until),
     q<{ date: string; engaged_sessions: number }>(`SELECT date, COUNT(*) AS engaged_sessions FROM (${ENGAGED}) GROUP BY date ORDER BY date`, since, until),
   ]);
   const hourly = win.hourly ? (await q<{ h: string; pageviews: number; sessions: number }>(`SELECT substr(ts,1,13) AS h, SUM(type='pageview') AS pageviews, COUNT(DISTINCT CASE WHEN session_id<>'' THEN session_id END) AS sessions FROM site_events WHERE ts>=?1 AND ts<?2 GROUP BY h ORDER BY h`, since, until)).map(r => ({ hour: `${r.h}:00:00Z`, pageviews: Number(r.pageviews ?? 0), sessions: Number(r.sessions ?? 0) })) : null;
-  const ai_referrals = aiRefs.map(r => ({ assistant: assistantFor(r.referrer, r.utm_source), ts: r.ts, path: r.path, referrer: r.referrer, utm_source: r.utm_source })).filter(r => r.assistant).slice(0, 200);
+  const ai_referrals = aiRefs.map(r => ({ assistant: assistantFor(r.referrer, r.utm_source), ts: r.ts, path: r.path, referrer: r.referrer, utm_source: r.utm_source })).filter(r => r.assistant);
   const t = totals[0] ?? {};
   const engagedByDate = new Map(engagedDaily.map(r => [r.date, Number(r.engaged_sessions ?? 0)]));
   const analytics = {
