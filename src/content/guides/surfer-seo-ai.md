@@ -2,26 +2,26 @@
 # scriptgrain: generation 98a66d00-886f-4273-bb0e-44f8fd2bb4f5, voice match 0.81 (2026-10-26), then Claude edit + fact-check (page-pipeline item 1123)
 title: "Surfer SEO AI: what its AI features do, what they cost, and what to check before you pay"
 seoTitle: "Surfer SEO AI: features, pricing and what to check"
-summary: "Yes: Surfer is a paid content tool with AI writing and scoring, plus an AI Tracker for brand mentions in AI answers. Plans start at $49 a month billed yearly (checked 25 October 2026), with a 7-day trial."
+summary: "Yes: Surfer is a paid content tool with AI writing and scoring, plus an AI Tracker for brand mentions in AI answers. Plans start at $49 a month billed yearly (checked 30 November 2026), with a 7-day trial."
 category: "choosing"
 ours:
   - product: "visibilitytoai"
     why: "If you want a second, separate read on whether ChatGPT, Claude, Gemini and Perplexity name and cite your company for buyers' questions, this measures it."
 related: ["surfer-seo-ai-content-detector","surfer-seo-free-ai-humanizer","is-ai-content-good-for-seo","ai-search-optimization-tool-data-accuracy","se-ranking-ai-visibility-tracker"]
 sources:
-  - label: "Surfer: Pricing & Plans (vendor page, read 25 October 2026)"
+  - label: "Surfer: Pricing & Plans (vendor page, read 30 November 2026)"
     url: "https://surferseo.com/pricing/"
-  - label: "Surfer help centre: How does the Surfer trial work? (read 25 October 2026)"
+  - label: "Surfer help centre: How does the Surfer trial work? (read 30 November 2026)"
     url: "https://docs.surferseo.com/en/articles/12944181-how-does-the-surfer-trial-work"
-  - label: "Surfer help centre: Pricing FAQ (read 25 October 2026)"
+  - label: "Surfer help centre: Pricing FAQ (read 30 November 2026)"
     url: "https://docs.surferseo.com/en/articles/7545943-pricing-faq"
-  - label: "Surfer help centre: AI Search Analytics (read 25 October 2026)"
+  - label: "Surfer help centre: AI Search Analytics (read 30 November 2026)"
     url: "https://docs.surferseo.com/en/articles/12944184-ai-search-analytics"
-  - label: "Surfer help centre: Fair Usage Policy (read 25 October 2026)"
+  - label: "Surfer help centre: Fair Usage Policy (read 30 November 2026)"
     url: "https://docs.surferseo.com/en/articles/12944161-fair-usage-policy"
-  - label: "Surfer help centre: Content Score in the Editor Explained (read 25 October 2026)"
+  - label: "Surfer help centre: Content Score in the Editor Explained (read 30 November 2026)"
     url: "https://docs.surferseo.com/en/articles/5700365-content-score-in-the-editor-explained"
-  - label: "Surfer: AI Tracker (vendor page, read 25 October 2026)"
+  - label: "Surfer: AI Tracker (vendor page, read 30 November 2026)"
     url: "https://surferseo.com/ai-tracker/"
   - label: "Google Search Central Blog: Google Search's guidance about AI-generated content (February 2023)"
     url: "https://developers.google.com/search/blog/2023/02/google-search-and-ai-content"
@@ -37,20 +37,20 @@ faq:
   - q: "Is Surfer SEO an AI tool?"
     a: "Yes. Surfer's own pages list AI writing (Surfy), an AI-informed Content Score, an AI detector and humanizer, and an AI Tracker that monitors brand mentions in ChatGPT, Perplexity and Google's AI features. The writing tools and the tracker do different jobs, so judge them separately."
   - q: "Can I use Surfer SEO for free?"
-    a: "We found no free plan on Surfer's pricing page on 25 October 2026. New accounts get a 7-day trial with Pro access, but you have to enter card details, and Surfer charges you for the plan you chose unless you cancel before the trial ends."
+    a: "We found no free plan on Surfer's pricing page on 30 November 2026. New accounts get a 7-day trial with Pro access, but you have to enter card details, and Surfer charges you for the plan you chose unless you cancel before the trial ends."
   - q: "How much does Surfer SEO cost per month?"
-    a: "On 25 October 2026 Surfer's pricing page showed Discovery at $49, Standard at $99, Pro at $182 and Peace of Mind at $299 a month, billed yearly. The standalone AI Search Analytics plan was $82 a month billed yearly or $95 billed monthly. Monthly billing costs more, and UK and EU customers pay VAT on top."
+    a: "On 30 November 2026 Surfer's pricing page showed Discovery at $49, Standard at $99, Pro at $182 and Peace of Mind at $299 a month, billed yearly. The standalone AI Search Analytics plan was $82 a month billed yearly or $95 billed monthly. Monthly billing costs more, and UK and EU customers pay VAT on top."
   - q: "Is Surfer SEO legit, and does it work?"
     a: "It is a real product with published plans, a help centre and documented cancellation terms. Whether it works for you depends on your process, so test it on one real page during the trial and judge it on how accurate and useful its suggestions are."
   - q: "Does content written with Surfer AI rank, or get cited in ChatGPT?"
     a: "No tool can guarantee either. Google says appropriate use of AI is not against its guidelines, but you should fact-check AI content, and mass-producing pages with no added value counts as spam. For AI Overviews and AI Mode, Google says no special optimisation is required."
 published: 2026-10-26
-updated: 2026-11-10
+updated: 2026-11-30
 status: "published"
 ---
 Surfer sells two different kinds of AI product under one brand, so each needs its own verdict. The writing and scoring tools help you produce and tune pages. The AI Tracker reports how often AI assistants mention you. Neither can guarantee rankings or citations, and Google's own documentation explains why.
 
-Throughout this page we keep three kinds of claim apart: what Surfer says about its own product, what Google documents, and what independent research found. Prices and plan details come from Surfer's pricing page and help centre, read on 25 October 2026. Surfer shows prices in a currency chosen for the visitor: read from Europe on 10 November 2026, the page showed the same figures in euros.
+Throughout this page we keep three kinds of claim apart: what Surfer says about its own product, what Google documents, and what independent research found. Prices and plan details come from Surfer's pricing page and help centre, read on 30 November 2026. Surfer shows prices in a currency chosen for the visitor: read from Europe on 10 November 2026, the page showed the same figures in euros.
 
 ## Is Surfer SEO an AI tool?
 
@@ -87,7 +87,7 @@ So by Google's documented rules, it is fine to use Surfy to draft a page that yo
 
 ## What the AI visibility tracker does, and how to read its numbers
 
-Surfer says the AI Tracker shows "how Gemini, ChatGPT, Google AI Overviews, AI Mode, and Perplexity talk about your brand". You add the prompts you care about. The tool then reports mentions, a Visibility Score, share of voice against competitors, sentiment, and the sources the AI answers drew on.
+Surfer says it shows "how AI models like ChatGPT, Gemini, Perplexity, AI Overviews, and AI Mode talk about your brand". You add the prompts you care about. The tool then reports mentions, a Visibility Score, share of voice against competitors, sentiment, and the sources the AI answers drew on.
 
 Read its numbers with care. The points below are our advice; they are not from Surfer's documentation:
 
@@ -110,7 +110,7 @@ Google's position on its own AI features is simpler: "specific optimization isn'
 
 ## Can you use Surfer for free, and what does it cost?
 
-**Free:** We found no free plan on Surfer's pricing page on 25 October 2026. Surfer does offer a 7-day trial with Pro-level access. Its help centre explains the terms:
+**Free:** We found no free plan on Surfer's pricing page on 30 November 2026. Surfer does offer a 7-day trial with Pro-level access. Its help centre explains the terms:
 
 - You choose a plan and enter card details at checkout.
 - The trial "does not cancel automatically". If you don't cancel within 7 days, you are charged for the plan you chose.
@@ -119,7 +119,7 @@ Google's position on its own AI features is simpler: "specific optimization isn'
 
 The help centre also mentions a free AI Visibility Report.
 
-**Cost:** These are the prices shown on Surfer's pricing page on 25 October 2026, in US dollars per month, billed yearly:
+**Cost:** These are the prices shown on Surfer's pricing page on 30 November 2026, in US dollars per month, billed yearly:
 
 | Plan | Per month, billed yearly | What Surfer lists |
 |---|---|---|
