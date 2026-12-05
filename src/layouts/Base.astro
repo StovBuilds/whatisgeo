@@ -57,6 +57,7 @@ const wordmark = '<b>w</b>hat<b>i</b>s<b>g</b>eo<i>.</i>';
     <script is:inline>
       try { var t = localStorage.getItem('wig-theme'); document.documentElement.dataset.mode = t === 'light' ? 'light' : t === 'system' ? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : 'dark'; } catch (e) { }
     </script>
+    <script src="/ape-footer/v1.0.0/ape-footer.js" integrity="sha384-OM3dsD+icvXg1hHY4nsg0jl8/rONIaN4JKC0+O/r2YJLjtwLgVfvRzRMOtYMZ6gT" crossorigin="anonymous" defer></script>
   </head>
   <body>
     <a class="ds-button-secondary lf-skip" href="#main"><span class="ds-button-secondary__label">Skip to content</span></a>
@@ -85,6 +86,7 @@ const wordmark = '<b>w</b>hat<b>i</b>s<b>g</b>eo<i>.</i>';
     <slot />
     {suggest && <aside class="lf-suggest" aria-label="Suggestions"><div class="lf-suggest__in"><div data-suggest></div></div></aside>}
     {suggest && <script is:inline src="/suggest.js" defer data-site-name="whatisgeo.app"></script>}
+    <ape-footer theme="dark" style="display:block;height:128px;background:var(--ds-ground);--ape-footer-bg:var(--ds-ground)"></ape-footer>
     <div class="ds-sec ds-sec-l-foot-01-sitemap-footer" data-variant="jstov">
       <footer class="ds-footer" data-variant="jstov" data-headings="rule" data-legal="mono">
         <div class="ds-footer__inner">
