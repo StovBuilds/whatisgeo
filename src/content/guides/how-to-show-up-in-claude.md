@@ -3,6 +3,7 @@
 title: "How do you show up in Claude? What is documented, what is research, and what is guesswork"
 seoTitle: "How to Show Up in Claude: What Is Documented"
 summary: "Claude names businesses from its training data or, when it searches the web, from live pages it cites. Anthropic documents its crawlers and search, but nobody can guarantee a mention."
+metaDescription: "Claude names businesses from its training data or from live pages it cites when it searches. Anthropic documents its crawlers, but nothing is guaranteed."
 category: "platforms"
 ours:
   - product: "visibilitytoai"

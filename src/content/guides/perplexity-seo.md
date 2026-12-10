@@ -3,6 +3,7 @@
 title: "Perplexity SEO: how to get cited in Perplexity, and what is actually documented"
 seoTitle: "Perplexity SEO: How to Get Cited (What's Documented)"
 summary: "Perplexity searches the web and cites its sources with numbered links. The one step it documents is letting PerplexityBot crawl your site. The rest is research or practice, and nobody can guarantee a citation."
+metaDescription: "Perplexity searches the web and cites sources with numbered links. The one step it documents is letting PerplexityBot crawl your site. Nothing is certain."
 category: "platforms"
 ours:
   - product: "visibilitytoai"

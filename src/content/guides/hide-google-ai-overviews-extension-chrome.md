@@ -3,6 +3,7 @@
 title: "Is there a Chrome extension to hide Google AI Overviews? What they do and what to check first"
 seoTitle: "Hide Google AI Overviews Chrome Extension: What to Know"
 summary: "Yes. Several Chrome extensions hide the AI Overview on your own screen, but none can switch it off, because Google says it cannot be turned off. Check site access, privacy declarations and update dates first."
+metaDescription: "Chrome extensions can hide AI Overviews on your own screen, but Google says they cannot be turned off. Check an extension's access and privacy first."
 category: "platforms"
 related: ["how-to-turn-off-google-ai-overviews","what-are-google-ai-overviews","how-to-track-ai-overviews","do-google-ai-overviews-reduce-clicks"]
 sources:

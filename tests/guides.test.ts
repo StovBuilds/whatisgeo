@@ -19,7 +19,7 @@ for (const f of files) {
 }
 
 const good = {
-  title: 'GEO vs SEO', summary: 'Short answer.', category: 'compare',
+  title: 'GEO vs SEO', summary: 'Short answer.', metaDescription: 'm'.repeat(140), category: 'compare',
   sources: [{ label: 'Source', url: 'https://example.org/' }],
   faq: [{ q: 'a?', a: 'b' }, { q: 'c?', a: 'd' }, { q: 'e?', a: 'f' }],
   published: '2026-10-18', updated: '2026-10-18', status: 'published',
@@ -35,6 +35,13 @@ test('a # line inside fenced code is not an H1', () => assert.deepEqual(validate
 test('an em dash in the body is refused', () => assert.ok(validateGuide('x', good, new Set(), `A ${String.fromCharCode(0x2014)} B`).length > 0));
 test('a dangling related slug is refused', () => assert.ok(validateGuide('x', { ...good, related: ['missing'] }, new Set(['x'])).length > 0));
 test('a summary over the limit is refused', () => assert.ok(validateGuide('x', { ...good, summary: 'a'.repeat(221) }).length > 0));
+test('a meta description outside 120-155 chars is refused', () => {
+  assert.ok(validateGuide('x', { ...good, metaDescription: 'm'.repeat(119) }).some(p => p.includes('meta description')));
+  assert.ok(validateGuide('x', { ...good, metaDescription: 'm'.repeat(156) }).some(p => p.includes('meta description')));
+  const { metaDescription, ...noMeta } = good;
+  assert.ok(validateGuide('x', noMeta).some(p => p.includes('meta description')), 'a short summary needs its own metaDescription');
+  assert.deepEqual(validateGuide('x', { ...noMeta, summary: 's'.repeat(130) }), [], 'a summary already in range can be the meta');
+});
 test('comments are stripped, including unclosed ones', () => {
   assert.equal(stripComments('a<!-- x -->\nb'), 'ab');
   assert.equal(stripComments('a<!-- x --><!-- y -->b'), 'ab');

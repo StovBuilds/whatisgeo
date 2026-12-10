@@ -3,6 +3,7 @@
 title: "How do you write content for AI search? What is documented, what is research, and what is folklore"
 seoTitle: "How to Write Content for AI Search: What's Evidenced"
 summary: "Answer the question plainly near the top, make each section stand alone and source your facts. Google says its AI features need no special optimisation, and nobody can guarantee a citation."
+metaDescription: "Answer the question plainly near the top, make each section stand alone and source your facts. Google says its AI features need no special optimisation."
 category: "basics"
 ours:
   - product: "visibilitytoai"

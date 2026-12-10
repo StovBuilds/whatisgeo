@@ -5,7 +5,8 @@
 //   # scriptgrain: generation <id> … then Claude edit + fact-check
 //   title: "GEO vs SEO: what is the difference?"   # the H1
 //   seoTitle: "…"                                   # optional <title>, ≤ 60 chars
-//   summary: "…"                                    # the direct answer, ≤ 220 chars (also the meta description)
+//   summary: "…"                                    # the direct answer, ≤ 220 chars
+//   metaDescription: "…"                            # the <meta description>, 120-155 chars; required unless summary already fits
 //   category: basics | compare | platforms | technical | measure | choosing
 //   ours:                                           # optional, ≤ 2, our products where they genuinely fit
 //     - product: visibilitytoai                     # an id from src/data/products.ts
@@ -39,16 +40,18 @@ export type Source = { label: string; url: string };
 export type Faq = { q: string; a: string };
 export type Ours = { product: ProductId; why: string };
 export type GuideFm = {
-  title: string; seoTitle?: string; summary: string; category: CategoryId;
+  title: string; seoTitle?: string; summary: string; metaDescription?: string; category: CategoryId;
   ours?: Ours[]; related?: string[]; sources: Source[]; faq: Faq[];
   published: string; updated: string; status: 'draft' | 'published'; order?: number;
 };
 
 export const SUMMARY_MAX = 220;
+export const META_MIN = 120;
+export const META_MAX = 155;
 export const SEO_TITLE_MAX = 60;
 /** Paths the site already uses at the root; a guide slug may not shadow them. */
 export const RESERVED = new Set(['guide', 'guides', 'privacy', 'mcp-server', 'confirm', 'llms', 'llms-full', 'sitemap', 'api', '404', 'og', 'favicon', 'robots', 'index']);
-const KEYS = new Set(['title', 'seoTitle', 'summary', 'category', 'ours', 'related', 'sources', 'faq', 'published', 'updated', 'status', 'order']);
+const KEYS = new Set(['title', 'seoTitle', 'summary', 'metaDescription', 'category', 'ours', 'related', 'sources', 'faq', 'published', 'updated', 'status', 'order']);
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
 const SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 export const asDate = (v: unknown): string => {
@@ -70,6 +73,12 @@ export function validateGuide(slug: string, raw: Record<string, unknown>, slugs:
   if (fm.seoTitle !== undefined && (!nonEmpty(fm.seoTitle) || fm.seoTitle.length > SEO_TITLE_MAX)) e.push(`seoTitle, if set, must be 1-${SEO_TITLE_MAX} chars`);
   if (!nonEmpty(fm.summary)) e.push('summary is required');
   else if (fm.summary.length > SUMMARY_MAX) e.push(`summary is ${fm.summary.length} chars (max ${SUMMARY_MAX})`);
+  // The meta description (DESK-773): 120-155 chars, the fleet SEO standard. summary is the answer and may run to
+  // SUMMARY_MAX, so a guide whose summary is outside the range must carry its own metaDescription.
+  const meta = fm.metaDescription ?? fm.summary;
+  if (fm.metaDescription !== undefined && !nonEmpty(fm.metaDescription)) e.push('metaDescription, if set, must not be empty');
+  else if (typeof meta === 'string' && (meta.length < META_MIN || meta.length > META_MAX)) e.push(`meta description is ${meta.length} chars (want ${META_MIN}-${META_MAX}): add or fix metaDescription`);
+  if (DASH.test(String(fm.metaDescription ?? ''))) e.push('em or en dash in metaDescription');
   if (!CATEGORY_IDS.includes(fm.category as string)) e.push(`category must be one of ${CATEGORY_IDS.join(' | ')}`);
   if (fm.ours !== undefined) {
     if (!Array.isArray(fm.ours) || fm.ours.length > 2) e.push('ours must be a list of at most 2');

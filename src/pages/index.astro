@@ -16,7 +16,7 @@ const opening = renderLines(gf.lines, 1, gf.chapters[0].to);
 const cats = categoriesWithGuides();
 const fmt = (n: number) => n.toLocaleString('en-GB');
 const second = gf.chapters[1];
-const publisher = { '@type': 'Organization', '@id': `${site.publisher.url}#organization`, name: site.publisher.name, url: site.publisher.url, sameAs: [site.publisher.hilyt], identifier: site.companyNumber, address: { '@type': 'PostalAddress', ...site.address }, vatID: site.vatID };
+const publisher = { '@type': 'Organization', '@id': `${site.publisher.url}#organization`, name: site.publisher.name, url: site.publisher.url, logo: site.publisher.logo, email: site.publisher.email, sameAs: site.publisher.sameAs, identifier: site.companyNumber, address: { '@type': 'PostalAddress', ...site.address }, vatID: site.vatID };
 const schema = { '@context': 'https://schema.org', '@graph': [
   { '@type': 'WebSite', '@id': `${site.url}/#website`, url: `${site.url}/`, name: site.name, description: site.description, inLanguage: 'en-GB', publisher: { '@id': publisher['@id'] }, sameAs: [site.hilyt], hasPart: { '@id': `${site.url}/guide/#article` } },
   publisher
@@ -24,7 +24,7 @@ const schema = { '@context': 'https://schema.org', '@graph': [
 // Old links into the guide when it lived on this page.
 const hops = ['guide', ...gf.chapters.map(c => c.id)];
 ---
-<Base title="What is GEO? A practical guide to Generative Engine Optimisation" description="Learn what GEO means, how AI answers find sources, and how to make your website useful, discoverable and easier to cite. A practical beginner's guide.">
+<Base title="What is GEO? A guide to Generative Engine Optimisation" description="Learn what GEO means, how AI answers find sources, and how to make your website useful, discoverable and easier to cite. A practical beginner's guide.">
   <script is:inline define:vars={{ hops }}>function hop() { if (hops.includes(location.hash.slice(1))) location.replace('/guide/' + (location.hash === '#guide' ? '' : location.hash)); } hop(); addEventListener('hashchange', hop);</script>
   <main id="main">
     <script is:inline type="application/ld+json" set:html={JSON.stringify(schema).replace(/</g, '\\u003c')} />

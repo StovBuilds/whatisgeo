@@ -3,6 +3,7 @@
 title: "Jasper AI SEO: what Jasper does for SEO, what it cannot do, and what Google says"
 seoTitle: "Jasper AI SEO: what it does and what to check"
 summary: "Jasper is an AI marketing platform that drafts and optimises content and, on its Business plan, tracks AI visibility. Google judges content on quality, so no tool can guarantee rankings or citations."
+metaDescription: "Jasper is an AI marketing platform that drafts and optimises content and, on its Business plan, tracks AI visibility. No tool can guarantee rankings."
 category: "choosing"
 ours:
   - product: "visibilitytoai"

@@ -3,6 +3,7 @@
 title: "Jasper AI and Surfer SEO: how they differ, how they work together, and whether you need both"
 seoTitle: "Jasper AI vs Surfer SEO: differences and integration"
 summary: "Jasper mainly generates on-brand marketing copy; Surfer SEO mainly scores a draft against the pages that already rank. When we checked on 30 October 2026, neither vendor documented a live integration between them."
+metaDescription: "Jasper generates on-brand marketing copy; Surfer SEO scores drafts against pages that rank. On 30 October 2026 neither documented a live integration."
 category: "compare"
 ours:
   - product: "scriptgrain"

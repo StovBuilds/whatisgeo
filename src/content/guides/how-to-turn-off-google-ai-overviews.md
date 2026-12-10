@@ -3,6 +3,7 @@
 title: "How do you turn off Google AI Overviews? What Google allows, and what only hides them"
 seoTitle: "How to Turn Off Google AI Overviews: What Works"
 summary: "Google says AI Overviews cannot be turned off. Its Web filter shows results without them, a browser shortcut can make that view your default, and extensions only hide them on your own screen."
+metaDescription: "Google says AI Overviews cannot be turned off. Its Web filter shows results without them, and a browser shortcut can make that view your default."
 category: "platforms"
 related: ["what-are-google-ai-overviews","how-to-track-ai-overviews","how-to-rank-in-google-ai-overviews"]
 sources:

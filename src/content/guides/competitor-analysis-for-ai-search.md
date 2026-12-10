@@ -3,6 +3,7 @@
 title: "Competitor analysis for AI search: how to see who AI names instead of you, and which tools help"
 seoTitle: "Competitor Analysis for AI Search: Method and Tools"
 summary: "Ask real buyer questions across several assistants, record who is named, cited and how they are described, then compare with your own pages. Tools repeat this at scale; no 'best rated' tool can be verified."
+metaDescription: "Ask real buyer questions across several AI assistants, record who is named and cited and how, then compare with your pages. No 'best' tool is verifiable."
 category: "measure"
 ours:
   - product: "visibilitytoai"

@@ -3,6 +3,7 @@
 title: "AEO vs SEO: what is the difference?"
 seoTitle: "AEO vs SEO: What's the Difference? Plain-English Guide"
 summary: "SEO is the wider work of making a site findable in search. AEO is a label for shaping content so answer engines can quote it. Google says its AI features need no special optimisation beyond good SEO."
+metaDescription: "SEO makes a site findable in search; AEO shapes content so answer engines can quote it. Google says its AI features need nothing beyond good SEO."
 category: "compare"
 ours:
   - product: "visibilitytoai"

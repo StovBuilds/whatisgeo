@@ -3,6 +3,7 @@
 title: "AI visibility checker: what a free check tells you, and how to run your own"
 seoTitle: "AI Visibility Checker: What It Shows and Its Limits"
 summary: "An AI visibility checker asks AI assistants questions or scans your site, then reports whether you are named or cited. Treat one run as a sample, not a score, and check by hand too."
+metaDescription: "An AI visibility checker asks AI assistants questions or scans your site, then reports whether you are named or cited. Treat one run as a sample."
 category: "measure"
 ours:
   - product: "visibilitytoai"

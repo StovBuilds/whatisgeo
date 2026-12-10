@@ -3,6 +3,7 @@
 title: "Are Google AI Overviews accurate? What the studies show, and what to do about errors"
 seoTitle: "Are Google AI Overviews Accurate? What Studies Show"
 summary: "Often, but not reliably. Google says AI Overviews can and will make mistakes, and the main outside test found right answers about 91% of the time on hard factual questions, with weaker backing from cited sources."
+metaDescription: "Often, but not reliably. Google says AI Overviews can make mistakes; the main outside test found right answers about 91% of the time on hard questions."
 category: "platforms"
 ours:
   - product: "visibilitytoai"

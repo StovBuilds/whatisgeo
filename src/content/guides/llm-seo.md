@@ -3,6 +3,7 @@
 title: "LLM SEO: what it means and what to actually do"
 seoTitle: "LLM SEO: What It Is and What Actually Works"
 summary: "LLM SEO is another name for GEO: making your content findable, quotable and accurately described in AI answers. It builds on ordinary SEO, and nobody can guarantee inclusion."
+metaDescription: "LLM SEO is another name for GEO: making your content findable, quotable and accurately described in AI answers. It builds on ordinary SEO."
 category: "basics"
 ours:
   - product: "visibilitytoai"

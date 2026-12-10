@@ -3,6 +3,7 @@
 title: "How to claim your business in ChatGPT, and what Business Hub's insights mean for GEO"
 seoTitle: "Claim Your Business in ChatGPT: Business Hub Guide"
 summary: "Business Hub lets eligible businesses claim their ChatGPT profile, edit its details and see insights. UK online businesses with a website may be able to claim now; UK local shops and Business Agents have to wait."
+metaDescription: "Business Hub lets eligible businesses claim their ChatGPT profile, edit details and see insights. UK online businesses may claim now; local shops wait."
 category: "platforms"
 ours:
   - product: "visibilitytoai"

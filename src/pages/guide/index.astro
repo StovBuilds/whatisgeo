@@ -17,15 +17,15 @@ const faq = questions();
 const url = `${site.url}/guide/`;
 const org = { '@id': `${site.publisher.url}#organization` };
 const schema = { '@context': 'https://schema.org', '@graph': [
-  { '@type': 'Article', '@id': `${url}#article`, headline: 'What is GEO? A practical guide to Generative Engine Optimisation', description: 'A beginner’s guide to GEO, AI search, and making useful content easier to find and cite.', mainEntityOfPage: url, isPartOf: { '@id': `${site.url}/#website` }, inLanguage: 'en-GB', datePublished: publishedISO, dateModified: updatedISO, author: org, publisher: org, image: `${site.url}/og.png`, citation: sources.map(s => s.url), wordCount: gf.words },
+  { '@type': 'Article', '@id': `${url}#article`, headline: 'What is GEO? A practical guide to Generative Engine Optimisation', description: 'A beginner’s guide to GEO, AI search, and making useful content easier to find and cite.', mainEntityOfPage: url, isPartOf: { '@id': `${site.url}/#website` }, inLanguage: 'en-GB', datePublished: publishedISO, dateModified: updatedISO, author: { '@type': 'Organization', '@id': org['@id'], name: site.publisher.name }, publisher: org, image: `${site.url}/og.png`, citation: sources.map(s => s.url), wordCount: gf.words },
   { '@type': 'FAQPage', '@id': `${url}#faq`, mainEntity: faq.map(q => ({ '@type': 'Question', name: q.question, acceptedAnswer: { '@type': 'Answer', text: q.answer.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1') } })) },
   { '@type': 'BreadcrumbList', itemListElement: [
     { '@type': 'ListItem', position: 1, name: 'What is GEO', item: `${site.url}/` },
     { '@type': 'ListItem', position: 2, name: 'The guide', item: url } ] },
-  { '@type': 'Organization', '@id': org['@id'], name: site.publisher.name, url: site.publisher.url, sameAs: [site.publisher.hilyt] }
+  { '@type': 'Organization', '@id': org['@id'], name: site.publisher.name, url: site.publisher.url, logo: site.publisher.logo, email: site.publisher.email, sameAs: site.publisher.sameAs }
 ] };
 ---
-<Base title="The guide: what is GEO? A practical guide to Generative Engine Optimisation" description="The whole guide to Generative Engine Optimisation in one page: what GEO is, how AI answers find sources, the principles, crawler access, a first 30 days and how to measure it. Every source linked." current="guide">
+<Base title="The full guide to Generative Engine Optimisation (GEO)" description="The whole GEO guide in one page: what it is, how AI answers find sources, crawler access, a first 30 days and how to measure it. Every source linked." current="guide">
   <main id="main">
     <script is:inline type="application/ld+json" set:html={JSON.stringify(schema).replace(/</g, '\\u003c')} />
     <div class="lf-shell" data-page="guide">
@@ -33,6 +33,7 @@ const schema = { '@context': 'https://schema.org', '@graph': [
       <div class="lf-pane" data-lf-file={gf.count}>
         <FileBar name="guide.md" meta={[`${gf.count} lines`, `${gf.words.toLocaleString('en-GB')} words`, `${gf.minutes} min read`, `Reviewed ${updated}`]} href="/guide.md" />
         <article class="lf-doc" aria-label="guide.md" set:html={doc.html} />
+        <p class="lf-in lf-note">Reviewed <time datetime={updatedISO}>{updated}</time>.</p>
         <div class="lf-sec lf-in"><SourceList sources={srcs} cited={doc.cited} note={`Reviewed ${updated}. Practical recommendations are distinguished from platform requirements and research findings.`} /></div>
       </div>
     </div>

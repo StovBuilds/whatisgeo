@@ -3,6 +3,7 @@
 title: "Are there ads in Google AI Overviews? What Google documents, and what it means for you"
 seoTitle: "Ads in AI Overviews: what Google documents"
 summary: "Yes. Google shows ads above and below AI Overviews, and inside them in some English-language markets, labelled as sponsored. Paying for ads is not a documented route to being cited in the AI answer."
+metaDescription: "Google shows labelled ads above, below and sometimes inside AI Overviews. Paying for ads is not a documented route to being cited in the AI answer."
 category: "platforms"
 related: ["what-are-google-ai-overviews","how-to-rank-in-google-ai-overviews","google-ai-mode-seo","how-to-track-ai-overviews"]
 sources:

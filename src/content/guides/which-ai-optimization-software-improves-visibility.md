@@ -3,6 +3,7 @@
 title: "Which AI optimisation software improves visibility the most?"
 seoTitle: "Which AI Optimisation Software Improves Visibility?"
 summary: "No independent evidence ranks any AI optimisation software by how much visibility it adds. Most tools measure visibility; the improvement comes from changes to your site and content, which you can test for yourself."
+metaDescription: "No independent evidence ranks AI optimisation software by visibility added. Most tools measure it; gains come from changes to your site and content."
 category: "choosing"
 ours:
   - product: "visibilitytoai"

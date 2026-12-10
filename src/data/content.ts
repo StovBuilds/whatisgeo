@@ -101,7 +101,12 @@ export const site = {
   url: 'https://whatisgeo.app',
   description: 'A practical, source-linked guide to Generative Engine Optimisation (GEO) for business owners and marketers.',
   contact: 'hello@whatisgeo.app',
-  publisher: { name: identity.org.legalName, url: `${identity.org.url}/`, hilyt: identity.org.hilytProfile },
+  publisher: {
+    name: identity.org.legalName, url: `${identity.org.url}/`, hilyt: identity.org.hilytProfile,
+    // logo, email and sameAs complete the Organization node (DESK-773: org-incomplete on /), all from the registry
+    logo: identity.org.logo, email: identity.org.email,
+    sameAs: [identity.org.hilytProfile, ...identity.org.socials.map(s => s.url), identity.org.companiesHouseUrl],
+  },
   // Company details come from the shared registry (src/data/identity.json), never typed here.
   registration: `Registered in ${identity.org.registeredIn}, company no. ${identity.org.companyNumber}, registered office ${identity.org.address.streetAddress}, ${identity.org.address.addressLocality} ${identity.org.address.postalCode}. VAT ${identity.org.vatID}.`,
   companyNumber: identity.org.companyNumber,

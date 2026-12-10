@@ -3,6 +3,7 @@
 title: "Generative engine optimisation agency: what to ask before you hire one"
 seoTitle: "GEO Agency: What to Ask Before You Hire One"
 summary: "A GEO agency can do real work on content, crawler access, structured data and measurement, but none can guarantee inclusion in AI answers. Judge one by its method, its measurement and its honesty about limits."
+metaDescription: "A GEO agency can work on content, crawler access, structured data and measurement, but none can guarantee AI inclusion. Judge its method and its honesty."
 category: "choosing"
 ours:
   - product: "visibilitytoai"

@@ -3,6 +3,7 @@
 title: "Will AI replace SEO?"
 seoTitle: "Will AI Replace SEO? What Is Documented, What Is Not"
 summary: "No platform documentation or research we have read says AI search removes the need for SEO. Google says SEO basics still apply to its AI features. What changes is where you appear and how you measure it."
+metaDescription: "Nothing we have read says AI search removes the need for SEO; Google says SEO basics still apply. What changes is where you appear and how you measure it."
 category: "basics"
 ours:
   - product: "visibilitytoai"

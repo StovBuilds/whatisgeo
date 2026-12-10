@@ -3,6 +3,7 @@
 title: "What is generative engine optimization (GEO)?"
 seoTitle: "What Is Generative Engine Optimization (GEO)?"
 summary: "Generative engine optimisation (GEO) is making your content easy for AI answer systems to find, understand and cite. No one can guarantee inclusion; it is sensible practice plus some early research."
+metaDescription: "Generative engine optimisation (GEO) is making your content easy for AI answer systems to find, understand and cite. No one can guarantee inclusion."
 category: "basics"
 ours:
   - product: "visibilitytoai"

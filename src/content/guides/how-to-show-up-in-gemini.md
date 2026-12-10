@@ -3,6 +3,7 @@
 title: "How do you show up in Gemini? What is documented, what is research, and what is guesswork"
 seoTitle: "How to Show Up in Gemini: What Is Documented"
 summary: "Nobody can guarantee a mention in Gemini. Google documents that AI Overviews and AI Mode draw on Search and that the Gemini app can ground answers in the Search index, so being indexable is the main lever."
+metaDescription: "Nobody can guarantee a mention in Gemini. Google's AI answers draw on Search and the Gemini app can ground answers in it, so being indexable matters most."
 category: "platforms"
 ours:
   - product: "visibilitytoai"

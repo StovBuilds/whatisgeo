@@ -3,6 +3,7 @@
 title: "AI visibility audit: what to check, step by step, and how to run one yourself"
 seoTitle: "AI Visibility Audit: A Step-by-Step Checklist"
 summary: "A free AI visibility audit: check crawler access, put real buyer questions to AI tools, map which sources the answers cite, and fix the errors you find. No tool can guarantee you a place in an answer."
+metaDescription: "A free AI visibility audit: check crawler access, ask AI tools real buyer questions, map the sources they cite and fix errors. Nothing is guaranteed."
 category: "measure"
 ours:
   - product: "visibilitytoai"

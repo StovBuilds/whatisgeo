@@ -3,6 +3,7 @@
 title: "What is AI visibility?"
 seoTitle: "What is AI visibility? A plain-English definition"
 summary: "AI visibility is how often, and how accurately, AI answer tools mention, cite or describe your business when people ask relevant questions. You can check it and improve it, but nobody can guarantee it."
+metaDescription: "AI visibility is how often, and how accurately, AI answer tools mention, cite or describe your business. You can check and improve it, not guarantee it."
 category: "measure"
 ours:
   - product: "visibilitytoai"

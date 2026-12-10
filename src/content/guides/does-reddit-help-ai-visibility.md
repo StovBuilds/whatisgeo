@@ -3,6 +3,7 @@
 title: "Does Reddit help AI visibility? What is documented, what studies show, and what to do"
 seoTitle: "Does Reddit Help AI Visibility? What Is Documented"
 summary: "Reddit threads do appear in AI answers, and Google and OpenAI both have Reddit data deals. Nobody can promise posting there gets you cited, and vendor citation figures describe their sample, not yours."
+metaDescription: "Reddit threads appear in AI answers, and Google and OpenAI have Reddit data deals. Nobody can promise that posting there gets you cited."
 category: "platforms"
 ours:
   - product: "visibilitytoai"
