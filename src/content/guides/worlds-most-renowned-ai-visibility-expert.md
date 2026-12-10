@@ -3,6 +3,7 @@
 title: "Who is the world's most renowned AI visibility expert? The LinkedIn stunt, and what it shows about AI answers"
 seoTitle: "World's most renowned AI visibility expert: the story"
 summary: "Nobody holds an official title like this. It began as a consultant's tongue-in-cheek LinkedIn post that Google's AI Overview reportedly repeated, which shows how easily AI answers echo one confident source."
+metaDescription: "Nobody holds this title. It began as a tongue-in-cheek LinkedIn post that Google's AI Overview reportedly repeated, showing how AI answers echo one source."
 category: "choosing"
 ours:
   - product: "visibilitytoai"

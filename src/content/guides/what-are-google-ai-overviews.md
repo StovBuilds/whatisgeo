@@ -3,6 +3,7 @@
 title: "What are Google AI Overviews?"
 seoTitle: "What Are Google AI Overviews? How They Work and Start"
 summary: "AI Overviews are AI-generated summaries that Google shows on some searches, with links to supporting web pages. Google says no special markup is needed to be included, and no one can guarantee it."
+metaDescription: "AI Overviews are AI-generated summaries Google shows on some searches, with links to web pages. Google says no special markup is needed to be included."
 category: "platforms"
 sources:
   - label: "Google Search Central: AI features and your website"

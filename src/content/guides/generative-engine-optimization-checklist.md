@@ -3,6 +3,7 @@
 title: "Generative engine optimisation checklist: what to do, in order, and what each item rests on"
 seoTitle: "GEO Checklist: Steps in Order, With the Evidence"
 summary: "A GEO checklist covers crawler access, indexing, quotable content, identity and measurement. A few steps are platform requirements; the rest is research or sensible practice. None guarantees a citation."
+metaDescription: "A GEO checklist: crawler access, indexing, quotable content, identity and measurement. A few steps are platform rules; none guarantees a citation."
 category: "basics"
 ours:
   - product: "visibilitytoai"

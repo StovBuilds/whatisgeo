@@ -3,6 +3,7 @@
 title: "Surfer SEO's free AI humanizer: what it does, and does it help your SEO?"
 seoTitle: "Surfer SEO Free AI Humanizer: What It Does and Doesn't"
 summary: "Surfer's AI humanizer is free up to a word limit and rewrites text so AI detectors score it as human. Google judges pages on helpfulness and its spam policies, so humanising alone will not make weak content rank."
+metaDescription: "Surfer's AI humanizer is free up to a word limit and rewrites text so AI detectors score it human. Humanising alone will not make weak content rank."
 category: "choosing"
 ours:
   - product: "scriptgrain"

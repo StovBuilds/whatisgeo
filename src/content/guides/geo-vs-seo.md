@@ -3,6 +3,7 @@
 title: "GEO vs SEO: what is actually different, and what is the same?"
 seoTitle: "GEO vs SEO: What's the Difference? Sourced Guide"
 summary: "GEO and SEO share most of their foundations: Google and Bing both say SEO basics are what make pages eligible for their AI answers. What changes is the goal (being cited, not only ranked) and how you measure it."
+metaDescription: "GEO and SEO share their foundations: Google and Bing say SEO basics make pages eligible for AI answers. What changes is the goal and how you measure it."
 category: "compare"
 ours:
   - product: "visibilitytoai"

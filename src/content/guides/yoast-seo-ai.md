@@ -3,6 +3,7 @@
 title: "Yoast SEO AI: what its AI features do, what they cannot do, and what to check first"
 seoTitle: "Yoast SEO AI: what it does and what it can't"
 summary: "Yoast's AI features draft titles and meta descriptions, control AI crawler access and llms.txt, and in the AI+ plan report how AI assistants mention your brand. None of them can guarantee you appear in an AI answer."
+metaDescription: "Yoast's AI features draft titles and metas, control AI crawler access and llms.txt, and on AI+ report how AI assistants mention your brand. No guarantees."
 category: "choosing"
 ours:
   - product: "visibilitytoai"

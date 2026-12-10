@@ -3,6 +3,7 @@
 title: "ChatGPT search: what it is, how it works, and how a website appears in it"
 seoTitle: "ChatGPT Search: How It Works and How Sites Appear"
 summary: "ChatGPT search is the web search feature inside ChatGPT. It pulls current web results into an answer and links the sources. Sites become eligible by allowing OAI-SearchBot, but placement is never guaranteed."
+metaDescription: "ChatGPT search pulls current web results into an answer and links its sources. Sites become eligible by allowing OAI-SearchBot; nothing is guaranteed."
 category: "platforms"
 ours:
   - product: "visibilitytoai"

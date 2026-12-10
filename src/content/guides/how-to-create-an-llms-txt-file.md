@@ -3,6 +3,7 @@
 title: "How do you create an llms.txt file? A step-by-step guide, and what it can and cannot do"
 seoTitle: "How to Create an llms.txt File (Step by Step)"
 summary: "Write a plain Markdown file called llms.txt with an H1 title, a short summary and lists of links, and publish it at your site root. It is a proposed convention, and no platform guarantees it affects AI answers."
+metaDescription: "Write a Markdown file called llms.txt with an H1, a short summary and link lists, and publish it at your site root. No platform guarantees it is used."
 category: "technical"
 ours:
   - product: "hilyt"

@@ -3,6 +3,7 @@
 title: "How do you rank in Google AI Overviews?"
 seoTitle: "How to Rank in Google AI Overviews: What Google Says"
 summary: "Google says there is no special optimisation for AI Overviews. A page must be indexed and eligible for a snippet, and the usual helpful-content and technical SEO basics apply. Nobody can guarantee inclusion."
+metaDescription: "Google says there is no special optimisation for AI Overviews. A page must be indexed and snippet-eligible, and the usual SEO basics apply."
 category: "platforms"
 sources:
   - label: "Google Search Central: AI features and your website"

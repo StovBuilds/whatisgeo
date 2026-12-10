@@ -3,6 +3,7 @@
 title: "SEO vs GEO vs AEO: what is the difference, and do you need all three?"
 seoTitle: "SEO vs GEO vs AEO: The Differences, Sourced"
 summary: "SEO aims to rank in search results, AEO to be the direct answer, and GEO to be cited in AI-generated answers. They overlap heavily, no definition is official, and the same sound foundations serve all three."
+metaDescription: "SEO aims to rank, AEO to be the direct answer, GEO to be cited in AI answers. They overlap heavily, none is official, and the same foundations serve all."
 category: "compare"
 ours:
   - product: "visibilitytoai"

@@ -3,6 +3,7 @@
 title: "Free AI tools for SEO: what is genuinely free, what each one is for, and what to skip"
 seoTitle: "Free AI Tools for SEO: What Is Actually Free"
 summary: "The most useful free tools for AI-era SEO are the platforms' own: Google Search Console and Bing Webmaster Tools, plus a manual check of AI answers. A free AI assistant helps with drafting, but check its work."
+metaDescription: "The most useful free tools for AI-era SEO are Google Search Console, Bing Webmaster Tools and a manual check of AI answers. Check any AI assistant's work."
 category: "choosing"
 ours:
   - product: "visibilitytoai"

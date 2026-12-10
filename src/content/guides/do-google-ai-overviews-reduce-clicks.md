@@ -3,6 +3,7 @@
 title: "Do Google AI Overviews reduce clicks to websites? What the evidence shows"
 seoTitle: "Do Google AI Overviews Reduce Clicks? The Evidence"
 summary: "On average, yes: every study we checked finds fewer clicks when an AI Overview appears, but estimates vary widely with method and query mix. Google disputes the framing, and no study predicts your site's traffic."
+metaDescription: "On average, yes: every study we checked finds fewer clicks when an AI Overview appears, but estimates vary widely. No study predicts your own traffic."
 category: "measure"
 ours:
   - product: "visibilitytoai"

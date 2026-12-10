@@ -3,6 +3,7 @@
 title: "AI SEO tools: what they do, which kinds exist, and how to choose"
 seoTitle: "AI SEO Tools: Types, Uses and How to Choose"
 summary: "'AI SEO tools' means two things: SEO software with AI features added, and tools that track how AI answers mention you. Choose by the job you need done, and check every AI output yourself."
+metaDescription: "AI SEO tools are either SEO software with AI features or trackers of how AI answers mention you. Choose by the job you need done, and check AI output."
 category: "choosing"
 ours:
   - product: "visibilitytoai"

@@ -3,6 +3,7 @@
 title: "What is answer engine optimization (AEO)?"
 seoTitle: "What Is Answer Engine Optimization (AEO)? Plain Guide"
 summary: "Answer engine optimization (AEO) means making your pages easy for AI assistants to reach, understand and quote. It overlaps almost entirely with GEO and good SEO, and nobody can guarantee a place in an answer."
+metaDescription: "Answer engine optimization (AEO) makes your pages easy for AI assistants to reach, understand and quote. It overlaps almost entirely with GEO and SEO."
 category: "basics"
 ours:
   - product: "visibilitytoai"

@@ -3,6 +3,7 @@
 title: "Which AI search optimisation tool is most intuitive? How to test any of them yourself"
 seoTitle: "Most Intuitive AI Search Optimisation Tool? How to Test"
 summary: "We found no independent test that ranks AI search optimisation tools for ease of use, so any 'most intuitive' list is opinion. You can judge it yourself with a fixed task list and a free trial or demo."
+metaDescription: "No independent test ranks AI search optimisation tools for ease of use, so 'most intuitive' lists are opinion. Judge one with a set task list and a trial."
 category: "choosing"
 ours:
   - product: "visibilitytoai"

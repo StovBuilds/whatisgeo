@@ -3,6 +3,7 @@
 title: "AI tools for SEO keyword research: what they can do, what they cannot, and how to use them"
 seoTitle: "AI tools for SEO keyword research: what works"
 summary: "AI tools are good at generating, grouping and sense-checking keyword ideas, but a chatbot has no search volume data of its own. Use AI for ideas and clustering, and check demand in Google's own tools."
+metaDescription: "AI tools are good at generating and grouping keyword ideas, but a chatbot has no search volume data. Check demand in Google's own tools."
 category: "choosing"
 ours:
   - product: "visibilitytoai"

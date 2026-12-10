@@ -3,6 +3,7 @@
 title: "What is AI SEO, and what is it called?"
 seoTitle: "What is AI SEO? Meaning, names and what to do"
 summary: "\"AI SEO\" means two things: optimising a site to be found and cited in AI answers, and using AI tools to do SEO work. The first is also called GEO, AEO or AI search optimisation, and no name is an official standard."
+metaDescription: "AI SEO means optimising to be cited in AI answers, or using AI tools for SEO work. The first is also called GEO or AEO; no name is an official standard."
 category: "basics"
 ours:
   - product: "visibilitytoai"

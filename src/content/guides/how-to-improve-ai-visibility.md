@@ -3,6 +3,7 @@
 title: "How to improve your AI visibility: what you can influence and what you cannot"
 seoTitle: "How to Improve AI Visibility: What Actually Helps"
 summary: "AI visibility is how often AI answers name, cite and correctly describe your business. You can improve your odds with crawler access, clear pages and consistent details. Nobody can guarantee inclusion."
+metaDescription: "AI visibility is how often AI answers name, cite and correctly describe you. Crawler access, clear pages and consistent details improve your odds."
 category: "basics"
 ours:
   - product: "visibilitytoai"

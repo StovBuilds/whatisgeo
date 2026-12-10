@@ -3,6 +3,7 @@
 title: "How do you rank in ChatGPT? What is documented, what is research, and what is guesswork"
 seoTitle: "How to Rank in ChatGPT: What Is Actually Documented"
 summary: "ChatGPT has no ranking to climb. When it searches the web it picks and cites sources; you can improve your odds by letting OAI-SearchBot in and publishing clear, findable pages, but nobody can guarantee a mention."
+metaDescription: "ChatGPT has no ranking to climb. When it searches the web it cites sources; letting OAI-SearchBot in and publishing clear pages improves your odds."
 category: "platforms"
 ours:
   - product: "visibilitytoai"

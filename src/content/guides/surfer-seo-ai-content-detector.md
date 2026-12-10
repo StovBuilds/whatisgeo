@@ -3,6 +3,7 @@
 title: "Surfer SEO's AI content detector: what it does, how far to trust it, and what Google says"
 seoTitle: "Surfer SEO AI Content Detector: Does It Work?"
 summary: "Surfer's AI content detector gives a probability score for how likely text is machine-written. Treat it as an estimate: Google's documented guidance judges content on quality and intent, however it was made."
+metaDescription: "Surfer's AI content detector gives a probability that text is machine-written. Treat it as an estimate: Google judges content on quality and intent."
 category: "choosing"
 related: ["is-ai-content-good-for-seo","ai-seo-tools","how-to-write-content-for-ai-search"]
 sources:

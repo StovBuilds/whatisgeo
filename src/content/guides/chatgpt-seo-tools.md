@@ -3,6 +3,7 @@
 title: "ChatGPT SEO tools: using ChatGPT for SEO, and tools that track ChatGPT visibility"
 seoTitle: "ChatGPT SEO tools: what they are and how to choose"
 summary: "\"ChatGPT SEO tools\" means two things: using ChatGPT as an assistant for SEO work, or tools that check whether ChatGPT names and cites your site. Each has different limits, and neither can guarantee inclusion."
+metaDescription: "ChatGPT SEO tools means using ChatGPT for SEO work, or tools that check whether ChatGPT cites your site. Each has limits; neither can guarantee inclusion."
 category: "choosing"
 ours:
   - product: "visibilitytoai"

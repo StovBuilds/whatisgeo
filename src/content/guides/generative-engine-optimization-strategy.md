@@ -3,6 +3,7 @@
 title: "Generative engine optimisation strategy: how to plan one, and what to decide first"
 seoTitle: "Generative Engine Optimization Strategy: A Plain Plan"
 summary: "A GEO strategy is a short set of decisions: which buyer questions matter, which AI platforms your buyers use, what to fix first and how to check progress. Nobody can guarantee inclusion, so plan to iterate."
+metaDescription: "A GEO strategy decides which buyer questions matter, which AI platforms buyers use, what to fix first and how to check progress. Plan to iterate."
 category: "basics"
 ours:
   - product: "visibilitytoai"

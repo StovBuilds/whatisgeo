@@ -3,6 +3,7 @@
 title: "Is AI content good for SEO? What Google says, and what actually matters"
 seoTitle: "Is AI Content Good for SEO? What Google Says"
 summary: "Google judges content on quality, whatever tool made it, and treats mass-produced pages that add no value as spam. AI content can work for SEO when it is fact-checked, original and useful."
+metaDescription: "Google judges content on quality, whatever made it, and treats mass-produced pages as spam. AI content can work when it is checked, original and useful."
 category: "basics"
 ours:
   - product: "scriptgrain"

@@ -3,6 +3,7 @@
 title: "AI Mode vs AI Overviews: what is the difference, and does it change what you do?"
 seoTitle: "AI Mode vs AI Overviews: Differences and What to Do"
 summary: "AI Overviews are a summary Google adds to some ordinary results pages. AI Mode is a separate conversational search. Google's guidance for site owners is the same for both, though the answers and links can differ."
+metaDescription: "AI Overviews add a summary to some Google results; AI Mode is a separate conversational search. Google's guidance for site owners is the same for both."
 category: "compare"
 related: ["google-ai-mode-seo","what-are-google-ai-overviews","how-to-rank-in-google-ai-overviews","how-to-track-ai-overviews"]
 sources:

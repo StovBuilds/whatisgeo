@@ -3,6 +3,7 @@
 title: "Does schema markup help with AI search? What is documented, what is tested, and what to do"
 seoTitle: "Schema Markup for AI Search: What Is Documented"
 summary: "Google says AI Overviews and AI Mode have no additional technical requirements, so schema is not required. It does help machines read a page, so add accurate markup for the facts you already show."
+metaDescription: "Google says AI Overviews and AI Mode have no extra technical requirements, so schema is optional. It helps machines read a page, so mark up what you show."
 category: "technical"
 ours:
   - product: "hilyt"

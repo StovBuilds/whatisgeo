@@ -3,6 +3,7 @@
 title: "AI SEO vs traditional SEO: what is the difference, and which meaning do you need?"
 seoTitle: "AI SEO vs Traditional SEO: What Differs and What Doesn't"
 summary: "\"AI SEO\" means two things: using AI tools to do SEO work, or optimising to appear in AI answers. Traditional SEO is the foundation for both, and neither route can guarantee results."
+metaDescription: "AI SEO means using AI tools for SEO, or optimising to appear in AI answers. Traditional SEO is the foundation for both, and neither can guarantee results."
 category: "compare"
 ours:
   - product: "visibilitytoai"

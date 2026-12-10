@@ -3,6 +3,7 @@
 title: "SEO AI agents: what they are, what they can do, and where a human still has to decide"
 seoTitle: "SEO AI agents: what they do and what to check"
 summary: "An SEO AI agent is software that carries out multi-step SEO tasks, such as audits, keyword clustering or drafting, with little prompting. Judge one by what it is allowed to change and the checks you keep."
+metaDescription: "An SEO AI agent carries out multi-step SEO tasks, such as audits, keyword clustering or drafting. Judge one by what it may change and the checks you keep."
 category: "choosing"
 ours:
   - product: "visibilitytoai"

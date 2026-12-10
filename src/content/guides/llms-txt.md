@@ -3,6 +3,7 @@
 title: "What is llms.txt, and does it actually work?"
 seoTitle: "llms.txt: What It Is, Examples and Does It Work?"
 summary: "llms.txt is a proposed Markdown file that points AI agents to your key pages. It is not a web standard and no major AI search platform documents using it to pick citations, so it is cheap to add but unproven."
+metaDescription: "llms.txt is a proposed Markdown file pointing AI agents to your key pages. It is not a web standard and no major AI search platform documents using it."
 category: "technical"
 ours:
   - product: "hilyt"

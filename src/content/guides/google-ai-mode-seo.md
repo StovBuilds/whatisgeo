@@ -3,6 +3,7 @@
 title: "Google AI Mode and SEO: what changes, and what to do about it"
 seoTitle: "Google AI Mode SEO: What Changes and What to Do"
 summary: "Google says the same SEO foundations apply to AI Mode, with no extra technical requirements. A page must be indexed and eligible to show a snippet to be linked, and nobody can guarantee a citation."
+metaDescription: "Google says the same SEO foundations apply to AI Mode, with no extra technical requirements. A page must be indexed and snippet-eligible to be linked."
 category: "platforms"
 ours:
   - product: "visibilitytoai"

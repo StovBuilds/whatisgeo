@@ -3,6 +3,7 @@
 title: "AI-driven SEO services: what you are buying, what Google says, and how to vet one"
 seoTitle: "AI-Driven SEO Services: What to Check Before You Buy"
 summary: "\"AI-driven SEO services\" can mean SEO done with AI tools or SEO aimed at AI answers. Ask which you are buying, who checks the work and how results are measured. Nobody can guarantee rankings or AI citations."
+metaDescription: "AI-driven SEO services can mean SEO done with AI or SEO aimed at AI answers. Ask which you are buying and how it is measured. Nobody can guarantee it."
 category: "choosing"
 ours:
   - product: "visibilitytoai"

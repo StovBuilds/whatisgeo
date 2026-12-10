@@ -3,6 +3,7 @@
 title: "AI SEO course: what a good one teaches, and how to choose one"
 seoTitle: "AI SEO Course: What to Look For and How to Choose"
 summary: "A good AI SEO course teaches two skills: using AI for SEO work with human review, and getting content cited in AI answers. Check its claims against platform documentation; no course can guarantee inclusion."
+metaDescription: "A good AI SEO course teaches using AI for SEO with human review, and getting cited in AI answers. Check its claims; no course can guarantee inclusion."
 category: "choosing"
 ours:
   - product: "visibilitytoai"

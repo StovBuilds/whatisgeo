@@ -30,7 +30,7 @@ const schema = { '@context': 'https://schema.org', '@graph': [
   { '@type': 'Organization', '@id': org['@id'], name: site.publisher.name, url: site.publisher.url, logo: site.publisher.logo, email: site.publisher.email, sameAs: site.publisher.sameAs }
 ] };
 ---
-<Base title={g.fm.seoTitle ?? `${g.fm.title} | What is GEO`} description={g.fm.summary} markdown={g.md} current="guides">
+<Base title={g.fm.seoTitle ?? `${g.fm.title} | What is GEO`} description={g.fm.metaDescription ?? g.fm.summary} markdown={g.md} current="guides">
   <main id="main">
     <script is:inline type="application/ld+json" set:html={JSON.stringify(schema).replace(/</g, '\\u003c')} />
     <div class="lf-shell" data-page="article">

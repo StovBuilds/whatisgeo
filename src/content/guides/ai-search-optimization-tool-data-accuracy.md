@@ -3,6 +3,7 @@
 title: "Which AI search optimisation tool has the most accurate data? How to test any of them"
 seoTitle: "AI Search Tool Data Accuracy: How to Test Them"
 summary: "No independent test names one AI search optimisation tool as most accurate, so be wary of anyone who does. Judge any tool by how it samples answers, which surface it measures, and whether you can reproduce its numbers."
+metaDescription: "No independent test names the most accurate AI search optimisation tool. Judge one by how it samples answers and whether you can reproduce its numbers."
 category: "choosing"
 ours:
   - product: "visibilitytoai"

@@ -3,6 +3,7 @@
 title: "How do you track AI Overviews? What Google reports, what tools estimate, and what you can check yourself"
 seoTitle: "How to Track AI Overviews: What You Can Measure"
 summary: "Google counts AI Overview clicks inside your normal Search Console web data, with no separate report. Tracking means combining that, your analytics and sampled checks, and none of them gives a complete count."
+metaDescription: "Google counts AI Overview clicks inside your normal Search Console data, with no separate report. Combine it with analytics and sampled checks."
 category: "measure"
 ours:
   - product: "visibilitytoai"

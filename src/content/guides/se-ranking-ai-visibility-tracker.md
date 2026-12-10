@@ -3,6 +3,7 @@
 title: "SE Ranking's AI visibility tracker: what it does, what its numbers mean, and how to check them"
 seoTitle: "SE Ranking AI Visibility Tracker: What It Does"
 summary: "SE Ranking tracks AI answers in two places: the AI Results Tracker inside its SEO platform and SE Visible, a standalone dashboard. Both report on prompts you choose, so treat the figures as samples and check them."
+metaDescription: "SE Ranking tracks AI answers in its AI Results Tracker and in SE Visible, a separate dashboard. Both report on prompts you choose: treat them as samples."
 category: "choosing"
 ours:
   - product: "visibilitytoai"

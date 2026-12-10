@@ -3,6 +3,7 @@
 title: "How do you measure AI visibility? A method you can run and trust"
 seoTitle: "How to Measure AI Visibility: A Method That Holds Up"
 summary: "Ask each assistant the same set of real buyer questions, repeat every run, and score whether you are named, cited and described correctly. Then cross-check with referral traffic, server logs and platform reports."
+metaDescription: "Ask each AI assistant the same real buyer questions, repeat every run, and score whether you are named, cited and described correctly. Then cross-check."
 category: "measure"
 ours:
   - product: "visibilitytoai"

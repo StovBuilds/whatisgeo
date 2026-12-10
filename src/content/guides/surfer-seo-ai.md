@@ -3,6 +3,7 @@
 title: "Surfer SEO AI: what its AI features do, what they cost, and what to check before you pay"
 seoTitle: "Surfer SEO AI: features, pricing and what to check"
 summary: "Yes: Surfer is a paid content tool with AI writing and scoring, plus an AI Tracker for brand mentions in AI answers. Plans start at $49 a month billed yearly (checked 30 November 2026), with a 7-day trial."
+metaDescription: "Surfer is a paid content tool with AI writing, scoring and an AI Tracker. Plans start at $49 a month billed yearly (checked 30 November 2026), 7-day trial."
 category: "choosing"
 ours:
   - product: "visibilitytoai"

@@ -3,6 +3,7 @@
 title: "AI crawlers and robots.txt: which bots exist, and what to allow or block"
 seoTitle: "AI Crawlers and robots.txt: What to Allow or Block"
 summary: "robots.txt lets you set a separate rule for each AI crawler. Vendors run different bots for training, search and user-requested fetches, so blocking one rarely blocks the others, and obeying the file is voluntary."
+metaDescription: "robots.txt can set a rule for each AI crawler. Vendors run separate bots for training, search and fetches, so blocking one rarely blocks the rest."
 category: "technical"
 ours:
   - product: "visibilitytoai"

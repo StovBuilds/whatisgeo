@@ -3,6 +3,7 @@
 title: "Generative engine optimization statistics: which numbers are real, and which to ignore"
 seoTitle: "GEO Statistics: Which Numbers Can You Trust?"
 summary: "Few GEO statistics trace back to a study you can check. Platform docs give rules and almost no numbers, a few named studies hold up within their limits, and most headline percentages are vendor or consultancy claims."
+metaDescription: "Few GEO statistics trace back to a study you can check. Platform docs give rules, a few named studies hold up, and most headline figures are vendor claims."
 category: "measure"
 ours:
   - product: "visibilitytoai"

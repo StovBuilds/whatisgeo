@@ -3,6 +3,7 @@
 title: "Generative engine optimization tools: what they do and how to choose one"
 seoTitle: "Generative Engine Optimization Tools: How to Choose"
 summary: "GEO tools track whether AI answers mention or cite you, audit your site for crawler access, or help with content. Pick by the job you need done, and treat any promise of guaranteed AI inclusion as a red flag."
+metaDescription: "GEO tools track whether AI answers cite you, audit crawler access, or help with content. Pick by the job, and treat guaranteed AI inclusion as a red flag."
 category: "choosing"
 ours:
   - product: "visibilitytoai"
