@@ -124,7 +124,7 @@ The file has no keyword lists, no "best bakery" claims and no forty-link dump. T
 
 ## Step 3: Publish it at your site root
 
-Chrome's Lighthouse documentation says to create the file and "place it in the root directory of your website (for example, https://example.com/llms.txt)". That is the right target for a whole-site file. How you get it there depends on the platform.
+Chrome's Lighthouse documentation says to create the file and "place it in the root directory of your website (for example, `https://example.com/llms.txt`)". That is the right target for a whole-site file. How you get it there depends on the platform.
 
 ### WordPress
 
