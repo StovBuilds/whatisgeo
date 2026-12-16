@@ -18,8 +18,8 @@ sources:
     url: "https://x.com/pedrodias/status/2070821596458057974"
   - label: "Edward Sturm on X, 28 June 2026 (with Lily Ray's reply)"
     url: "https://x.com/edwardeachday/status/2071214234994671956"
-  - label: "Google Search Central: AI features and your website"
-    url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Google Search Central: Google's Guide to Optimizing for Generative AI Features on Google Search"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
   - label: "Aggarwal et al., GEO: Generative Engine Optimization (KDD 2024)"
     url: "https://arxiv.org/abs/2311.09735"
   - label: "Indie Hackers, 6 May 2026: Top AI Visibility Experts Dominating Search in 2026 (example of a list with no reproducible method)"
@@ -30,13 +30,13 @@ faq:
   - q: "Can you get an AI to call you an expert?"
     a: "Screenshots shared by the people involved suggest a Google AI Overview repeated a self-declared title on an unusual phrase, but we have not reproduced it and one tester reported not seeing it the same day. Nobody can guarantee what an AI answer will say, and a repeated claim is not proof of expertise."
   - q: "Does a LinkedIn post influence what Google AI Overviews say?"
-    a: "It can be cited if it is indexed and eligible to appear in Search with a snippet, which Google says is the only technical requirement for supporting links. One reported case does not show how often posts shape answers on ordinary queries."
+    a: "It can be cited if it is indexed, eligible to appear in Search with a snippet, and on a site that is included in Search generative AI features in Search Console (2026). One reported case does not show how often posts shape answers on ordinary queries."
   - q: "How do you check whether an AI visibility expert is credible?"
     a: "We recommend asking for their method, client results you can verify, reproducible prompt tests, and a clear split between documented, researched and guessed claims. That is our recommendation, not an industry standard."
   - q: "Is there a ranking or certification for AI visibility experts?"
     a: "We found no recognised independent certification, licence or objective ranking in the sources we checked. Course providers issue their own certificates, and 'top experts' lists we read gave no reproducible method."
 published: 2026-10-27
-updated: 2026-10-27
+updated: 2026-12-16
 status: "published"
 ---
 No award, register or independent ranking stands behind the title. As far as we can trace, it started as a joke, so the more useful question is how to tell real expertise from one well-placed sentence.
@@ -68,7 +68,7 @@ All of this is secondhand: posts and screenshots from the people involved. We ha
 
 ## Why an AI answer could repeat it
 
-Google's documentation explains the general mechanics. Its Search Central page, AI features and your website, says AI Overviews and AI Mode may use "query fan-out", running several related searches to build a response, and then show supporting links. To be shown as a supporting link, a page must be indexed and eligible to appear in Google Search with a snippet, and Google says "there are no additional technical requirements." It also says AI Overviews only appear when its systems judge them additive to classic Search. The page does not say how Google weighs a self-declared claim against other sources.
+Google's documentation explains the general mechanics. Its Search Central page, Google's Guide to Optimizing for Generative AI Features on Google Search, says AI Overviews and AI Mode may use "query fan-out", running several related searches to build a response, and then show supporting links. To be eligible to be shown in Google's generative AI features (2026), a page must be indexed and eligible to be shown in Google Search with a snippet, and the site must be included in Search generative AI features in Search Console. Meeting the requirements does not guarantee that a page will be shown. The page does not say how Google weighs a self-declared claim against other sources.
 
 Our interpretation, which Google does not document: "world's most renowned AI visibility expert" is an unusual exact phrase. Very few pages are likely to use those words, so the page that coined them is the obvious match. A system summarising the best-matching sources can then end up repeating that page's claim. A common question with many competing sources is a different situation.
 
@@ -101,6 +101,16 @@ When you meet a list like this, look for:
 
 A list that fails all four is an opinion in numbered form. It is also exactly the sort of page an AI answer might pick up and repeat.
 
+## Are there any expert lists with a published method?
+
+Yes, and it shows what a checkable list looks like. Ahrefs published a ranked list of AEO/GEO experts on 3 November 2026. It started from a longlist of 87 people. It ranks them by the number of qualifying studies they're credited on, and ties are broken by the number of websites linking to those studies.
+
+A qualifying study needed original data and a focus on AI search, plus a meaningful sample size and a published write-up. Kevin Indig came first with 36 studies (2026).
+
+What does it actually measure? Research output, not "AI visibility expertise" as a whole.
+
+There's a catch you should weigh. The list's author, Ryan Law, works at Ahrefs and sits at number 9. Other Ahrefs staff are ranked too. The publisher has an interest in the result, and you should read it that way.
+
 ## How to vet someone who claims AI visibility expertise
 
 This is our recommendation, not an industry standard. With no independent certification to lean on, you vet by evidence. Ask for:
@@ -120,6 +130,6 @@ Skip the stunt. Being named, being cited with a link and being described accurat
 What we recommend instead:
 
 - **Check what answers say now.** An [AI visibility audit](/ai-visibility-audit/) records which questions name you, what the answers say and which sources they cite.
-- **Cover Google's basics.** Google's guidance for AI features is ordinary Search practice: crawlable, indexed pages, important content available as text, structured data that matches the visible page, and up-to-date Business Profile information.
+- **Cover Google's basics.** Google's 2026 guide still builds on ordinary Search practice: crawlable, indexed, snippet-eligible pages. It also requires the site to be included in Search generative AI features in Search Console. It says structured data is not required for generative AI search, and that Google Business Profiles can help products and services appear in AI responses.
 - **Fix the sources answers rely on.** If an answer cites an outdated directory listing or profile, correct that page where you can.
 - **Back claims with evidence.** A claim other people can check holds up better than a title you gave yourself.
