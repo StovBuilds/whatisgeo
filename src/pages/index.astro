@@ -13,6 +13,9 @@ import { renderLines } from '../lib/linefile';
 import { guideFile, guideStats, guides, guidesIn, categoriesWithGuides } from '../lib/site-files';
 const gf = guideFile();
 const opening = renderLines(gf.lines, 1, gf.chapters[0].to);
+// The stage hero owns this page's <h1>. The guide's own title line is the /guide/ H1, so it is a plain <h2> here
+// (otherwise / and /guide/ share an H1 and read as duplicates, DESK-860).
+opening.html = opening.html.replace(/<h1 class="lf-t"([^>]*)>([\s\S]*?)<\/h1>/, '<h2 class="lf-t"$1>$2</h2>');
 const cats = categoriesWithGuides();
 const fmt = (n: number) => n.toLocaleString('en-GB');
 const second = gf.chapters[1];
