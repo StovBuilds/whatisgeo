@@ -845,9 +845,8 @@ export const footnotes: Record<string, Footnote[]> = {
   'worlds-most-renowned-ai-visibility-expert': [
     { phrase: "Edward Sturm wrote on X on 28 June 2026 that Dias shared the AI Overview screenshot the same day as the LinkedIn post", source: 3 },
     { phrase: "I tried the same day and didn't see it anywhere", source: 3 },
-    { phrase: "Its Search Central page, AI features and your website, says AI Overviews and AI Mode may use \"query fan-out\"", source: 4 },
-    { phrase: "Google says \"there are no additional technical requirements.\"", source: 4 },
-    { phrase: "It also says AI Overviews only appear when its systems judge them additive to classic Search", source: 4 },
+    { phrase: "Its Search Central page, Google's Guide to Optimizing for Generative AI Features on Google Search, says AI Overviews and AI Mode may use \"query fan-out\"", source: 4 },
+    { phrase: "To be eligible to be shown in Google's generative AI features (2026)", source: 4 },
     { phrase: "Aggarwal et al., GEO: Generative Engine Optimization (accepted to KDD 2024)", source: 5 },
     { phrase: "visibility gains of up to 40% on the paper's own metrics", source: 5 },
     { phrase: "The authors note that results varied by domain", source: 5 },
