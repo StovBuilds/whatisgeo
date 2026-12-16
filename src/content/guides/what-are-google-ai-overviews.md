@@ -38,7 +38,7 @@ faq:
   - q: "Does blocking Google-Extended remove my site from AI Overviews?"
     a: "No. Google's crawler documentation says Google-Extended does not affect a site's inclusion in Google Search. It controls use in Gemini model training and in grounding for Gemini Apps and Vertex AI. Googlebot and the snippet controls are what apply to Search."
 published: 2026-10-18
-updated: 2026-10-18
+updated: 2026-12-10
 status: "published"
 ---
 They do not appear on every search. Google says AI Overviews are shown only when its systems decide they add something to the classic results, so on many queries there is none. This page sticks to what Google has documented and labels each point as one of three things: Google's own documentation, a research finding, or our recommendation.

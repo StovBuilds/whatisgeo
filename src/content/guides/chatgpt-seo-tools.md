@@ -34,7 +34,7 @@ faq:
   - q: "Does Google penalise content written with ChatGPT?"
     a: "Google says appropriate use of AI or automation is not against its guidelines and that it rewards high-quality content however it is produced. Using AI to generate many pages without adding value for users may breach its spam policy on scaled content abuse, and Google says to fact-check AI content before publishing."
 published: 2026-10-20
-updated: 2026-10-20
+updated: 2026-12-10
 status: "published"
 ---
 Work out which job you need before you compare anything. If you want help writing and analysing SEO material, ChatGPT itself is the tool and its limits come from what it can see. If you want to know whether ChatGPT recommends you, you need a separate check that asks it questions and records the answers.

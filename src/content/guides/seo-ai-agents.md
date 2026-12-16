@@ -38,7 +38,7 @@ faq:
   - q: "Will an SEO AI agent get my site cited in ChatGPT or AI Overviews?"
     a: "Nobody can promise that. Google says there are no special optimisations needed to appear in AI Overviews or AI Mode beyond SEO best practice, so an agent can help you audit and track, but it does not control whether you are cited."
 published: 2026-10-23
-updated: 2026-10-23
+updated: 2026-12-10
 status: "published"
 ---
 There is no standard definition, so the useful question is what a given agent is allowed to do on its own. Reading and reporting carries little risk. Publishing or editing live pages without a person checking first is where Google's spam and AI content policies come in.

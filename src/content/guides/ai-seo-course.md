@@ -48,7 +48,7 @@ faq:
   - q: "Do I need a course, or can I learn this from documentation?"
     a: "You can learn a lot from documentation alone, because the platforms publish their requirements. A course saves time and adds structure, and you should still read the primary sources."
 published: 2026-10-23
-updated: 2026-10-23
+updated: 2026-12-10
 status: "published"
 ---
 Before you compare courses, decide which of the two skills you are paying to learn. Then judge the syllabus on whether its claims can be checked. A course that cannot show where its advice comes from is asking you to trust it, and this subject changes too often for that to be safe.

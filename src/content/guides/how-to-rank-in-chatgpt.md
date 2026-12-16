@@ -31,7 +31,7 @@ faq:
   - q: "Can I pay to rank higher in ChatGPT?"
     a: "OpenAI's documentation mentions ads on ChatGPT, but nothing we read says paying changes which sources ChatGPT search cites. OpenAI's help centre says placement in search results is not guaranteed, so be wary of anyone who sells guaranteed placement."
 published: 2026-10-18
-updated: 2026-10-18
+updated: 2026-12-10
 status: "published"
 ---
 "Rank" is a search engine word. Google shows an ordered list of results. ChatGPT gives one answer, sometimes with citations, and OpenAI's own help centre says that placement in its search results is not guaranteed. A better question is what makes your site eligible to be cited, and what improves the odds once it is.

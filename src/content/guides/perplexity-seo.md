@@ -32,7 +32,7 @@ faq:
   - q: "Is SEO dead now with AI?"
     a: "No. Perplexity describes searching the web and citing the pages it uses, so pages that can be crawled and clearly answer a question still matter. What has changed is that a reader may meet you inside a cited answer before they visit your site."
 published: 2026-10-18
-updated: 2026-10-18
+updated: 2026-12-10
 status: "published"
 ---
 Perplexity works like a search engine that writes an answer, so the work starts where ordinary SEO starts: can its crawler reach your page, and does the page clearly answer the question someone asked? Perplexity does not publish ranking factors beyond that, so this page puts every claim into one of three groups. **Documented** means Perplexity or a standards body publishes it. **Researched** means a peer-reviewed paper tested it, under conditions we state. **Recommended** is our own advice, labelled as such.

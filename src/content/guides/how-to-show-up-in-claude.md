@@ -36,7 +36,7 @@ faq:
   - q: "How can I check whether Claude mentions my business?"
     a: "Ask Claude a fixed set of buyer questions in fresh chats, several times, with web search on (and off where you can). Log whether you are named or cited and who else appears. Repeat over time and after any site change."
 published: 2026-10-18
-updated: 2026-10-18
+updated: 2026-12-10
 status: "published"
 ---
 Claude can mention you through two routes: what a model learned in training, and what it finds when it searches the live web. Anthropic documents the crawlers behind both routes and how to control them with robots.txt. It publishes nothing about how Claude chooses which businesses to name. So this page labels every claim. **Documented** means Anthropic or a standards body publishes it. **Researched** means a peer-reviewed paper tested it, under conditions we state. **Recommended** is our own advice.

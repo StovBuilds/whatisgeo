@@ -33,7 +33,7 @@ faq:
   - q: "Can I see AI Mode traffic in Search Console?"
     a: "Not separately. It is counted in the Performance report under the Web search type, and a click on a link to an external page in AI Mode counts as a click."
 published: 2026-10-18
-updated: 2026-10-18
+updated: 2026-12-10
 status: "published"
 ---
 In practice, ordinary SEO done properly is what counts: AI Mode links to pages that are in Google's Search index. Three documented things deserve your attention: who is eligible, the snippet controls that decide what AI Mode may use, and how its traffic shows up in Search Console. Throughout, we say which claims come from Google's documentation, which come from research and which are our own recommendation.

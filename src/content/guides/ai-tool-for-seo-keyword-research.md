@@ -34,7 +34,7 @@ faq:
   - q: "Should I use AI to cluster keywords?"
     a: "Yes, as a first pass. Read every group before you act on it, because a model can merge topics that need separate pages. If you use Keyword Planner, compare its grouping with the model's."
 published: 2026-10-30
-updated: 2026-10-30
+updated: 2026-12-10
 status: "published"
 ---
 Keyword research is really three jobs, and AI suits two of them. Coming up with ideas and grouping them are language tasks a model does well. Demand data has to come from a source that records real searches, such as Google Keyword Planner or your own Search Console account.

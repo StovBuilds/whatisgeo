@@ -28,7 +28,7 @@ faq:
   - q: "Does a high readiness score mean AI will cite me?"
     a: "No. A readiness score is about access and structure, and it cannot tell you what an assistant chooses to say. Google, for example, says being indexed and eligible for a snippet makes a page eligible for AI Overviews and AI Mode, and it promises nothing beyond eligibility."
 published: 2026-10-18
-updated: 2026-10-18
+updated: 2026-12-10
 status: "published"
 ---
 Whatever a checker reports, whether a percentage, a grade or a list of mentions, comes from a small number of answers collected on one day for the questions the tool chose. That makes it a useful snapshot and a poor verdict. This page explains the three kinds of checker, what each can and cannot show, and how to run your own check for free.

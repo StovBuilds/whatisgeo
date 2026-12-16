@@ -28,7 +28,7 @@ faq:
   - q: "How long should a trial take to judge a tool?"
     a: "No standard exists. We suggest about an hour of structured testing per tool as a starting point, with more time on the tasks where two tools came out close."
 published: 2026-10-22
-updated: 2026-10-22
+updated: 2026-12-10
 status: "published"
 ---
 Ease of use depends on who is using the tool and for what, so the only verdict worth having is one you reach on your own tasks. Below is a test you can run on any tracker in about an hour, with a task list, a scoring sheet and notes on how different kinds of tool tend to behave.

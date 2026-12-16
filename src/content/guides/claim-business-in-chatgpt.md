@@ -28,7 +28,7 @@ faq:
   - q: "When will Business Agents be available in the UK?"
     a: "OpenAI has not given a date. For now they are for eligible ecommerce and online service businesses in the US with a website."
 published: 2026-11-10
-updated: 2026-11-10
+updated: 2026-12-10
 status: "published"
 ---
 Whether you can claim today depends on what kind of business you run, and Business Agents are not open to any UK business yet. Below: the claim steps OpenAI documents, what you can change, how to read the new numbers for generative engine optimisation (GEO), and what is still unknown.

@@ -50,7 +50,7 @@ faq:
   - q: "Do I need to pay for an AI SEO tool at all?"
     a: "Not to start, in our view. The free first-party reports, markup tests and a hand-run prompt check cover the basics. Pay when you hit a specific gap you cannot close by hand."
 published: 2026-10-26
-updated: 2026-10-26
+updated: 2026-12-10
 status: "published"
 ---
 Start with the free reports the search engines provide for your own site. Then add free checking tools and a manual look at AI answers. Almost anything else sold as a "free AI SEO tool" is a capped tier or a trial. Either is fine to use, as long as you know which one you are looking at.

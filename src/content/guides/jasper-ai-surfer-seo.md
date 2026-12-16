@@ -46,7 +46,7 @@ faq:
   - q: "Does Surfer SEO write content on its own?"
     a: "Yes. Surfer documents a feature called Surfer AI that generates full articles, which you can start from the Content Editor. Check Surfer's help centre to see what your plan includes."
 published: 2026-10-30
-updated: 2026-10-30
+updated: 2026-12-10
 status: "published"
 ---
 One produces words. The other compares those words with what already ranks. Everything this page says about either product comes from that vendor's own pages, which we read on 30 October 2026.

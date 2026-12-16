@@ -37,7 +37,7 @@ faq:
   - q: "How do you start with generative engine optimization?"
     a: "Start with access: check indexing and snippet eligibility, then decide bot by bot what robots.txt allows. After that, put answers first, name your sources, and describe your business the same way everywhere."
 published: 2026-10-18
-updated: 2026-10-18
+updated: 2026-12-10
 status: "published"
 ---
 In plain terms, GEO asks one question of every important page: could a system that writes answers instead of listing links fetch this page, make sense of it and name it as a source? Most of the work is ordinary good publishing, and so far the formal research behind the term is one benchmark study.

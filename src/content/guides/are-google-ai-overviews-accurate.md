@@ -32,7 +32,7 @@ faq:
   - q: "Can I correct what an AI Overview says about my business?"
     a: "You cannot edit it directly. You can report it, keep your Business Profile and website facts accurate and consistent, and fix wrong details on other sites. None of these guarantees a correction or a timeframe."
 published: 2026-10-18
-updated: 2026-10-18
+updated: 2026-12-10
 status: "published"
 ---
 It depends on the question, and on whether an answer still counts as accurate when the pages it cites do not back it up. In the one large outside test we could trace to its original write-up, only 39% of overviews were both correct and fully supported by their cited sources. In practice, treat an overview as a lead and check anything that matters.
