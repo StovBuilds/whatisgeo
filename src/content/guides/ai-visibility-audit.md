@@ -40,7 +40,7 @@ faq:
   - q: "Can an audit guarantee my site will be mentioned by ChatGPT?"
     a: "No. None of the platform documents we read promises inclusion or a timeframe. An audit shows a snapshot and finds fixable problems, such as blocking OAI-SearchBot, which OpenAI says keeps a site out of ChatGPT search answers."
 published: 2026-10-18
-updated: 2026-10-18
+updated: 2026-12-10
 status: "published"
 ---
 There are five steps. Check that AI crawlers and search indexes can reach your pages, write a set of real buyer questions, put them to each AI tool several times, then map the sources the answers cite and check every fact stated about you. "AI SEO audit" and "GEO audit" are other names for the same job, and the checks stay the same whatever you call it.

@@ -37,7 +37,7 @@ faq:
   - q: "Can I hide AI Overviews in Chrome without an extension?"
     a: "Yes. Choose the Web filter after each search, or add a custom search engine in Chrome's settings that opens the Web view and make it your default. That shortcut relies on an address parameter Google does not document, so it may stop working."
 published: 2026-10-19
-updated: 2026-11-10
+updated: 2026-12-10
 status: "published"
 ---
 Every one of these extensions works the same way. It edits the Google results page inside your browser after the page arrives, so the AI Overview is still produced and simply not shown to you. Before you install one, ask three questions: what can it access, what does its developer declare about your data, and is anyone keeping it up to date?

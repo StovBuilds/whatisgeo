@@ -46,7 +46,7 @@ faq:
   - q: "Is it safe to promote my business on Reddit?"
     a: "Only within Reddit's rules. They ask for authentic participation, and the spam policy asks people whose posts are mostly links to their own business to post less often or use Reddit's advertising. Using several accounts or manipulating votes breaks the rules. Check each community's rules first."
 published: 2026-10-18
-updated: 2026-10-18
+updated: 2026-12-10
 status: "published"
 ---
 What has actually been documented is a short list: two licensing deals, Google's general guidance on its AI features, and Reddit's own rules. Most of the rest is vendor measurement or advice. This page labels every claim as one of three kinds. **Documented** means Reddit, Google or OpenAI say it themselves. **Measured** means a study found it, under conditions we state. **Recommended** is our own advice.

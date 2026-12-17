@@ -36,7 +36,7 @@ faq:
   - q: "Can I trust vendor statistics about AI visibility?"
     a: "Treat them as the vendor's own claims, because that is what they are. Look for a stated method, a sample size and a date, and attribute the figure to the vendor wherever you repeat it."
 published: 2026-10-21
-updated: 2026-10-21
+updated: 2026-12-10
 status: "published"
 ---
 Any ranking that names one tool the most accurate needs a public method behind it, and the pages that rank for this question don't show one. What you can do is test any tool yourself in an afternoon, using your own prompts, your own manual checks and your own analytics.

@@ -46,7 +46,7 @@ faq:
   - q: "How do I add llms.txt to WordPress or Shopify?"
     a: "On WordPress, Yoast SEO can generate one under Settings, Site Features, AI tools, LLMS.txt, or you can upload a file to your site root. On Shopify, the platform serves /llms.txt by default, and you customise it through an agents.md.liquid or llms.txt.liquid theme template."
 published: 2026-10-18
-updated: 2026-10-18
+updated: 2026-12-10
 status: "published"
 ---
 The whole job takes an afternoon: pick a short list of your best pages, write them up in the format below, and get the file to load at yourdomain.com/llms.txt. Before you start, check whether your platform already makes one for you. Shopify does by default, and Yoast SEO can do it on WordPress.

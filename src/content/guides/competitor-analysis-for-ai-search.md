@@ -32,7 +32,7 @@ faq:
   - q: "Can I copy what a competitor does to get cited?"
     a: "You can learn from it. Look at what their cited page does for the buyer's question, then make a better page for the same question. Copying tells you nothing about which element mattered, and nothing guarantees a citation."
 published: 2026-10-27
-updated: 2026-10-27
+updated: 2026-12-10
 status: "published"
 ---
 The useful output is a spreadsheet you built yourself: who each assistant names for your buyers' questions, which pages it cites, and how it describes each brand. Do that by hand first. Then you know what a tool would need to repeat, and you can judge whether its numbers hold up.

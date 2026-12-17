@@ -36,7 +36,7 @@ faq:
   - q: "Is there a ranking or certification for AI visibility experts?"
     a: "We found no recognised independent certification, licence or objective ranking in the sources we checked. Course providers issue their own certificates, and 'top experts' lists we read gave no reproducible method."
 published: 2026-10-27
-updated: 2026-10-27
+updated: 2026-12-10
 status: "published"
 ---
 No award, register or independent ranking stands behind the title. As far as we can trace, it started as a joke, so the more useful question is how to tell real expertise from one well-placed sentence.

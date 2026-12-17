@@ -35,7 +35,7 @@ faq:
   - q: "Should I use an AI humaniser to get past a detector?"
     a: "We do not recommend it. Rewriting for a classifier does nothing for accuracy or value, which is what Google's guidance asks for. Time spent fact-checking and adding first-hand detail does more for readers."
 published: 2026-10-19
-updated: 2026-10-19
+updated: 2026-12-10
 status: "published"
 ---
 The score shows how closely a text resembles machine writing, as judged by Surfer's model. It cannot tell you who wrote the text, and Google does not say it measures anything like it. This page keeps three kinds of claim apart: what Surfer says about its own tool (vendor claims), what independent research and OpenAI's own experience show about AI detection, and what Google documents about AI-generated content.

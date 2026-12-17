@@ -32,7 +32,7 @@ faq:
   - q: "Does blocking GPTBot keep me out of ChatGPT search?"
     a: "Not according to OpenAI. Its crawler page says each robots.txt setting is independent, so you can allow OAI-SearchBot for search while disallowing GPTBot, which collects content that may be used for training."
 published: 2026-10-18
-updated: 2026-10-18
+updated: 2026-12-10
 status: "published"
 ---
 For a site owner, the useful part is the citations. They are the only route by which ChatGPT sends a reader to your page. OpenAI documents one thing you control, crawler access, and says plainly that placement is not guaranteed.

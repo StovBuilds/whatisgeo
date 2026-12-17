@@ -42,7 +42,7 @@ faq:
   - q: "Can any tool guarantee my site is cited by ChatGPT or Google AI Overviews?"
     a: "No. No tool controls what an engine writes. Google documents that AI Overviews and AI Mode have no extra technical requirements beyond being indexed and eligible for a snippet, and that specific optimisation isn't required."
 published: 2026-10-18
-updated: 2026-10-18
+updated: 2026-12-10
 status: "published"
 ---
 Before you compare products, work out which problem you have. You may not know whether AI answers mention you, you may suspect crawlers can't reach your pages, or you may need help with content. Each one needs a different kind of tool, and the platforms already give you some of the data free.

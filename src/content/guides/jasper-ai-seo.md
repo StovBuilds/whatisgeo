@@ -44,7 +44,7 @@ faq:
   - q: "Do I need Surfer SEO as well as Jasper?"
     a: "Not necessarily. Jasper documents its own optimisation agents and a Semrush integration, so check whether those cover what you need before paying for a second tool."
 published: 2026-10-31
-updated: 2026-11-10
+updated: 2026-12-10
 status: "published"
 ---
 Jasper helps with the writing side of SEO, and on its Business plan it also reports on how AI assistants mention your brand. Whether any of that becomes rankings or citations depends on the pages you publish, and Google judges those the same way whoever or whatever wrote them. This page keeps three kinds of claim apart: what Jasper says about its own features (vendor claims, read on 31 October 2026), what Google documents, and our own recommendations.

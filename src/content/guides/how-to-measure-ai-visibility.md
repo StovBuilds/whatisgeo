@@ -41,7 +41,7 @@ faq:
   - q: "Is there a single AI visibility score I can rely on?"
     a: "No. Answers vary between runs and between features, and Bing says its own AI Performance report does not measure rankings. Track mention, citation and accuracy rates over repeated runs, and look at how they change over time."
 published: 2026-10-18
-updated: 2026-10-18
+updated: 2026-12-10
 status: "published"
 ---
 No single check tells you where you stand, because the same question can get a different answer on the next run. So this method rests on repeated samples, scored the same way every time and checked against data you already own. You can do all of it by hand with a spreadsheet. The five steps below take you from a blank sheet to a baseline you can compare month to month.

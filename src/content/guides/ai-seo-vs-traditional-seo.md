@@ -40,7 +40,7 @@ faq:
   - q: "How can I tell whether AI search is sending my site any visibility?"
     a: "For Google, Search Console's Generative AI performance report shows how often links to your site appeared in AI Overviews and AI Mode. It reports impressions only; clicks from those features are counted within the Performance report under the Web search type. For ChatGPT, Claude, Perplexity and others, you have to check the answers to your buyers' questions yourself or with a tracking tool."
 published: 2026-10-29
-updated: 2026-10-29
+updated: 2026-12-10
 status: "published"
 ---
 The difference depends on which meaning is in play: AI-assisted SEO changes only how the work gets done, while optimising for AI answers changes where you want your pages to appear. In both cases the platforms' own rules point back to the foundations traditional SEO already covers, though each meaning rests on different evidence and carries different risks.

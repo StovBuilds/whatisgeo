@@ -35,7 +35,7 @@ faq:
   - q: "Can anyone guarantee my site will be cited in AI answers?"
     a: "No. Google, OpenAI, Anthropic and Perplexity describe eligibility and controls, and none of them promises inclusion. Treat anyone offering a guarantee with caution."
 published: 2026-10-18
-updated: 2026-10-18
+updated: 2026-12-10
 status: "published"
 ---
 When someone says "AI SEO", first find out which job they mean, because the advice for each is different. For the visibility job, Google's own documentation says its AI features need no special optimisation beyond normal SEO. The other AI companies document crawlers you can allow or block.

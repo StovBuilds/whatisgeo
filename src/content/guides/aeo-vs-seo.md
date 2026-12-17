@@ -35,7 +35,7 @@ faq:
   - q: "How do I measure whether AEO is working?"
     a: "For Google, use the Generative AI performance report in Search Console, which Google's guide points to. For other assistants, run your buyers' real questions on a schedule, record whether you are named or cited and whether the details are right, and look for a trend over time."
 published: 2026-10-18
-updated: 2026-10-18
+updated: 2026-12-10
 status: "published"
 ---
 Treat AEO as an emphasis within SEO. It rests on the same foundations, pages that can be crawled, indexed and understood, and adds attention to how cleanly each page answers a specific question, so a system assembling an answer can quote it or name you.

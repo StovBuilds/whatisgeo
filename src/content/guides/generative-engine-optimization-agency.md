@@ -38,7 +38,7 @@ faq:
   - q: "Do I need an agency for GEO or can I do it in-house?"
     a: "Often you can do it in-house. Checking crawler access, improving key pages and adding basic markup are within reach of most capable teams; an agency helps most when you lack capacity, technical help or an outside view on measurement."
 published: 2026-10-18
-updated: 2026-10-18
+updated: 2026-12-10
 status: "published"
 ---
 Before you talk to any agency, know that the work is mostly ordinary website work you can check, and the platforms decide the outcome. Google says plainly that "indexing and serving isn't guaranteed" even for pages that meet all its requirements, so a good agency sells a method and a way of measuring it, and a bad one sells certainty.

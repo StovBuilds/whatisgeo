@@ -42,7 +42,7 @@ faq:
   - q: "Is FAQ markup still worth adding?"
     a: "Google's changelog says the FAQ rich result has stopped appearing in Search since 7 May 2026, and the HowTo rich result was removed in 2023. FAQPage is still a valid Schema.org type, so marking up real, visible FAQs does no harm, but do not expect a Google rich result from it."
 published: 2026-10-18
-updated: 2026-10-18
+updated: 2026-12-10
 status: "published"
 ---
 Schema markup labels the facts on a page so software can read them without guessing. It cannot win you a place in an AI answer by itself, and nobody can promise you that place. Most claims you will read about it fall into one of three groups: what the platforms document, what research has tested, and what is simply sensible practice. This page keeps the three apart and tells you which is which.

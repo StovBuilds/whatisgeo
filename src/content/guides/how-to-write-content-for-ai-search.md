@@ -36,7 +36,7 @@ faq:
   - q: "Can I use AI to write content for AI search?"
     a: "You can, as long as the result is accurate, specific and useful to the reader. Google's people-first guidance asks you to consider who made the content, how and why, so check every fact and add what only you know before you publish."
 published: 2026-10-18
-updated: 2026-10-18
+updated: 2026-12-10
 status: "published"
 ---
 No platform documents a special writing style for AI search. What Google and OpenAI publish is short and familiar, the main study tested rewrites under lab conditions, and most of the confident rules online have nothing public behind them. This page sorts the advice into three groups. **Documented** means a platform says it. **Research** means a named study found it, under conditions we state. **Recommended** is our own advice, labelled as ours.

@@ -37,7 +37,7 @@ faq:
   - q: "Can I guarantee ChatGPT will mention my site?"
     a: "No. You can let OpenAI's search crawler reach your pages and make them worth quoting, but no one outside OpenAI controls what an answer includes, and OpenAI offers no guarantee."
 published: 2026-10-18
-updated: 2026-10-18
+updated: 2026-12-10
 status: "published"
 ---
 In practice, LLM SEO means two jobs: letting AI search tools reach and understand your pages, and writing pages clear enough to quote. Most of that is SEO you may already be doing. The rest of this page sorts the usual tactics by how much evidence stands behind each one.
