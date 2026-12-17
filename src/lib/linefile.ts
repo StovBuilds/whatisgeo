@@ -9,6 +9,8 @@ import { marked } from 'marked';
 
 export type Src = { label: string; url: string };
 export type Footnote = { phrase: string; source: number };
+/** A diagram shown on the page beside a heading (src/data/figures.ts). Not a line of the file, so it has no number. */
+export type Figure = { heading: string; where: 'before' | 'after'; label: string; render: (lines: string[]) => string };
 export interface RenderOpts {
   /** The page's sources, numbered from 1 in this order. */
   sources?: Src[];
@@ -20,6 +22,8 @@ export interface RenderOpts {
   tableLabel?: (line: number) => string | undefined;
   /** Line number of a `> …` line to set as "The short answer". */
   leadLine?: number;
+  /** Diagrams to place beside headings (src/data/figures.ts). A heading that is not in the rendered range throws. */
+  figures?: Figure[];
   /** The note for a front matter block at the top of the file. */
   frontMatterNote?: string;
 }
@@ -119,6 +123,11 @@ function snippet(code: string, label: string, prompt: boolean) {
   return `<span class="ds-code-snippet lf-snip" data-variant="jstov" data-overflow="wrap" role="group" aria-label="${esc(label)}">${prompt ? '<span class="ds-code-snippet__prompt" aria-hidden="true">$</span>' : ''}<code class="ds-code-snippet__code">${esc(code)}</code><button class="ds-button-secondary ds-code-snippet__copy" data-variant="ghost-text" data-size="sm" type="button" data-copy="${esc(code)}"><span class="ds-button-secondary__label ds-code-snippet__copy-idle">Copy</span><span class="ds-button-secondary__label ds-code-snippet__copy-done">Copied ✓</span></button><span class="ds-code-snippet__status ds-sr-only" aria-live="polite"></span></span>`;
 }
 
+/** A diagram row: same gutter as a line, but no number and no #L id, because it is not in the served file. */
+function figureRow(f: Figure, lines: string[]) {
+  return `<figure class="lf-l lf-fig" data-kind="fig" role="group" aria-label="${esc(f.label)}">${num('')}${mark('')}<div class="lf-t lf-fig__body">${f.render(lines)}</div></figure>`;
+}
+
 /** Render lines [start, end] (1-based, inclusive) of a file as numbered rows. */
 export function renderLines(lines: string[], start: number, end: number, opts: RenderOpts = {}) {
   const cited = citations(lines, start, end, opts);
@@ -135,6 +144,7 @@ export function renderLines(lines: string[], start: number, end: number, opts: R
     n = close + 1;
   }
   let inMeta = true, lastHeading = '';
+  const placed = new Set<Figure>();
   while (n <= end) {
     const raw = lines[n - 1]; const s = raw.trim();
     if (/^(```|~~~)/.test(s)) {
@@ -162,7 +172,11 @@ export function renderLines(lines: string[], start: number, end: number, opts: R
       const depth = h[1].length, id = opts.headingId?.(h[2], depth, n);
       if (depth > 1) inMeta = false;
       lastHeading = plainMd(h[2]);
+      const figs = (opts.figures ?? []).filter(f => f.heading === lastHeading);
+      figs.forEach(f => placed.add(f));
+      for (const f of figs) if (f.where === 'before') out.push(figureRow(f, lines));
       out.push(row(n, inline(h[2], opts), `h${depth}`, h[1], '', 'div', `h${depth}`, id ? ` id="${esc(id)}"` : ''));
+      for (const f of figs) if (f.where === 'after') out.push(figureRow(f, lines));
       n++; continue;
     }
     if (/^(\d+\.|[-*]) /.test(s)) {
@@ -204,6 +218,7 @@ export function renderLines(lines: string[], start: number, end: number, opts: R
     out.push(row(n, inline(s, opts, notesOn(n)), 'p', '', attrsFor(n)));
     n++;
   }
+  for (const f of opts.figures ?? []) if (!placed.has(f)) throw new Error(`figure "${f.label}": no heading "${f.heading}" in lines ${start}-${end}`);
   return { html: out.join('\n'), cited };
 }
 

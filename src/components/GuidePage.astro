@@ -7,6 +7,7 @@ import FileRail from './FileRail.astro';
 import FileBar from './FileBar.astro';
 import { site } from '../data/content';
 import { footnotes } from '../data/footnotes';
+import { figures } from '../data/figures';
 import { renderLines } from '../lib/linefile';
 import { guideBySlug, categoryOf, type Guide } from '../lib/guides';
 import { guideFileOf, guideStats } from '../lib/site-files';
@@ -14,7 +15,7 @@ interface Props { entry: Guide }
 const { entry: g } = Astro.props;
 const cat = categoryOf(g.fm.category);
 const file = guideFileOf(g);
-const doc = renderLines(file.lines, 1, file.count, { sources: g.fm.sources, footnotes: footnotes[g.slug], headingId: file.headingId, leadLine: file.leadLine });
+const doc = renderLines(file.lines, 1, file.count, { sources: g.fm.sources, footnotes: footnotes[g.slug], figures: figures[g.slug], headingId: file.headingId, leadLine: file.leadLine });
 const related = (g.fm.related ?? []).map(s => guideBySlug(s)!).filter(Boolean);
 const fmtDate = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 const fmt = (n: number) => n.toLocaleString('en-GB');

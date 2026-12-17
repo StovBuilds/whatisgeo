@@ -71,3 +71,21 @@ test('tables stack on phones: every body cell carries its column label', () => {
   assert.match(html, /data-label="GEO"/);
   assert.match(html, /scope="row">Goal/);
 });
+
+test('a figure is an unnumbered row beside its heading, and a missing heading fails', () => {
+  const file = ['# T', '', '## One', '', 'Body.', '', '## Two', '', 'More.'];
+  const fig = (heading: string, where: 'before' | 'after') => ({ heading, where, label: 'Diagram: x', render: () => '<svg></svg>' });
+  const { html } = renderLines(file, 1, 9, { figures: [fig('One', 'after'), fig('Two', 'before')] });
+  const rows = html.split('\n');
+  assert.deepEqual(rows.map(r => /data-kind="([^"]+)"/.exec(r)![1]), ['h1', 'h2', 'fig', 'p', 'fig', 'h2', 'p']);
+  for (const r of rows.filter(r => r.includes('data-kind="fig"'))) { assert.ok(!/id="L\d+"/.test(r)); assert.ok(r.includes('<span class="lf-n" aria-hidden="true"></span>')); }
+  assert.throws(() => renderLines(file, 1, 9, { figures: [fig('Nope', 'after')] }), /no heading "Nope"/);
+});
+
+test('every placed figure names a heading its guide has', async () => {
+  const { figures } = await import('../src/data/figures.ts');
+  for (const [slug, figs] of Object.entries(figures)) {
+    const md = readFileSync(new URL(`../src/content/guides/${slug}.md`, import.meta.url), 'utf8');
+    for (const f of figs) assert.ok(md.split('\n').some(l => l.replace(/^#+ /, '').trim() === f.heading), `${slug}: no heading "${f.heading}"`);
+  }
+});
