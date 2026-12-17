@@ -296,3 +296,53 @@ body { overflow-x: clip; }
    citation-sources: __name always clamps to 2 lines; a reference list needs the whole title) */
 .lf-sources .ds-citation-sources__card { flex-direction: column; }
 .lf-sources .ds-citation-sources__name { -webkit-line-clamp: unset; line-clamp: none; display: block; overflow: visible; }
+
+/* ---------------------------------------------------------------- figures (src/data/figures.ts)
+   A diagram beside a heading. Same gutter as a line, no number: it is on the page, not in the .md. Inline SVG, tokens only. */
+.lf-l.lf-fig { grid-template-columns: var(--lf-num) var(--lf-mark) minmax(0, calc(var(--lf-measure) + 8rem)); align-items: start; }
+.lf-doc > .lf-fig { margin-block: var(--ds-space-6); }
+.lf-doc > .lf-fig + .lf-l[data-kind="h2"] { margin-block-start: var(--ds-space-8); }
+.lf-fig__body { container-type: inline-size; display: grid; gap: var(--ds-space-4); padding: var(--ds-space-5); border: var(--ds-border-width) solid var(--ds-rule); border-radius: var(--ds-radius-sm); }
+.lf-fig__cap { font-family: var(--ds-font-mono); font-size: var(--ds-text-xs); line-height: var(--ds-lh-body); color: var(--ds-ink-muted); }
+/* the step flow */
+.lf-flow { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); margin: 0; padding: 0; list-style: none; }
+.lf-flow__step { display: grid; align-content: start; gap: var(--ds-space-3); min-inline-size: 0; }
+.lf-flow__track { display: flex; align-items: center; }
+.lf-flow__node { flex: none; display: block; }
+.lf-flow__node circle { fill: none; stroke: var(--ds-accent); stroke-width: 1.5; }
+.lf-flow__node text { fill: var(--ds-accent-ink); font-family: var(--ds-font-mono); font-size: 14px; font-weight: var(--ds-weight-medium); }
+.lf-flow__line { flex: 1; block-size: 0; border-block-start: var(--ds-border-width) solid var(--ds-rule-strong, var(--ds-rule)); margin-inline-start: var(--ds-space-2); }
+.lf-flow__head { flex: none; display: block; margin-inline-end: var(--ds-space-2); }
+.lf-flow__head path { fill: none; stroke: var(--ds-ink-muted); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.lf-flow__t { padding-inline-end: var(--ds-space-3); font-size: var(--ds-text-sm); line-height: var(--ds-lh-body); color: var(--ds-ink); text-decoration: none; }
+.lf-flow__t:hover { color: var(--ds-accent-ink); text-decoration: underline; text-underline-offset: 3px; }
+.lf-flow__t:focus-visible { outline: var(--ds-ring-width) solid var(--ds-ring); outline-offset: 2px; border-radius: var(--ds-radius-sm); }
+@container (max-width: 600px) {
+  .lf-flow { grid-template-columns: minmax(0, 1fr); }
+  .lf-flow__step { grid-template-columns: 36px minmax(0, 1fr); align-items: start; gap: 0 var(--ds-space-3); }
+  .lf-flow__track { flex-direction: column; align-self: stretch; }
+  .lf-flow__line { inline-size: 0; block-size: auto; min-block-size: var(--ds-space-4); border-block-start: 0; border-inline-start: var(--ds-border-width) solid var(--ds-rule-strong, var(--ds-rule)); margin: var(--ds-space-1) 0; }
+  .lf-flow__head { display: none; }
+  .lf-flow__t { padding: var(--ds-space-2) 0 var(--ds-space-4); }
+}
+/* ranked list vs one answer */
+.lf-vs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--ds-space-5); }
+@container (max-width: 600px) { .lf-vs { grid-template-columns: minmax(0, 1fr); gap: var(--ds-space-8); } }
+.lf-vs__p { display: grid; gap: var(--ds-space-2); align-content: start; min-inline-size: 0; }
+.lf-vs__h { margin: 0; font-family: var(--ds-font-display); font-weight: var(--ds-heading-weight); font-size: var(--ds-text-md, 1rem); color: var(--ds-ink); }
+.lf-vs__s { margin: 0; font-size: var(--ds-text-sm); line-height: var(--ds-lh-body); color: var(--ds-ink-2, var(--ds-ink-muted)); }
+.lf-vs__svg { display: block; inline-size: 100%; block-size: auto; }
+.lf-vs__svg text { font-family: var(--ds-font-sans); font-size: 11.5px; }
+.fg-frame { fill: none; stroke: var(--ds-rule); }
+.fg-bar, .fg-card, .fg-src { fill: none; stroke: var(--ds-rule-strong, var(--ds-rule)); }
+.fg-glass { fill: none; stroke: var(--ds-ink-muted); stroke-width: 1.5; stroke-linecap: round; }
+.fg-line { fill: var(--ds-ink-muted); opacity: .32; }
+.fg-link { fill: var(--ds-ink-muted); opacity: .7; }
+.fg-link--on { fill: var(--ds-accent); opacity: 1; }
+.fg-hl { fill: var(--ds-accent-tint); stroke: var(--ds-accent); }
+.fg-chip { fill: var(--ds-ink-muted); opacity: .45; }
+.fg-chip--on { fill: var(--ds-accent); opacity: 1; }
+.fg-out { fill: none; stroke: var(--ds-ink-muted); stroke-dasharray: 4 3; }
+.fg-on { fill: var(--ds-accent-ink); font-weight: var(--ds-weight-medium); }
+.fg-mute { fill: var(--ds-ink-muted); }
+@media (forced-colors: active) { .fg-line, .fg-link, .fg-chip { fill: CanvasText; } .fg-hl { stroke: Highlight; } }
