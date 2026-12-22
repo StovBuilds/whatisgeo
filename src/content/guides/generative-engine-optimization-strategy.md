@@ -26,6 +26,8 @@ sources:
     url: "https://arxiv.org/abs/2311.09735"
   - label: "Aggarwal et al., GEO: Generative Engine Optimization, full text (HTML)"
     url: "https://arxiv.org/html/2311.09735v3"
+  - label: "Search Console Help: Generative AI performance report (Search)"
+    url: "https://support.google.com/webmasters/answer/16984139"
 faq:
   - q: "What is a generative engine optimisation strategy?"
     a: "It is a short set of written decisions: which buyer questions matter, which AI platforms your buyers use, what you will fix first and how you will check progress. It comes before the tasks, and it cannot guarantee inclusion in AI answers because nobody can."
@@ -67,7 +69,7 @@ The list shapes everything below. It tells you which pages need work, which fact
 
 Pick the platforms your buyers use, which may differ from the ones that get the most press. Ask customers how they research, check your analytics for referrals from AI tools, and think about your sector: a software buyer and someone hiring a local plumber may behave quite differently. If you are unsure, run your question list across the main assistants and let the results guide you (recommendation).
 
-For Google's AI features there is no separate report to plan around. Google says sites appearing in AI Overviews and AI Mode are included in the overall search traffic in Search Console, reported in the Performance report within the "Web" search type (documented).
+For Google's AI features, plan around Search Console's [generative AI performance report](https://support.google.com/webmasters/answer/16984139), which shows clicks and impressions for AI Overviews and AI Mode. The same traffic is also in the Performance report's "Web" search type (documented).
 
 Name a primary few platforms in your plan and go deep on those, then revisit the choice at each review.
 
@@ -115,7 +117,7 @@ Budget sets the depth while the order stays the same. With little time: write th
 
 Decide the method before you start, so you are not inventing it afterwards to fit the results. Our recommendation: run the fixed question list on each chosen platform on a set schedule, record whether you are named, whether you are cited and what is said about you, and compare patterns across runs. Because answers vary, one result tells you little.
 
-Pair that with what you already have, including Search Console's Web search data and AI referrals in your analytics. [How to measure AI visibility](/how-to-measure-ai-visibility/) gives a full method, and an [AI visibility audit](/ai-visibility-audit/) gives you a baseline to measure from.
+Pair that with what you already have, including Search Console's Web search and generative AI data and AI referrals in your analytics. [How to measure AI visibility](/how-to-measure-ai-visibility/) gives a full method, and an [AI visibility audit](/ai-visibility-audit/) gives you a baseline to measure from.
 
 Set a review rhythm you can keep. The point of a review is to change the plan when the evidence says so: drop a platform, add a question, or move effort to a different page. If reviews never change anything, they are not doing their job.
 

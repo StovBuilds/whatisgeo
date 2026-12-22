@@ -16,6 +16,8 @@ sources:
     url: "https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers"
   - label: "Aggarwal et al., GEO: Generative Engine Optimization (KDD 2024)"
     url: "https://arxiv.org/abs/2311.09735"
+  - label: "Search Console Help: Generative AI performance report (Search)"
+    url: "https://support.google.com/webmasters/answer/16984139"
 faq:
   - q: "Is there a way to rank in Google AI Overviews?"
     a: "Not in the sense of climbing to a position. Google says a page must be indexed and eligible to be shown with a snippet, and that there are no additional technical requirements. Beyond that, nobody can guarantee inclusion."
@@ -130,10 +132,10 @@ Two further points from Google's documentation:
 ## How to check whether you appear and measure it
 
 - **Spot checks.** Search the questions your customers ask and look. AI Overviews often don't trigger and the links shown vary, so treat this as a spot check, not a measurement.
-- **Search Console.** Google says sites appearing in AI features are included in overall search traffic in the Performance report, under the "Web" search type. Its AI features page does not describe a separate AI Overviews report, so expect AI clicks and impressions to sit inside your existing totals.
+- **Search Console.** The [generative AI performance report](https://support.google.com/webmasters/answer/16984139) shows clicks, impressions and click-through rate for AI Overviews and AI Mode together. The same traffic also sits inside your "Web" totals in the Performance report.
 - **Your own analytics.** Google suggests tracking conversions and time on site as well as clicks. It also says clicks from results pages with AI Overviews are "higher quality", meaning people are more likely to spend more time on the site. That is Google's own observation, and the page does not publish data behind it.
 
-Be wary of any tool that claims to split AI Overview traffic out of Search Console totals without explaining how. More on tracking in [measuring progress](/guide/#measurement).
+Be wary of any tool that claims to split AI Overviews from AI Mode using Search Console data without explaining how. More on tracking in [measuring progress](/guide/#measurement).
 
 ## What not to believe
 

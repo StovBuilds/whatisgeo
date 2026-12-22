@@ -21,6 +21,8 @@ sources:
     url: "https://support.google.com/webmasters/answer/7042828"
   - label: "Google crawling infrastructure: Google's common crawlers (Google-Extended)"
     url: "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers"
+  - label: "Search Console Help: Generative AI performance report (Search)"
+    url: "https://support.google.com/webmasters/answer/16984139"
 faq:
   - q: "What is the difference between AI Mode and AI Overviews?"
     a: "An AI Overview is a summary Google shows on some results pages when its systems judge it useful. AI Mode is a separate experience that people open themselves, where they ask a question and keep asking follow-ups. Google's guidance for site owners is the same for both."
@@ -49,7 +51,7 @@ The real difference is how people arrive. An AI Overview appears by itself on a 
 | Model, as Google describes it | A customised Gemini model working with Search systems | A custom version of Gemini, with more advanced models |
 | To be a supporting link | Indexed and eligible to show with a snippet | The same |
 | nosnippet and max-snippet | Apply | Apply |
-| Search Console | Counted in the Web search type | Counted in the Web search type |
+| Search Console | In Web totals and the generative AI report | In Web totals and the generative AI report |
 
 Google's Search Central guide calls these two features "AI features" in Search, and it gives site owners a single set of advice for both.
 
@@ -97,7 +99,7 @@ One idea is worth designing around, and this is our recommendation, not a Google
 
 ## How to see each one in your reporting
 
-Search Central says traffic from both features is included in your overall Search Console data, in the Performance report under the "Web" search type. Google's documentation describes them as part of that data and does not describe a separate report for either. Search Console's help explains how each is counted:
+Traffic from both features is included in the Performance report under the "Web" search type. Search Console's [generative AI performance report](https://support.google.com/webmasters/answer/16984139) also shows their clicks, impressions and click-through rate on their own, though it covers the two features together. Search Console's help explains how each is counted:
 
 - **AI Overviews:** a click on an external link counts as a click. The whole overview takes a single position, and every link in it gets that same position.
 - **AI Mode:** a click on an external link counts as a click, and position follows the same method as a normal results page. A follow-up question counts as a new query, so its impressions and clicks are recorded against that new query.

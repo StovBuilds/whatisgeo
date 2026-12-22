@@ -25,6 +25,8 @@ sources:
     url: "https://arxiv.org/abs/2311.09735"
   - label: "Aggarwal et al., GEO paper, full text (HTML v3)"
     url: "https://arxiv.org/html/2311.09735v3"
+  - label: "Search Console Help: Generative AI performance report (Search)"
+    url: "https://support.google.com/webmasters/answer/16984139"
 faq:
   - q: "How do I improve my business's visibility in ChatGPT and AI Overviews?"
     a: "Record a baseline, check the right crawlers can reach you, make pages clear and quotable, keep your business details consistent, then re-check the same way. For ChatGPT search, OpenAI recommends allowing OAI-SearchBot in robots.txt. For AI Overviews and AI Mode, Google says a page must be indexed and eligible for a snippet, with no additional technical requirements."
@@ -33,7 +35,7 @@ faq:
   - q: "Can I pay or submit my site to get into AI answers?"
     a: "None of the crawler and AI features documentation we read from Google, OpenAI, Perplexity or Anthropic describes a way to pay or submit your way into the answer itself. OpenAI's crawler page does mention ads on ChatGPT, which are a separate paid placement. Google's documentation says no special optimisation is required for AI Overviews and AI Mode."
   - q: "How do I check whether AI mentions my business?"
-    a: "Ask the assistants your customers use the questions a buyer would ask, several times each on different days, and record whether you are named, cited and described correctly. Answers vary between runs, so compare patterns across many runs. For Google, AI Overviews and AI Mode traffic is counted within Search Console's Performance report under the Web search type."
+    a: "Ask the assistants your customers use the questions a buyer would ask, several times each on different days, and record whether you are named, cited and described correctly. Answers vary between runs, so compare patterns across many runs. For Google, Search Console's generative AI performance report shows clicks and impressions from AI Overviews and AI Mode."
   - q: "How long does it take to improve AI visibility?"
     a: "Nobody can honestly promise a timeframe. Google says crawling can take anywhere from several days to several months, depending on how often its systems decide a page needs refreshing, and assistants change independently of anything you do. Judge progress against your own baseline."
 published: 2026-10-18
@@ -137,6 +139,6 @@ Go back to your baseline log. Run the same questions again, the same number of t
 
 Compare patterns, not single answers. One run where you are named proves little, and so does one run where you are missing. If, across many runs, you are named more often, cited more reliably or described more accurately than before, that is worth taking seriously. If nothing changes, that tells you something too.
 
-For Google specifically, traffic from AI Overviews and AI Mode is included in Search Console's Performance report, counted within the "Web" search type. Remember that changes take time to be picked up: Google says crawling can take anywhere from several days to several months, depending on how often its systems decide a page needs refreshing.
+For Google specifically, traffic from AI Overviews and AI Mode is included in Search Console's Performance report, counted within the "Web" search type, and a separate [generative AI performance report](https://support.google.com/webmasters/answer/16984139) shows it on its own. Remember that changes take time to be picked up: Google says crawling can take anywhere from several days to several months, depending on how often its systems decide a page needs refreshing.
 
 Be careful about giving your changes the credit. Assistants change on their own, so a better result might come from your work or from an update you never saw. Note what you changed and when, and don't declare success early. There is more on this in [measuring progress](/guide/#measurement).

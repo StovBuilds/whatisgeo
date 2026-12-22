@@ -26,6 +26,8 @@ sources:
     url: "https://www.gartner.com/en/documents/7807617"
   - label: "Search Engine Land: 37% of consumers start searches with AI instead of Google (coverage of Eight Oh Two survey)"
     url: "https://searchengineland.com/consumers-start-searches-ai-not-google-study-467159"
+  - label: "Search Console Help: Generative AI performance report (Search)"
+    url: "https://support.google.com/webmasters/answer/16984139"
 faq:
   - q: "Where do the statistics on GEO and AI search come from?"
     a: "Three places: platform documentation (which gives rules and very few numbers), named research such as the Aggarwal et al. GEO paper and Pew Research Center's browsing study, and vendor, agency or consultancy reports. Only the first two usually show a method you can read."
@@ -70,7 +72,7 @@ On measurement, the same page says sites appearing in AI features "are included 
 - A follow-up question in AI Mode is treated as a new query.
 - Data from Search Labs experiments is not included.
 
-Neither page describes a separate report or filter for AI feature traffic, so you cannot read an "AI Overviews share" straight out of Search Console from what Google documents.
+A separate [generative AI performance report](https://support.google.com/webmasters/answer/16984139) shows clicks, impressions and click-through rate for AI Overviews and AI Mode together, not for AI Overviews alone.
 
 One line on Google's page deserves a grade of its own. Google says that clicks from results pages with AI Overviews "are higher quality (meaning, users are more likely to spend more time on the site)". It publishes no figure or method for this, so treat it as the platform's own claim about its own product.
 
@@ -129,7 +131,7 @@ None of this makes the figures wrong. It means each one is the publisher's own c
 
 This section is our recommendation, not a research finding. Your own numbers will tell you more than anyone's headline, because they describe your pages and your buyers.
 
-1. **Search Console for Google.** Watch clicks and impressions in the Performance report. Remember that AI Overview and AI Mode activity is counted inside the "Web" search type rather than reported separately.
+1. **Search Console for Google.** Watch clicks and impressions in the Performance report. AI Overview and AI Mode activity is counted inside the "Web" search type, and the generative AI performance report also shows it separately.
 2. **Referrals in your analytics.** Look for visits referred by AI assistants and note how they change over time.
 3. **A fixed set of buyer questions, checked on a schedule.** Write down the questions your customers actually ask, run them on the platforms you care about, and log whether your business is named, cited and described accurately.
 

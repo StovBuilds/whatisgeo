@@ -22,6 +22,8 @@ sources:
     url: "https://arxiv.org/abs/2311.09735"
   - label: "Aggarwal et al., GEO: Generative Engine Optimization, full paper (HTML, v3)"
     url: "https://arxiv.org/html/2311.09735v3"
+  - label: "Search Console Help: Generative AI performance report (Search)"
+    url: "https://support.google.com/webmasters/answer/16984139"
 faq:
   - q: "How do I get my website to show up in Gemini?"
     a: "Nobody can guarantee it. Google's stated requirement for AI Overviews and AI Mode is that a page is indexed and eligible to show with a snippet, with no additional technical requirements. Beyond that, clear pages, consistent business details and testing with real buyer questions are our recommendations."
@@ -118,7 +120,7 @@ You can run this yourself. It shows where you stand today and predicts nothing.
 3. **Ask each question and record the result.** Note whether you are named, whether you are linked (in the app, open the Sources panel) and which sites appear instead.
 4. **Repeat on other days.** Answers shift between runs, so look for patterns.
 5. **Check the basics on any page you expected to see.** Is it indexed? Is it eligible for a snippet? Is Google-Extended set the way you intended?
-6. **Use Search Console for AI Overviews and AI Mode.** Google says clicks and impressions from these features count in the Performance report under the "Web" search type. They are combined with ordinary results there, not broken out separately.
+6. **Use Search Console for AI Overviews and AI Mode.** Google says clicks and impressions from these features count in the Performance report under the "Web" search type. A separate [generative AI performance report](https://support.google.com/webmasters/answer/16984139) also shows them on their own. It does not include the Gemini app.
 
 For a fuller method that covers other assistants too, read [how to measure AI visibility](/how-to-measure-ai-visibility/).
 

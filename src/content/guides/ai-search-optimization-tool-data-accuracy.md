@@ -24,6 +24,8 @@ sources:
     url: "https://arxiv.org/abs/2311.09735"
   - label: "Aggarwal et al., GEO: full paper (HTML, v3)"
     url: "https://arxiv.org/html/2311.09735v3"
+  - label: "Search Console Help: Generative AI performance report (Search)"
+    url: "https://support.google.com/webmasters/answer/16984139"
 faq:
   - q: "Which AI search optimisation tool is the most accurate?"
     a: "No independent test settles it, so no honest source can name one. A better question is whose data you can reproduce. Run the test on this page on two or three tools and trust the one that matches your own checks and shows you its raw answers."
@@ -73,7 +75,7 @@ Even the original GEO research treated answers this way. Aggarwal et al. (KDD 20
 
 **The answer itself.** OpenAI warns that search results and citations "can be incomplete, outdated, or incorrect". A tool can record an answer faithfully and that answer can still describe you wrongly. That counts as a finding about the assistant, and the tool should show it to you.
 
-**Google's reporting.** Google documents that sites appearing in AI Overviews and AI Mode are counted in Search Console's Performance report as part of overall search traffic, within the Web search type. Its AI features page does not describe a separate AI-only view in that report. If a tool claims to split out AI Overview traffic using Search Console data alone, ask how, because Google's documentation doesn't describe a way to do it.
+**Google's reporting.** Google documents that sites appearing in AI Overviews and AI Mode are counted in Search Console's Performance report as part of overall search traffic, within the Web search type. A separate [generative AI performance report](https://support.google.com/webmasters/answer/16984139) shows clicks and impressions for AI Overviews and AI Mode together. If a tool claims to report AI Overviews alone from Search Console data, ask how, because that report does not split the two.
 
 ## A test you can run on any tool before you pay
 
@@ -94,7 +96,7 @@ Analytics only catches people who clicked, and many AI answers influence a buyer
 |---|---|---|
 | Queries a model via API | Consistent logging of what that model returned for that prompt | That the answer matches the consumer app your buyers use |
 | Loads a logged-out web interface | Closer to what a person sees | What logged-in users with memory or location see, or any moment other than the run |
-| Reads Google surfaces or Search Console | What Google exposes | An AI-only split that Google's own reporting doesn't provide |
+| Reads Google surfaces or Search Console | What Google exposes | A split between AI Overviews and AI Mode that Google's report doesn't provide |
 
 None of these is wrong in itself. Each one is accurate about something narrower than its marketing may suggest, and your job is to find out what. If Google is your main concern, see [how to track AI Overviews](/how-to-track-ai-overviews/).
 

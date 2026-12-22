@@ -29,13 +29,15 @@ sources:
     url: "https://arxiv.org/abs/2311.09735"
   - label: "Aggarwal et al., GEO: full paper (HTML, v3)"
     url: "https://arxiv.org/html/2311.09735v3"
+  - label: "Search Console Help: Generative AI performance report (Search)"
+    url: "https://support.google.com/webmasters/answer/16984139"
 faq:
   - q: "How do I check if ChatGPT mentions my business?"
     a: "Ask it the questions your buyers ask, mostly without naming your business, in a fresh or temporary chat. Run each question more than once and record whether you are named, cited and described correctly. A rate across runs tells you far more than one answer."
   - q: "How many times should I run each prompt to trust the result?"
     a: "No platform documents a number. Our suggestion is at least three runs per prompt on each assistant to start, with more where the answers change a lot. If the same brands appear every time you can be more confident; if they move around, report a rate and say so."
   - q: "Can I see AI Overviews traffic in Google Search Console?"
-    a: "Yes, as part of the total. Google says sites that appear in AI Overviews and AI Mode are counted in the overall search traffic in the Performance report, under the Web search type. Its AI features page does not describe a separate AI-only view in that report."
+    a: "Yes. Search Console has a generative AI performance report with clicks, impressions and click-through rate for AI Overviews and AI Mode together. The same traffic is also counted in the Performance report, under the Web search type."
   - q: "How do I find ChatGPT or Perplexity referral traffic in analytics?"
     a: "Check your referral sources for the assistants' domains and, for ChatGPT, campaign data tagged utm_source=chatgpt.com. That tag went missing for a few days in October 2026 before it was reported fixed, so read tagged traffic as a minimum figure."
   - q: "Is there a single AI visibility score I can rely on?"
@@ -110,7 +112,7 @@ Your own data is the cross-check. It doesn't depend on which prompts you wrote.
 
 ### What the platforms document
 
-**Google Search Console.** Google says sites appearing in AI Overviews and AI Mode are "included in the overall search traffic in Search Console", reported in the Performance report "within the 'Web' search type". Its AI features page describes no separate AI-only view in that report, so treat these as part of your overall search totals. Google also says there are "no additional technical requirements" for appearing in AI features: a page must be indexed and eligible to show in Search with a snippet. Your normal indexing checks still count here.
+**Google Search Console.** Sites appearing in AI Overviews and AI Mode are counted in the Performance report under the "Web" search type. Since 31 August 2026, all properties have also had a [generative AI performance report](https://support.google.com/webmasters/answer/16984139) showing clicks, impressions and click-through rate for those two features on their own. Google also says there are "no additional technical requirements" for appearing in AI features: a page must be indexed and eligible to show in Search with a snippet. Your normal indexing checks still count here.
 
 **Bing Webmaster Tools.** Bing's AI Performance report, released as a public preview in February 2026, shows citation activity across Microsoft Copilot, AI-generated summaries in Bing and "select partner AI integrations". It reports total citations, average cited pages per day, page-level citation counts and grounding queries (the phrases the AI used when it retrieved content it then cited). Bing says the grounding query data "represents a sample of overall citation activity".
 

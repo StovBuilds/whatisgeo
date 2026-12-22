@@ -19,6 +19,8 @@ sources:
     url: "https://platform.openai.com/docs/bots"
   - label: "RFC 9309: Robots Exclusion Protocol"
     url: "https://www.rfc-editor.org/rfc/rfc9309"
+  - label: "Search Console Help: Generative AI performance report (Search)"
+    url: "https://support.google.com/webmasters/answer/16984139"
 faq:
   - q: "Is AEO part of GEO, or the other way round?"
     a: "Neither has an official definition, so it depends on who is writing. Some top-ranking pages treat AEO as a subset of GEO, others reverse it, and some use the two interchangeably (that is our observation, not a documented fact). Pick a definition, say what it is, and move on."
@@ -113,7 +115,7 @@ None of these steps needs its own budget line per acronym. They are one body of 
 
 ## How to tell whether any of it is working
 
-Start with what is well established. Google says visits from AI Overviews and AI Mode are counted in Search Console's Performance report, within the "Web" search type, alongside the rest of your search traffic. Indexing, impressions and clicks there tell you whether the foundation holds.
+Start with what is well established. Google says visits from AI Overviews and AI Mode are counted in Search Console's Performance report, within the "Web" search type, alongside the rest of your search traffic, and also shown in a separate [generative AI performance report](https://support.google.com/webmasters/answer/16984139). Indexing, impressions and clicks there tell you whether the foundation holds.
 
 Answer boxes and AI citations are rougher to measure. Pick a fixed set of questions your customers actually ask, check how you appear for them on a regular schedule, and record what you see, including how you are described. Treat each check as a sample, because answers vary from one run to the next. Our notes on [measuring progress](/guide/#measurement) cover this in more detail.
 

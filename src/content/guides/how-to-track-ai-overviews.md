@@ -2,8 +2,8 @@
 # scriptgrain: generation 55b29703-7331-43cf-975b-42050290a57d, voice match 0.88 (2026-10-18), then Claude edit + fact-check (page-pipeline item 704)
 title: "How do you track AI Overviews? What Google reports, what tools estimate, and what you can check yourself"
 seoTitle: "How to Track AI Overviews: What You Can Measure"
-summary: "Google counts AI Overview clicks inside your normal Search Console web data, with no separate report. Tracking means combining that, your analytics and sampled checks, and none of them gives a complete count."
-metaDescription: "Google counts AI Overview clicks inside your normal Search Console data, with no separate report. Combine it with analytics and sampled checks."
+summary: "Search Console has a report for Google's AI features, covering AI Overviews and AI Mode together. Add your analytics and sampled checks, and note that none of them gives a complete count."
+metaDescription: "Search Console reports clicks from AI Overviews and AI Mode together. Combine that report with your analytics and sampled checks to track them."
 category: "measure"
 ours:
   - product: "visibilitytoai"
@@ -28,9 +28,11 @@ sources:
     url: "https://ahrefs.com/rank-tracker"
   - label: "SE Ranking: Rank Tracker (vendor feature page)"
     url: "https://seranking.com/position-tracking.html"
+  - label: "Search Console Help: Generative AI performance report (Search)"
+    url: "https://support.google.com/webmasters/answer/16984139"
 faq:
   - q: "Can you see AI Overviews in Google Search Console?"
-    a: "Yes, but not on their own. Google says traffic from AI features such as AI Overviews and AI Mode is included in the Performance report under the \"Web\" search type, and its documentation describes no filter that separates it out."
+    a: "Yes. The generative AI performance report shows clicks, impressions and click-through rate for AI Overviews and AI Mode together, not AI Overviews alone. The traffic is also in the Performance report under the \"Web\" search type."
   - q: "How do you track traffic from AI Overviews in GA4?"
     a: "You cannot isolate it in GA4 alone. Google Analytics Help says the Organic Search channel includes Google's AI Overviews and AI Mode, so those visits arrive as ordinary Google organic traffic."
   - q: "Do AI Overview clicks show up as organic search traffic?"
@@ -43,7 +45,7 @@ published: 2026-10-18
 updated: 2026-12-10
 status: "published"
 ---
-Search Console already counts AI Overview clicks and impressions, and GA4 already files those visits under Organic Search. Neither lets you pull them out on their own, so the missing piece is a record of when an AI Overview appears and whether it links to you, from your own checks or from a tool's sample.
+Search Console already counts AI Overview clicks and impressions, and GA4 already files those visits under Organic Search. Search Console's generative AI report does not split AI Overviews from AI Mode or show queries, so the missing piece is a record of when an AI Overview appears and whether it links to you, from your own checks or from a tool's sample.
 
 ## What you can and cannot track
 
@@ -52,7 +54,7 @@ There are three separate questions, and each method answers a different one.
 | Question | Best view | Main limit |
 | --- | --- | --- |
 | Does an AI Overview appear for my searches, and am I cited? | Manual checks or a third-party tracker | Only covers the queries, places and moments sampled |
-| Are people clicking through to my site? | Search Console and GA4 | AI Overview clicks are mixed in with other Google organic clicks |
+| Are people clicking through to my site? | Search Console and GA4 | Search Console groups AI Overviews with AI Mode; GA4 mostly mixes them into organic |
 | How often does this happen across my market? | A third-party tracker | Its keyword list and settings decide the answer |
 
 None of these gives you a complete count of every AI Overview a real person saw. For how this fits with measuring AI answers more widely, see [measuring progress](/guide/#measurement).
@@ -69,7 +71,7 @@ Search Console Help ("What are impressions, position, and clicks?") sets out how
 - **AI Mode.** A click on an external link in AI Mode counts as a click, and a follow-up question is treated as a new query.
 - **Search Labs.** Search Console does not include data from experiments in Search Labs.
 
-Neither page describes a filter, search type or search appearance option that isolates AI Overviews, and the Performance report help lists none. Our reading of that documentation: you can see AI Overview traffic in Search Console, but you cannot separate it from the rest of your web search data.
+Search Console also has a [generative AI performance report](https://support.google.com/webmasters/answer/16984139), available to all properties since 31 August 2026, with [clicks and click-through rate added on 1 December](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights). It separates AI Overviews and AI Mode from the rest of your web search data, but not from each other.
 
 Google also says AI Mode and AI Overviews may use different models and techniques, so the responses and links they show will vary. Both may use "query fan-out", running related searches across subtopics to build a response. That is one documented reason a page can be cited for a search where it does not rank in the classic results.
 
@@ -81,7 +83,7 @@ On variation, Google's documentation says responses differ between AI Mode and A
 
 ## Tracking traffic: what Search Console and GA4 can and cannot show
 
-**Search Console.** Use the Performance report with the "Web" search type and filter to the queries and pages you care about. Clicks and impressions from AI Overviews are already in those numbers. Because all links in an AI Overview share one position, a change in average position on a query can mean an AI Overview has appeared or gone, as well as ordinary ranking movement. Every figure you read there is a combined one.
+**Search Console.** Use the Performance report with the "Web" search type and filter to the queries and pages you care about. Clicks and impressions from AI Overviews are already in those numbers, and the generative AI performance report shows them together with AI Mode's. Because all links in an AI Overview share one position, a change in average position on a query can mean an AI Overview has appeared or gone, as well as ordinary ranking movement. Every figure you read there is a combined one.
 
 **GA4.** Google Analytics Help defines the Organic Search channel as visits from non-ad links in organic search results, "including Google's AI Overviews and AI Mode". The AI Assistant channel, which covers referrals from tools such as ChatGPT, Gemini and Copilot, explicitly excludes AI Overviews and AI Mode. Google's guide to using Search Console and Analytics together identifies Google search visits by session source "google" and session medium "organic".
 

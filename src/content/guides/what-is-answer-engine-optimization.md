@@ -25,6 +25,8 @@ sources:
     url: "https://www.rfc-editor.org/rfc/rfc9309"
   - label: "The /llms.txt file proposal"
     url: "https://llmstxt.org"
+  - label: "Search Console Help: Generative AI performance report (Search)"
+    url: "https://support.google.com/webmasters/answer/16984139"
 faq:
   - q: "What does AEO stand for and what is an answer engine?"
     a: "AEO stands for answer engine optimization. An answer engine is any system that replies to a question with a written answer, usually with a few linked sources, instead of only a list of results. ChatGPT search, Perplexity, Claude and Google's AI Overviews and AI Mode all work this way."
@@ -74,7 +76,7 @@ The detail differs by platform, but the broad shape is the same. The system has 
 
 These points are all **platform documentation**, taken from each company's own pages.
 
-**Google (AI Overviews and AI Mode).** Google says there are no additional requirements to appear in AI Overviews or AI Mode, and no special optimisations are necessary. A page has to be indexed and eligible to appear in Search with a snippet. You do not need to create new machine-readable files, AI text files or markup, and no special schema.org structured data is required. Inclusion is still not guaranteed. To limit what is shown from your pages, Google points to `nosnippet`, `data-nosnippet`, `max-snippet` and `noindex`. Traffic from these features is counted in your overall Search Console figures, under the "Web" search type.
+**Google (AI Overviews and AI Mode).** Google says there are no additional requirements to appear in AI Overviews or AI Mode, and no special optimisations are necessary. A page has to be indexed and eligible to appear in Search with a snippet. You do not need to create new machine-readable files, AI text files or markup, and no special schema.org structured data is required. Inclusion is still not guaranteed. To limit what is shown from your pages, Google points to `nosnippet`, `data-nosnippet`, `max-snippet` and `noindex`. Traffic from these features is counted in your overall Search Console figures, under the "Web" search type, and in a separate [generative AI performance report](https://support.google.com/webmasters/answer/16984139).
 
 **OpenAI (ChatGPT).** OpenAI runs separate user agents, and each setting is independent. OAI-SearchBot is for search: sites that block it will not be shown in ChatGPT search answers, though they can still appear as navigational links. GPTBot crawls content that may be used to train OpenAI's models, so you can block GPTBot and still allow OAI-SearchBot. ChatGPT-User visits pages when a user asks, and OpenAI says robots.txt rules may not apply to it. OpenAI notes that changes to robots.txt can take about 24 hours to take effect for search.
 
@@ -111,7 +113,7 @@ These are **our recommendations**, based on the documentation and research above
 
 ## How to tell whether it is working
 
-No platform gives you a single report of how often you were quoted. Google counts AI feature traffic within your normal Search Console totals, so you cannot pick it out from there.
+No platform gives you a single report of how often you were quoted everywhere. Google's generative AI performance report in Search Console covers its own AI features only.
 
 **Our recommendation:**
 

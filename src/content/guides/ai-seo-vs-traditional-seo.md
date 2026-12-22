@@ -38,7 +38,7 @@ faq:
   - q: "Is content written with AI bad for SEO?"
     a: "Google says generative AI can be useful for research and structure, but using it to produce many pages without adding value for users may count as scaled content abuse under its spam policies. Google also says all AI-generated content should be fact-checked and reviewed by a person before it is published."
   - q: "How can I tell whether AI search is sending my site any visibility?"
-    a: "For Google, Search Console's Generative AI performance report shows how often links to your site appeared in AI Overviews and AI Mode. It reports impressions only; clicks from those features are counted within the Performance report under the Web search type. For ChatGPT, Claude, Perplexity and others, you have to check the answers to your buyers' questions yourself or with a tracking tool."
+    a: "For Google, Search Console's Generative AI performance report shows clicks, impressions and click-through rate for links to your site in AI Overviews and AI Mode. The same traffic is also inside the Performance report under the Web search type. For ChatGPT, Claude, Perplexity and others, you have to check the answers to your buyers' questions yourself or with a tracking tool."
 published: 2026-10-29
 updated: 2026-12-10
 status: "published"
@@ -109,7 +109,7 @@ The limits matter. The engine, benchmark and measures were the authors' own, the
 | Goal | Rankings and clicks from search results | The same goal, with AI tools in the workflow | Being used, cited or described accurately in AI answers |
 | Platform rules that apply | Search technical requirements, spam policies, helpful content | The same, plus Google's guidance on AI content and scaled content abuse | Google: the same as Search. Others: crawler access through robots.txt |
 | Main risk | Pages that are not indexed or not useful | Volume replacing value, and errors nobody checked | Blocking the wrong crawler, or expecting control no platform offers |
-| How you see progress | Search Console, rankings, traffic | The same as traditional SEO | Google: Search Console's Generative AI performance report shows impressions in AI Overviews and AI Mode (clicks stay within the overall Web search figures). Other assistants: you check the answers yourself or with a tracking tool |
+| How you see progress | Search Console, rankings, traffic | The same as traditional SEO | Google: Search Console's Generative AI performance report shows clicks, impressions and click-through rate for AI Overviews and AI Mode. Other assistants: you check the answers yourself or with a tracking tool |
 
 The middle column changes only the method. The real difference is in the last column: a different target, and a less direct way to see whether you are reaching it.
 

@@ -102,7 +102,7 @@ Google's Ads Help page now covers AI Mode alongside AI Overviews. It says ads wi
 
 Ads and citations are separate systems, and the route to being a supporting link is the organic one Google documents: be crawlable, indexed and eligible for a snippet, and publish content that answers the question well. That is our recommendation as well as Google's guidance.
 
-It is reasonable to expect that ads in or around an overview compete for the same attention as the links inside it, but Google publishes no figures on how much. Search Console does not separate AI Overview traffic out either, so [how to track AI Overviews](/how-to-track-ai-overviews/) explains what you can and cannot measure.
+It is reasonable to expect that ads in or around an overview compete for the same attention as the links inside it, but Google publishes no figures on how much. On the organic side, Search Console's [generative AI performance report](https://support.google.com/webmasters/answer/16984139) covers AI Overviews and AI Mode together, not AI Overviews alone, so [how to track AI Overviews](/how-to-track-ai-overviews/) explains what you can and cannot measure.
 
 ## Claims about ads in AI Overviews to treat with care
 

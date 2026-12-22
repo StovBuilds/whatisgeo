@@ -24,6 +24,8 @@ sources:
     url: "https://visible.seranking.com/blog/how-se-visible-works/"
   - label: "Google Search Central: AI features and your website"
     url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Search Console Help: Generative AI performance report (Search)"
+    url: "https://support.google.com/webmasters/answer/16984139"
 faq:
   - q: "What is SE Ranking's AI visibility tracker, and is SE Visible the same thing?"
     a: "No. The AI Results Tracker is part of SE Ranking's main SEO platform and is sold through plan prompt limits and an AI Search add-on. SE Visible is a separate dashboard, \"Powered by SE Ranking\", with its own plans and its own metrics."
@@ -34,7 +36,7 @@ faq:
   - q: "How accurate is any AI visibility tracker?"
     a: "A tracker reports on the prompts you chose, on the days they ran, and AI answers can change between runs. Neither SE Ranking product documents how many times each prompt runs per check. Check a sample against the stored answers and your own repeated runs before you rely on a number."
   - q: "Can I track AI visibility without paying for a tool?"
-    a: "Yes, on a small scale. Run a fixed list of prompts by hand several times each, record whether you are named and cited, and repeat monthly. For Google, Search Console counts traffic from AI Overviews and AI Mode within the Web search type of its Performance report."
+    a: "Yes, on a small scale. Run a fixed list of prompts by hand several times each, record whether you are named and cited, and repeat monthly. For Google, Search Console has a generative AI performance report for AI Overviews and AI Mode."
 published: 2026-10-22
 updated: 2026-12-10
 status: "published"

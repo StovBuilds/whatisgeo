@@ -26,6 +26,8 @@ sources:
     url: "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"
   - label: "RFC 9309: Robots Exclusion Protocol"
     url: "https://www.rfc-editor.org/rfc/rfc9309"
+  - label: "Search Console Help: Generative AI performance report (Search)"
+    url: "https://support.google.com/webmasters/answer/16984139"
 faq:
   - q: "What is the best agency for generative engine optimization?"
     a: "No honest answer applies to everyone, and we do not name or rank agencies. The right one depends on your site, your budget and the work you need done, so compare shortlisted agencies on how specific their method is, how clear their measurement plan is and how openly they describe limits."
@@ -34,7 +36,7 @@ faq:
   - q: "Is a GEO agency different from an SEO agency?"
     a: "Partly. The overlap is large, and Google says SEO best practices remain relevant for its AI features. The extra work is mostly crawler choices across several AI products, content written to be quoted, and new ways of measuring, so compare the scope of work and ignore the label."
   - q: "How do I know if a GEO agency is working?"
-    a: "Record a baseline before work starts: your key questions, what each AI tool says in answer, and your analytics and Search Console data. Repeat the same checks at agreed intervals and keep your own copy. Google includes AI Overviews and AI Mode traffic in the Performance report's Web search type, so there is no separate AI line to point to."
+    a: "Record a baseline before work starts: your key questions, what each AI tool says in answer, and your analytics and Search Console data. Repeat the same checks at agreed intervals and keep your own copy. Search Console also has a generative AI performance report showing clicks and impressions from AI Overviews and AI Mode. It covers Google's own AI features only."
   - q: "Do I need an agency for GEO or can I do it in-house?"
     a: "Often you can do it in-house. Checking crawler access, improving key pages and adding basic markup are within reach of most capable teams; an agency helps most when you lack capacity, technical help or an outside view on measurement."
 published: 2026-10-18
@@ -127,7 +129,7 @@ Most buyers hire, wait, and then try to work out whether anything changed. By th
 - What each AI tool currently says in answer, saved with the date.
 - What your analytics and Search Console show.
 
-Know what Search Console can and cannot tell you. Google says traffic from AI Overviews and AI Mode is included in the Performance report under the "Web" search type, so there is no separate AI line. Be wary of anyone who presents one as if it came from Google.
+Know what Search Console can and cannot tell you. Google's [generative AI performance report](https://support.google.com/webmasters/answer/16984139) shows clicks, impressions and click-through rate for AI Overviews and AI Mode, and that traffic also stays in the Performance report's "Web" totals. The report does not cover the Gemini app or other companies' assistants, so be wary of anyone who presents an AI figure for those as if it came from Search Console.
 
 Then repeat the same checks at agreed intervals: same questions, same tools, same method. Keep your own copy of the records. That is your independent check, and it works whether or not you hire anyone.
 

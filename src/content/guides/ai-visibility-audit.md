@@ -28,6 +28,8 @@ sources:
     url: "https://arxiv.org/abs/2311.09735"
   - label: "Aggarwal et al., GEO: Generative Engine Optimization, full text (HTML)"
     url: "https://arxiv.org/html/2311.09735v3"
+  - label: "Search Console Help: Generative AI performance report (Search)"
+    url: "https://support.google.com/webmasters/answer/16984139"
 faq:
   - q: "What is an AI visibility audit?"
     a: "It is a one-off check of whether AI crawlers and search indexes can reach your site, what AI answers say about you for real buyer questions, and which sources those answers cite. It is a snapshot taken on particular dates, done by hand or with a tool."
@@ -130,7 +132,7 @@ This layer often shows the most (recommendation). If answers in your category ke
 
 Tag each source as yours, a third-party page that mentions you, or a page with no link to you at all. Do not over-read one citation: a URL that appears once is an anecdote, while one that appears across runs and platforms is a pattern.
 
-If Google matters to you, look at Search Console as well. Google says traffic from AI Overviews and AI Mode is included in the overall search traffic in the Performance report, under the "Web" search type (documented).
+If Google matters to you, look at Search Console as well. Google says traffic from AI Overviews and AI Mode is included in the overall search traffic in the Performance report, under the "Web" search type, and a separate [generative AI performance report](https://support.google.com/webmasters/answer/16984139) shows clicks and impressions for those two features (documented).
 
 ## Step 5: Check how AI describes your business (accuracy and entity facts)
 

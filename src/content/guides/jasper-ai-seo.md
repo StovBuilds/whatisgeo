@@ -32,6 +32,8 @@ sources:
     url: "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
   - label: "Google Search Central: AI features and your website"
     url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Search Console Help: Generative AI performance report (Search)"
+    url: "https://support.google.com/webmasters/answer/16984139"
 faq:
   - q: "Is Jasper AI good for SEO?"
     a: "It is built for drafting and optimising content, and Jasper documents SEO agents and a Semrush integration for research. Whether pages rank depends on their quality and usefulness, which Google judges however they were written."
@@ -94,7 +96,7 @@ So the useful question is whether a page is made for people or made to game a re
 | Rank tracking | No rank tracker of its own on the pages we read; Semrush tools such as Organic Positions can be added to Studio Agents | Google Search Console or an SEO suite remains the usual source |
 | Schema markup | An agent that generates JSON-LD | Google says structured data must match the visible text; validate it |
 | Mentions in ChatGPT, Gemini, Claude and Perplexity | GEO Hub, Business plan, paid in credits | Jasper's own method, on queries you choose |
-| Google AI Overviews | Claimed on the SEO and AEO page | Google counts AI Overviews and AI Mode traffic in Search Console's Performance report, under the "Web" search type |
+| Google AI Overviews | Claimed on the SEO and AEO page | Search Console reports AI Overviews and AI Mode in its generative AI performance report |
 | Rankings or citations | Not guaranteed | Nobody can guarantee them |
 
 If you are weighing Jasper against other tools, [AI SEO tools](/ai-seo-tools/) explains what each type of tool can and cannot tell you.

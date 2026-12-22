@@ -30,6 +30,8 @@ sources:
     url: "https://www.rfc-editor.org/rfc/rfc9309"
   - label: "Aggarwal et al., GEO: Generative Engine Optimization (KDD 2024)"
     url: "https://arxiv.org/abs/2311.09735"
+  - label: "Search Console Help: Generative AI performance report (Search)"
+    url: "https://support.google.com/webmasters/answer/16984139"
 faq:
   - q: "What are generative engine optimization tools?"
     a: "They are software that tracks, audits or helps improve how your business appears in AI-generated answers. Most do one of three jobs: tracking mentions and citations in sampled answers, auditing crawler access and content, or suggesting content edits."
@@ -97,7 +99,7 @@ Clear, accurate writing helps readers whatever an engine does, so judge these to
 
 Before paying anyone, look at what the platforms already give you:
 
-- **Google Search Console.** Google says traffic from AI Overviews and AI Mode is included in the overall search traffic in the Performance report, under the "Web" search type. Its help pages explain how it is counted: a click on an external link in either feature counts as a click, and all the links in an AI Overview share one position.
+- **Google Search Console.** Google says traffic from AI Overviews and AI Mode is included in the overall search traffic in the Performance report, under the "Web" search type. Its help pages explain how it is counted: a click on an external link in either feature counts as a click, and all the links in an AI Overview share one position. A separate [generative AI performance report](https://support.google.com/webmasters/answer/16984139) shows the two features' clicks and impressions on their own.
 - **Bing Webmaster Tools.** Microsoft announced an AI Performance report in public preview in February 2026. It shows how often your pages are cited as sources in Microsoft Copilot, in AI-generated summaries in Bing and in some partner integrations, which URLs are cited, and a sample of the "grounding queries" used to find them.
 
 These reports come from the platforms' own data, which is their strength. They also have limits. Each covers only its own platform, shows nothing about competitors and leaves out questions you never appeared for.

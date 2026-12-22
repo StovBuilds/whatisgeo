@@ -14,7 +14,6 @@ export const footnotes: Record<string, Footnote[]> = {
     { phrase: "Google's Search Central guide calls these two features \"AI features\" in Search", source: 1 },
     { phrase: "Google's document on the two features says AI Overviews \"use a customized Gemini model", source: 4 },
     { phrase: "Google's crawler documentation says the Google-Extended robots.txt token controls use of your content for Gemini Apps and Vertex AI", source: 7 },
-    { phrase: "Search Central says traffic from both features is included in your overall Search Console data", source: 6 },
     { phrase: "Google's robots meta tag documentation says `nosnippet` also prevents content", source: 5 },
   ],
   'ads-in-ai-overviews': [
@@ -63,7 +62,6 @@ export const footnotes: Record<string, Footnote[]> = {
     { phrase: "The same page also counts attempts to manipulate generative AI responses in Google Search as spam", source: 1 },
     { phrase: "Google's guidance on generative AI content says it is \"critical to manually factcheck and review all AI-generated content for accuracy and trustworthiness before publishing\"", source: 2 },
     { phrase: "Google's page on AI features says a page must be indexed and eligible to show in Search with a snippet", source: 4 },
-    { phrase: "Google says traffic from AI Overviews and AI Mode is included in the Search Console Performance report under the Web search type", source: 4 },
     { phrase: "Google says the same SEO fundamentals apply to its AI features", source: 4 },
     { phrase: "There is real research. Aggarwal et al., \"GEO: Generative Engine Optimization\", accepted to KDD 2024", source: 5 },
   ],
@@ -72,7 +70,7 @@ export const footnotes: Record<string, Footnote[]> = {
     { phrase: "OpenAI's guidance on its seed parameter says its APIs are non-deterministic by default", source: 3 },
     { phrase: "Aggarwal et al. (KDD 2024) generated answers with gpt-3.5-turbo from the top five Google results for each query", source: 7 },
     { phrase: "Their reported gains (up to 40% on their own benchmark, and up to 37% in a test on Perplexity)", source: 7 },
-    { phrase: "Google documents that sites appearing in AI Overviews and AI Mode are counted in Search Console's Performance report as part of overall search traffic, within the Web search type", source: 1 },
+    { phrase: "Google documents that sites appearing in AI Overviews and AI Mode are counted in Search Console's Performance report as part of overall search traffic, within the Web search type", source: 8 },
     { phrase: "Search Engine Roundtable reported the tag going missing in October 2026 before it was found to be a bug and restored", source: 5 },
     { phrase: "OpenAI's help centre explains that ChatGPT search can rewrite your query, use your approximate location and draw on saved memories", source: 4 },
   ],
@@ -115,7 +113,7 @@ export const footnotes: Record<string, Footnote[]> = {
     { phrase: "Sites that opt out of OAI-SearchBot will not be shown in ChatGPT search answers, though they can still appear as navigational links", source: 5 },
     { phrase: "Anthropic says its bots honour robots.txt, and that blocking Claude-SearchBot or Claude-User may reduce your visibility in Claude's search results", source: 6 },
     { phrase: "Perplexity says Perplexity-User generally ignores robots.txt because a user asked for the page", source: 7 },
-    { phrase: "Search Console's Generative AI performance report shows impressions in AI Overviews and AI Mode", source: 2 },
+    { phrase: "Search Console's Generative AI performance report shows clicks, impressions and click-through rate for AI Overviews and AI Mode", source: 2 },
     { phrase: "Google lists each of these as still worthwhile for its AI features", source: 1 },
   ],
   'ai-tool-for-seo-keyword-research': [
@@ -313,7 +311,6 @@ export const footnotes: Record<string, Footnote[]> = {
   ],
   'generative-engine-optimization-strategy': [
     { phrase: "Google says that to be eligible as a supporting link in AI Overviews or AI Mode", source: 1 },
-    { phrase: "Google says sites appearing in AI Overviews and AI Mode are included in the overall search traffic in Search Console", source: 1 },
     { phrase: "OpenAI says sites opted out of OAI-SearchBot will not be shown in ChatGPT search answers", source: 2 },
     { phrase: "Perplexity says Perplexity-User generally ignores robots.txt", source: 3 },
     { phrase: "Anthropic says its bots honour robots.txt", source: 4 },

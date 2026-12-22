@@ -25,6 +25,8 @@ sources:
     url: "https://arxiv.org/html/2311.09735v3"
   - label: "RFC 9309: Robots Exclusion Protocol"
     url: "https://www.rfc-editor.org/rfc/rfc9309"
+  - label: "Search Console Help: Generative AI performance report (Search)"
+    url: "https://support.google.com/webmasters/answer/16984139"
 faq:
   - q: "What does AI visibility mean?"
     a: "It means whether AI answer tools such as ChatGPT, Perplexity, Claude and Google's AI features bring up your business when people ask relevant questions, and whether what they say is right. It is easiest to judge in three parts: are you named, are you linked as a source, and are you described accurately."
@@ -110,7 +112,7 @@ You don't need to pay for anything. You need a spreadsheet and an hour. These st
 5. Note which competitors are named.
 6. Repeat on another day with the same questions and compare.
 
-People tend to skip step 6, but it is the step that shows whether you are seeing a pattern or a one-off. Run the check again after you change something on your site and you will have your own before and after. For Google specifically, its documentation says traffic from AI Overviews and AI Mode is counted in the Search Console Performance report under the "Web" search type, combined with other search traffic.
+People tend to skip step 6, but it is the step that shows whether you are seeing a pattern or a one-off. Run the check again after you change something on your site and you will have your own before and after. For Google specifically, its documentation says traffic from AI Overviews and AI Mode is counted in the Search Console Performance report under the "Web" search type, combined with other search traffic. A separate [generative AI performance report](https://support.google.com/webmasters/answer/16984139) shows it on its own.
 
 ## What an AI visibility score does and does not tell you
 

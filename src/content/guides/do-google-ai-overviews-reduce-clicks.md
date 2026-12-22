@@ -44,7 +44,7 @@ faq:
   - q: "Is AI killing website traffic?"
     a: "The evidence shows fewer clicks on searches with an AI Overview. It does not show that every site loses traffic. Google says traffic is shifting between sites, so whether your own traffic is falling is something only your own data can show."
   - q: "How can I see whether AI Overviews are hurting my own traffic?"
-    a: "Search Console's generative AI performance report shows which of your pages get impressions in AI Overviews and AI Mode, but it does not show clicks. Compare those pages' clicks, click-through rate and position against last year in the main Performance report. Split out branded and question-style queries."
+    a: "Search Console's generative AI performance report shows clicks, impressions and click-through rate for your pages in AI Overviews and AI Mode together. Compare those pages' overall clicks, click-through rate and position against last year in the main Performance report. Split out branded and question-style queries."
   - q: "Are clicks from an AI Overview higher quality?"
     a: "Google says they are, meaning people spend more time on the site, but it has not published the data behind that. The Agarwal and Sen field experiment found no difference in engagement on websites once a click happened."
 published: 2026-10-18
@@ -97,18 +97,18 @@ Google's claims and the studies can both be partly true. Fewer clicks per search
 
 Your page can be shown in an AI Overview and still get fewer clicks than it used to. Google's documentation sets out how Search Console handles this:
 
-- Clicks and impressions from AI Overviews and AI Mode are included in the Performance report under the Web search type, with no click figure for AI features on its own.
+- Clicks and impressions from AI Overviews and AI Mode are included in the Performance report under the Web search type.
 - Clicking a link to an external page in an AI Overview counts as a click. An AI Overview takes a single position, and every link in it is given that same position.
-- Since 31 August 2026, every site has had a generative AI performance report. It shows impressions in AI Overviews and AI Mode by page, country, device and date. It does not show clicks.
+- Since 31 August 2026, every site has had a generative AI performance report. It shows impressions in AI Overviews and AI Mode by page, country, device and date. Since 1 December 2026 it also [shows clicks and click-through rate](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights).
 
-So you can now see which pages Google shows in AI features, but not how many clicks those features send. A falling click line could mean lower rankings, seasonality, a change in what people search for, or an AI Overview answering the question. For the full tracking setup, see [how to track AI Overviews](/how-to-track-ai-overviews/).
+So you can now see how many clicks those features send, though not how many clicks you would have had without them. A falling click line could mean lower rankings, seasonality, a change in what people search for, or an AI Overview answering the question. For the full tracking setup, see [how to track AI Overviews](/how-to-track-ai-overviews/).
 
 ## How to check whether AI Overviews affect your own site
 
 This is our recommended approach, not a Google procedure.
 
 1. **Compare like with like.** Set the Performance report to compare a recent period with the same period last year, so seasonality does not mislead you.
-2. **Find the exposed pages.** In the generative AI performance report, note which pages get AI feature impressions. In the main Performance report, compare those pages' clicks, impressions, click-through rate and position with your other pages.
+2. **Find the exposed pages.** In the generative AI performance report, note which pages get AI feature impressions and clicks. In the main Performance report, compare those pages' clicks, impressions, click-through rate and position with your other pages.
 3. **Split by query type.** Separate informational and question-style queries from transactional and navigational ones. Pew's data suggests question-style searches are far more likely to get an AI summary.
 4. **Separate branded from non-branded.** Filter queries containing your brand name. Searches for your own name are a useful comparison group.
 5. **Check position before blaming AI.** If your average position fell, a ranking change may explain the drop on its own.
@@ -131,4 +131,4 @@ Nobody can guarantee a click or a citation in an AI Overview, and any promise of
 
 ## What nobody can tell you yet
 
-No study gives a number that applies to a single site. Most of the evidence is from the US, much of it is desktop only, and the strongest study is still a working paper. Google has not published click data for its AI features, and Search Console does not show AI Overview clicks separately. AI Overviews also keep changing, as the move between Ahrefs' two figures suggests. More background on the feature itself is in [what are Google AI Overviews](/what-are-google-ai-overviews/), and the wider set of figures is in our [GEO statistics guide](/generative-engine-optimization-statistics/).
+No study gives a number that applies to a single site. Most of the evidence is from the US, much of it is desktop only, and the strongest study is still a working paper. Google has not published click data across sites for its AI features. Search Console shows your own AI feature clicks, but does not split AI Overviews from AI Mode. AI Overviews also keep changing, as the move between Ahrefs' two figures suggests. More background on the feature itself is in [what are Google AI Overviews](/what-are-google-ai-overviews/), and the wider set of figures is in our [GEO statistics guide](/generative-engine-optimization-statistics/).

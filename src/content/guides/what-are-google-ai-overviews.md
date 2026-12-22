@@ -24,6 +24,8 @@ sources:
     url: "https://blog.google/products-and-platforms/products/search/ai-overviews-search-october-2024/"
   - label: "Aggarwal et al., GEO: Generative Engine Optimization (KDD 2024)"
     url: "https://arxiv.org/abs/2311.09735"
+  - label: "Search Console Help: Generative AI performance report (Search)"
+    url: "https://support.google.com/webmasters/answer/16984139"
 faq:
   - q: "What are Google AI Overviews?"
     a: "They are AI-generated snapshots of key information that Google shows in some search results, with links to web pages for more detail. Google shows them only when its systems judge that generative AI adds something to the classic results."
@@ -112,7 +114,7 @@ If you add a preview control and still see your content in AI features, Google s
 
 ## How to see whether your site shows up
 
-**Google's documentation.** Search Central says traffic from AI features is counted in Search Console's Performance report, under the "Web" search type, together with the rest of your search traffic. Google's page does not mention a separate AI Overviews report, so you cannot use these figures to isolate AI Overview clicks. Google also suggests tracking conversions and time on site in tools such as Google Analytics.
+**Google's documentation.** Search Central says traffic from AI features is counted in Search Console's Performance report, under the "Web" search type, together with the rest of your search traffic. A separate [generative AI performance report](https://support.google.com/webmasters/answer/16984139) shows clicks and impressions for AI Overviews and AI Mode together, so it will not isolate AI Overview clicks alone. Google also suggests tracking conversions and time on site in tools such as Google Analytics.
 
 **Our recommendation.** Search for the questions your customers actually ask and note whether an AI Overview appears and which pages it links to. Repeat the check over time, and read it alongside your Search Console trend. Our [measurement guide](/guide/#measurement) explains how to do this without reading too much into small samples.
 

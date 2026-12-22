@@ -23,6 +23,8 @@ sources:
     url: "https://searchengineland.com/guide/what-is-ai-seo"
   - label: "Search Engine Land: SEO, GEO, or ASO? What to call the new era of brand visibility in AI"
     url: "https://searchengineland.com/seo-geo-aso-new-era-brand-visibility-ai-research-464936"
+  - label: "Search Console Help: Generative AI performance report (Search)"
+    url: "https://support.google.com/webmasters/answer/16984139"
 faq:
   - q: "What is AI SEO called now?"
     a: "Several names are in use for the visibility meaning, including GEO, AEO, LLMO, AISO and ASO, and publishers define them in overlapping ways. None is an official standard, and Google's own documentation simply talks about SEO for its AI features."
@@ -75,7 +77,7 @@ Google Search Central's page on AI features says:
 - **No special optimisation is required.** It says specific optimisation is not required for AI Overviews and AI Mode, and that the same foundational SEO best practices apply as for Google Search overall.
 - **Eligibility.** To be shown as a supporting link, a page must be indexed and eligible to appear in Google Search with a snippet. It states there are no additional technical requirements.
 - **Controls.** Robots.txt rules for Googlebot control crawling for Search, including its AI features. To limit what is shown from your pages, use `nosnippet`, `data-nosnippet`, `max-snippet` or `noindex`. Google-Extended is the separate control for limiting AI training and grounding in some of Google's other systems.
-- **Measurement.** Traffic from AI features is included in Search Console's Performance report, under the "Web" search type. It is not broken out separately there.
+- **Measurement.** Traffic from AI features is included in Search Console's Performance report, under the "Web" search type. A separate [generative AI performance report](https://support.google.com/webmasters/answer/16984139) shows clicks and impressions for AI Overviews and AI Mode.
 
 ### OpenAI, Anthropic and Perplexity
 
@@ -119,4 +121,4 @@ This is the second meaning. AI tools can help draft, restructure, summarise and 
 
 ## How to tell whether it is working
 
-For Google, Search Console counts traffic from AI features within the Web search type, without a separate breakdown. For other assistants, the most direct check is sensible practice rather than a documented method. Put the real questions your buyers ask to the assistants they use, and note whether you are mentioned, whether you are cited and whether the description is accurate. Repeat this over time, because answers vary from one run to the next. Keep a dated log rather than a single screenshot. See [measurement](/guide/#measurement) for the wider picture.
+For Google, Search Console counts traffic from AI features within the Web search type and also shows it in a generative AI performance report. For other assistants, the most direct check is sensible practice rather than a documented method. Put the real questions your buyers ask to the assistants they use, and note whether you are mentioned, whether you are cited and whether the description is accurate. Repeat this over time, because answers vary from one run to the next. Keep a dated log rather than a single screenshot. See [measurement](/guide/#measurement) for the wider picture.

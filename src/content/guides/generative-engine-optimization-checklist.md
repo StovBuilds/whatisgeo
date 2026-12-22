@@ -30,6 +30,8 @@ sources:
     url: "https://arxiv.org/abs/2311.09735"
   - label: "llmstxt.org: The /llms.txt file, v2"
     url: "https://llmstxt.org/"
+  - label: "Search Console Help: Generative AI performance report (Search)"
+    url: "https://support.google.com/webmasters/answer/16984139"
 faq:
   - q: "What should be on a generative engine optimization checklist?"
     a: "Crawler access, indexing and snippet eligibility, quotable content, a clear and consistent business identity, and a fixed way to measure. The first two rest on platform documentation; the rest ranges from one research paper to our own recommendation."
@@ -40,7 +42,7 @@ faq:
   - q: "Do I need llms.txt or schema markup on the checklist?"
     a: "Neither is required by Google, which says there are no additional technical requirements beyond being indexed and snippet-eligible. If you use structured data, Google says it should match the visible text, and llms.txt is a proposal that the major AI crawler documents we read do not mention."
   - q: "How do I know if the checklist worked?"
-    a: "Put a fixed set of buyer questions to the same AI platforms on a regular schedule and record who is named, cited and how you are described. For Google, AI feature traffic is counted inside the Search Console Performance report's Web search type, not shown separately."
+    a: "Put a fixed set of buyer questions to the same AI platforms on a regular schedule and record who is named, cited and how you are described. For Google, AI feature traffic is counted inside the Search Console Performance report's Web search type and also shown in a separate generative AI performance report."
 published: 2026-10-18
 updated: 2026-12-10
 status: "published"
@@ -145,7 +147,7 @@ Both are optional, and neither belongs ahead of access, eligibility or content.
 
 **Label: one documented item, the rest our recommendation.**
 
-*Documented.* Google says traffic from its AI features is counted in the Search Console Performance report, within the overall "Web" search type. It does not appear there as a separate line.
+*Documented.* Google says traffic from its AI features is counted in the Search Console Performance report, within the overall "Web" search type. A separate [generative AI performance report](https://support.google.com/webmasters/answer/16984139) shows clicks, impressions and click-through rate for AI Overviews and AI Mode.
 
 *Our recommendation.* Write down a fixed set of the questions your buyers actually ask. Put the same questions to the same platforms on a regular schedule, and record who is named, who is cited and how your business is described, including when you are absent. Keep the wording fixed: change it every run and you end up measuring your own phrasing. We don't put numbers on what to expect, because we have no sourced figure to give.
 

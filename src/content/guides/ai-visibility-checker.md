@@ -16,6 +16,8 @@ sources:
     url: "https://platform.openai.com/docs/bots"
   - label: "RFC 9309: Robots Exclusion Protocol"
     url: "https://www.rfc-editor.org/rfc/rfc9309"
+  - label: "Search Console Help: Generative AI performance report (Search)"
+    url: "https://support.google.com/webmasters/answer/16984139"
 faq:
   - q: "What is an AI visibility checker?"
     a: "It is a tool that puts questions to AI assistants, scans your site, or does both, and then reports whether your business is named or cited. What it shows you is a small set of observations from one day, so it is not a full picture."
@@ -84,7 +86,7 @@ Look for patterns across runs and assistants, not single answers. If you are nam
 
 Do not read much into one missing mention. A pattern that repeats across prompts, assistants and days is worth acting on.
 
-Fix access problems first, because they are usually cheap and clear. If you want a structured review, an [AI visibility audit](/ai-visibility-audit/) works through access, prompts, cited sources and accuracy in order. For a repeatable method with scoring, see [how to measure AI visibility](/how-to-measure-ai-visibility/), and for the other signals worth tracking, including Search Console, which Google says counts AI Overviews and AI Mode traffic in its Performance report under the Web search type, see [measuring progress](/guide/#measurement).
+Fix access problems first, because they are usually cheap and clear. If you want a structured review, an [AI visibility audit](/ai-visibility-audit/) works through access, prompts, cited sources and accuracy in order. For a repeatable method with scoring, see [how to measure AI visibility](/how-to-measure-ai-visibility/), and for the other signals worth tracking, including Search Console, which has a generative AI performance report for AI Overviews and AI Mode, see [measuring progress](/guide/#measurement).
 
 Repeat the manual check on a regular schedule. How often is up to you; we suggest monthly as a sensible default for a small site. The trend across dated checks matters more than any single result.
 

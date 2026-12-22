@@ -21,6 +21,8 @@ sources:
     url: "https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers"
   - label: "Aggarwal et al., GEO: Generative Engine Optimization (KDD 2024)"
     url: "https://arxiv.org/abs/2311.09735"
+  - label: "Search Console Help: Generative AI performance report (Search)"
+    url: "https://support.google.com/webmasters/answer/16984139"
 faq:
   - q: "Do I need to do anything different for Google AI Mode?"
     a: "Google says no. The same foundational SEO best practices apply and there are no additional technical requirements. A page has to be indexed and eligible to show with a snippet before it can be a supporting link."
@@ -31,7 +33,7 @@ faq:
   - q: "Will AI Mode reduce my traffic?"
     a: "Nobody can tell you that for your site, and this page makes no traffic claims. Record a baseline for your key pages in Search Console and compare over time."
   - q: "Can I see AI Mode traffic in Search Console?"
-    a: "Not separately. It is counted in the Performance report under the Web search type, and a click on a link to an external page in AI Mode counts as a click."
+    a: "Yes, together with AI Overviews. Search Console's generative AI performance report shows clicks and impressions for the two features, not for AI Mode alone. The traffic also counts in the Performance report under the Web search type."
 published: 2026-10-18
 updated: 2026-12-10
 status: "published"
@@ -112,7 +114,7 @@ The same caution applies to vendor claims. This page uses no traffic, click-thro
 
 ## How to see AI Mode in your reporting
 
-Google says traffic from AI features is included in your overall search traffic in Search Console, in the Performance report under the "Web" search type. That report has no separate AI Mode filter.
+Google says traffic from AI features is included in your overall search traffic in Search Console, in the Performance report under the "Web" search type. A separate [generative AI performance report](https://support.google.com/webmasters/answer/16984139) shows clicks, impressions and click-through rate for AI Overviews and AI Mode together.
 
 Search Console's help page on how data is counted gives these details for AI Mode:
 
@@ -122,9 +124,9 @@ Search Console's help page on how data is counted gives these details for AI Mod
 - a follow-up question in AI Mode counts as a new query
 - Search Labs experiments are not included
 
-So there is no report where you can read off "AI Mode clicks". Our recommendation is to work around that:
+So there is no report where you can read off AI Mode clicks alone. Our recommendation is to use both reports:
 
-1. Pick a set of pages that matter, and record their clicks, impressions and queries under the Web search type.
+1. Pick a set of pages that matter, and record their clicks, impressions and queries under the Web search type, and their figures in the generative AI performance report.
 2. Keep a dated log of every change you make to those pages.
 3. Compare later periods with that baseline, reading any changes against your log and against wider shifts in your traffic.
 
@@ -132,6 +134,6 @@ This is a blunt method, but it is honest about what the data can show. The [meas
 
 ## What you cannot control
 
-You can't guarantee a citation or force a link into a generated answer. You can't isolate AI Mode traffic in Search Console, and you can't see how fan-out splits a given question. Google itself says AI Mode "doesn't always get it right" and may misinterpret web content or miss context.
+You can't guarantee a citation or force a link into a generated answer. You can't split AI Mode traffic from AI Overviews in Search Console, and you can't see how fan-out splits a given question. Google itself says AI Mode "doesn't always get it right" and may misinterpret web content or miss context.
 
 These things you can control: whether your pages can be crawled and indexed, whether snippets are allowed, whether your content answers real questions in readable text, and whether your measurement is set up so you actually learn from it.

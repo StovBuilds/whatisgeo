@@ -24,6 +24,8 @@ sources:
     url: "https://arxiv.org/abs/2311.09735"
   - label: "Aggarwal et al., GEO: Generative Engine Optimization (full text, v3)"
     url: "https://arxiv.org/html/2311.09735v3"
+  - label: "Search Console Help: Generative AI performance report (Search)"
+    url: "https://support.google.com/webmasters/answer/16984139"
 faq:
   - q: "Is SEO going away with AI?"
     a: "No source we have read says so. Google documents that pages need to be indexed and eligible to show with a snippet to appear in AI Overviews and AI Mode, and that existing SEO fundamentals continue to be worthwhile."
@@ -87,7 +89,7 @@ Two things are documented: where visibility shows up, and how you measure it.
 
 **Where it shows up.** Google says AI Overviews and AI Mode may use a "query fan-out" technique, running several related searches to build a response, and can display "a wider and more diverse set of helpful links" than a classic results page. It also says AI Overviews appear only when its systems judge them additive to classic Search, "and as such, often don't trigger." So a page can be used inside an answer, shown as a supporting link, or left out entirely, and each of those looks different in a report.
 
-**How you measure it.** Google documents that sites appearing in AI Overviews and AI Mode are counted in the overall search traffic in the Search Console Performance report, under the "Web" search type. The page we read describes no separate AI-only report, so what you see is the combined figure. Google also says clicks from results pages with AI Overviews are "higher quality". That is Google's own observation, and the page publishes no figures behind it. For ChatGPT, Perplexity and Claude, none of the crawler pages we read offers a reporting tool. The [measurement](/guide/#measurement) section covers practical ways to check.
+**How you measure it.** Google documents that sites appearing in AI Overviews and AI Mode are counted in the overall search traffic in the Search Console Performance report, under the "Web" search type. A separate [generative AI performance report](https://support.google.com/webmasters/answer/16984139) also shows clicks and impressions for those two features on their own. Google also says clicks from results pages with AI Overviews are "higher quality". That is Google's own observation, and the page publishes no figures behind it. For ChatGPT, Perplexity and Claude, none of the crawler pages we read offers a reporting tool. The [measurement](/guide/#measurement) section covers practical ways to check.
 
 On the platforms' own account, the dependency on pages that are reachable, indexed and eligible is unchanged.
 
@@ -112,7 +114,7 @@ A person still needs to make the judgement calls. Is this page factually right? 
 
 1. Which AI assistants name your business when someone asks a buyer question in your market. Ask the questions yourself on more than one assistant, and record the answers over time.
 2. Whether the documented crawlers can actually reach the pages that matter. Your server logs show which user agents visit.
-3. What Search Console can and cannot tell you, given that AI feature traffic is reported inside the overall Web figures.
+3. What Search Console can and cannot tell you, given that AI feature traffic sits inside the overall Web figures and in a separate generative AI report.
 
 None of this comes with a timeline or a guarantee, and nobody can promise inclusion in an AI answer. For background on how answers are put together, see [how AI answers happen](/guide/#how-it-works). For where AI fits into SEO work more generally, see [what AI SEO means](/what-is-ai-seo/).
 
