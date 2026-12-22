@@ -9,8 +9,8 @@ ours:
   - product: "visibilitytoai"
     why: "Once you know what you want to track, it runs buyer questions across ChatGPT, Claude, Gemini and Perplexity and records whether your company is named and cited, so you don't have to rerun them by hand."
 sources:
-  - label: "Google Search Central: AI features and your website"
-    url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Google Search Central: Optimizing your website for generative AI features on Google Search"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
   - label: "Bing Webmaster Tools help: AI Performance"
     url: "https://www.bing.com/webmasters/help/ai-performance-9f8e7d6c"
   - label: "Bing Webmaster Blog: Introducing AI Performance in Bing Webmaster Tools Public Preview (February 2026)"
@@ -29,13 +29,17 @@ sources:
     url: "https://arxiv.org/abs/2311.09735"
   - label: "Aggarwal et al., GEO: full paper (HTML, v3)"
     url: "https://arxiv.org/html/2311.09735v3"
+  - label: "Search Console Help: Generative AI performance report (Search)"
+    url: "https://support.google.com/webmasters/answer/16984139"
+  - label: "Google: AI Overviews and AI Mode in Search (May 2025)"
+    url: "https://search.google/pdf/google-about-AI-overviews-AI-Mode.pdf"
 faq:
   - q: "How do I check if ChatGPT mentions my business?"
     a: "Ask it the questions your buyers ask, mostly without naming your business, in a fresh or temporary chat. Run each question more than once and record whether you are named, cited and described correctly. A rate across runs tells you far more than one answer."
   - q: "How many times should I run each prompt to trust the result?"
     a: "No platform documents a number. Our suggestion is at least three runs per prompt on each assistant to start, with more where the answers change a lot. If the same brands appear every time you can be more confident; if they move around, report a rate and say so."
   - q: "Can I see AI Overviews traffic in Google Search Console?"
-    a: "Yes, as part of the total. Google says sites that appear in AI Overviews and AI Mode are counted in the overall search traffic in the Performance report, under the Web search type. Its AI features page does not describe a separate AI-only view in that report."
+    a: "Yes. Search Console has a generative AI performance report with clicks, impressions and click-through rate for AI Overviews and AI Mode together. The same traffic is also counted in the Performance report, under the Web search type."
   - q: "How do I find ChatGPT or Perplexity referral traffic in analytics?"
     a: "Check your referral sources for the assistants' domains and, for ChatGPT, campaign data tagged utm_source=chatgpt.com. That tag went missing for a few days in October 2026 before it was reported fixed, so read tagged traffic as a minimum figure."
   - q: "Is there a single AI visibility score I can rely on?"
@@ -59,7 +63,7 @@ You can measure:
 - crawler and user-triggered visits from AI companies in your server logs
 - the figures Google and Bing report to site owners
 
-You cannot measure a stable position. Google says AI Mode and AI Overviews "may use different models and techniques, so the set of responses and links they show will vary", and that AI Overviews often don't appear at all. Bing says its own AI Performance report "does not measure rankings, authority, performance, or importance". Treat every figure as a sample from a system that keeps moving. For how these answers get put together in the first place, see [how AI answers happen](/guide/#how-it-works).
+You cannot measure a stable position. Google says "a different set of responses and links will likely appear" in AI Mode and AI Overviews for the same query, and that AI Overviews don't appear on every query. Bing says its own AI Performance report "does not measure rankings, authority, performance, or importance". Treat every figure as a sample from a system that keeps moving. For how these answers get put together in the first place, see [how AI answers happen](/guide/#how-it-works).
 
 ## Step 1: Build a fixed prompt set from real buyer questions
 
@@ -110,7 +114,7 @@ Your own data is the cross-check. It doesn't depend on which prompts you wrote.
 
 ### What the platforms document
 
-**Google Search Console.** Google says sites appearing in AI Overviews and AI Mode are "included in the overall search traffic in Search Console", reported in the Performance report "within the 'Web' search type". Its AI features page describes no separate AI-only view in that report, so treat these as part of your overall search totals. Google also says there are "no additional technical requirements" for appearing in AI features: a page must be indexed and eligible to show in Search with a snippet. Your normal indexing checks still count here.
+**Google Search Console.** Sites appearing in AI Overviews and AI Mode are counted in the Performance report under the "Web" search type. Since 31 August 2026, all properties have also had a [generative AI performance report](https://support.google.com/webmasters/answer/16984139) showing clicks, impressions and click-through rate for those two features on their own. To appear in AI features, a page must be indexed and eligible to show in Search with a snippet, and the site must be [included in Search generative AI features](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) in Search Console. Your normal indexing checks still count here.
 
 **Bing Webmaster Tools.** Bing's AI Performance report, released as a public preview in February 2026, shows citation activity across Microsoft Copilot, AI-generated summaries in Bing and "select partner AI integrations". It reports total citations, average cited pages per day, page-level citation counts and grounding queries (the phrases the AI used when it retrieved content it then cited). Bing says the grounding query data "represents a sample of overall citation activity".
 

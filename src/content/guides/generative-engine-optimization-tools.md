@@ -10,8 +10,8 @@ ours:
     why: "If you outgrow a manual prompt log, it is one option for tracking whether ChatGPT, Claude, Gemini and Perplexity name and cite your company for buyers' questions; put the same vendor questions to it as to any other tool."
 related: ["what-is-ai-visibility","how-to-rank-in-chatgpt","how-to-rank-in-google-ai-overviews","seo-vs-geo-vs-aeo"]
 sources:
-  - label: "Google Search Central: AI features and your website"
-    url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Google Search Central: Optimizing your website for generative AI features on Google Search"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
   - label: "Search Console Help: Performance report (Search results)"
     url: "https://support.google.com/webmasters/answer/7576553"
   - label: "Search Console Help: How impressions, position and clicks are counted (AI Overviews, AI Mode)"
@@ -30,6 +30,10 @@ sources:
     url: "https://www.rfc-editor.org/rfc/rfc9309"
   - label: "Aggarwal et al., GEO: Generative Engine Optimization (KDD 2024)"
     url: "https://arxiv.org/abs/2311.09735"
+  - label: "Search Console Help: Generative AI performance report (Search)"
+    url: "https://support.google.com/webmasters/answer/16984139"
+  - label: "Google: AI Overviews and AI Mode in Search (May 2025)"
+    url: "https://search.google/pdf/google-about-AI-overviews-AI-Mode.pdf"
 faq:
   - q: "What are generative engine optimization tools?"
     a: "They are software that tracks, audits or helps improve how your business appears in AI-generated answers. Most do one of three jobs: tracking mentions and citations in sampled answers, auditing crawler access and content, or suggesting content edits."
@@ -40,7 +44,7 @@ faq:
   - q: "What is the difference between GEO tools, AEO tools and LLM SEO tools?"
     a: "In our view the labels overlap so much that they are mostly branding, and vendors use them interchangeably. Ignore the label and look at the job the tool does and how it collects its data."
   - q: "Can any tool guarantee my site is cited by ChatGPT or Google AI Overviews?"
-    a: "No. No tool controls what an engine writes. Google documents that AI Overviews and AI Mode have no extra technical requirements beyond being indexed and eligible for a snippet, and that specific optimisation isn't required."
+    a: "No. No tool controls what an engine writes. Google documents that a page must be indexed and eligible for a snippet, on a site included in its Search generative AI features, and that serving is not guaranteed."
 published: 2026-10-18
 updated: 2026-12-10
 status: "published"
@@ -53,7 +57,7 @@ Most "best GEO tools" pages are written by vendors. They put their own product f
 
 A tracker sends questions (prompts) to AI engines and records the answers. An audit tool looks at your site from the outside: robots.txt rules, whether pages can be reached and how the content is structured. A content assistant suggests edits. All three can be useful, but they only observe and advise. None of them controls what an engine writes.
 
-Google's documentation is plain about its own AI features. To be eligible as a supporting link in AI Overviews or AI Mode, "a page must be indexed and eligible to be shown in Google Search with a snippet", and "there are no additional technical requirements". It adds that "specific optimization isn't required" and that the usual SEO basics still apply. Be wary of any tool that promises guaranteed inclusion in AI answers, because Google documents no special lever for it. For how this fits with ordinary search work, see [GEO vs SEO](/guide/#geo-vs-seo).
+Google's documentation is plain about its own AI features. To be eligible as a supporting link in AI Overviews or AI Mode, "a page must be indexed and eligible to be shown in Google Search with a snippet", and the site must be included in Search generative AI features in Search Console. It adds that the usual SEO basics still apply. Be wary of any tool that promises guaranteed inclusion in AI answers, because Google documents no special lever for it. For how this fits with ordinary search work, see [GEO vs SEO](/guide/#geo-vs-seo).
 
 ## The four kinds of tool
 
@@ -79,7 +83,7 @@ An audit checks whether AI crawlers can reach you at all. A useful one compares 
 - **OpenAI:** OAI-SearchBot (ChatGPT search results), GPTBot (model training) and ChatGPT-User (fetches made on a user's behalf; OpenAI says robots.txt rules may not apply to these).
 - **Anthropic:** ClaudeBot (training), Claude-SearchBot (search quality) and Claude-User (fetches when someone asks Claude a question).
 - **Perplexity:** PerplexityBot (search results) and Perplexity-User (user-requested fetches, which Perplexity says generally ignore robots.txt).
-- **Google:** Google says robots.txt rules for Googlebot are how you control crawling for Search, and AI Overviews and AI Mode are part of Search. Google-Extended is a separate robots.txt token for Gemini training and grounding, and Google says it does not affect inclusion in Google Search.
+- **Google:** Google says Googlebot access covers Search, including AI Overviews and AI Mode. Google-Extended is a separate robots.txt token for Gemini training and grounding, and Google says it does not affect inclusion in Google Search.
 
 That last point is a handy test of an audit tool. If it tells you to allow Google-Extended so you can appear in AI Overviews, it has misread Google's documentation. Operators change these lists, so check each operator's page rather than relying on any copy, including this one.
 
@@ -97,7 +101,7 @@ Clear, accurate writing helps readers whatever an engine does, so judge these to
 
 Before paying anyone, look at what the platforms already give you:
 
-- **Google Search Console.** Google says traffic from AI Overviews and AI Mode is included in the overall search traffic in the Performance report, under the "Web" search type. Its help pages explain how it is counted: a click on an external link in either feature counts as a click, and all the links in an AI Overview share one position.
+- **Google Search Console.** Google says traffic from AI Overviews and AI Mode is included in the overall search traffic in the Performance report, under the "Web" search type. Its help pages explain how it is counted: a click on an external link in either feature counts as a click, and all the links in an AI Overview share one position. A separate [generative AI performance report](https://support.google.com/webmasters/answer/16984139) shows the two features' clicks and impressions on their own.
 - **Bing Webmaster Tools.** Microsoft announced an AI Performance report in public preview in February 2026. It shows how often your pages are cited as sources in Microsoft Copilot, in AI-generated summaries in Bing and in some partner integrations, which URLs are cited, and a sample of the "grounding queries" used to find them.
 
 These reports come from the platforms' own data, which is their strength. They also have limits. Each covers only its own platform, shows nothing about competitors and leaves out questions you never appeared for.
@@ -118,7 +122,7 @@ Then compare every claim the vendor makes with how the tool actually collects an
 
 ## Why tool numbers are samples of answers
 
-AI answers are not fixed. Ask the same question twice and you can get different brands and different sources. Google also says AI Mode and AI Overviews may use different models and techniques, so the responses and links they show will vary.
+AI answers are not fixed. Ask the same question twice and you can get different brands and different sources. Google also says AI Mode is likely to show different responses and links from AI Overviews for the same query.
 
 That makes a tracker's output a sample. The tool has no fixed list to read from. When a dashboard puts you "third", it means that, in the answers it collected with its prompts on those dates, you appeared in that pattern. Another run can change it.
 
@@ -132,7 +136,7 @@ This is the order we suggest. It costs nothing but time.
 2. **Run each prompt more than once** on the engines you care about, logged out where you can. Record mentions and citations separately.
 3. **Keep your own log.** A spreadsheet is enough: date, engine, prompt, full answer, named or not, linked or not.
 4. **Check robots.txt** against the user agents above, and check that your CDN or host isn't blocking the bots you want to let in.
-5. **Check indexing** with Search Console's URL Inspection tool, because Google's requirement is that a page is indexed and eligible for a snippet.
+5. **Check indexing** with Search Console's URL Inspection tool, because Google requires a page to be indexed and eligible for a snippet. Check too that the site is still included in Search generative AI features.
 6. **Read the first-party reports** in Search Console and Bing Webmaster Tools.
 
 After a few rounds you will usually know whether your problem is measurement, access or content. That tells you which kind of tool, if any, is worth paying for. For the wider first month, see [getting started](/guide/#getting-started). For how to read your log over time, see [measuring progress](/guide/#measurement).

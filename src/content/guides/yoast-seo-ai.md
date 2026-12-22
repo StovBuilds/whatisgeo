@@ -26,17 +26,19 @@ sources:
     url: "https://platform.openai.com/docs/bots"
   - label: "Google: Google's common crawlers (Google-Extended)"
     url: "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers"
-  - label: "Google Search Central: AI features and your website"
-    url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Google Search Central: Optimizing your website for generative AI features on Google Search"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
   - label: "RFC 9309: Robots Exclusion Protocol"
     url: "https://www.rfc-editor.org/rfc/rfc9309"
   - label: "llmstxt.org: The /llms.txt file proposal"
     url: "https://llmstxt.org/"
+  - label: "Google Search Central Blog: Top ways to ensure your content performs well in AI experiences on Search (May 2025)"
+    url: "https://developers.google.com/search/blog/2025/05/succeeding-in-ai-search"
 faq:
   - q: "Is Yoast SEO AI free, or do I need Premium?"
     a: "Partly free. Yoast's pages put llms.txt generation and basic schema in the free plugin. AI Generate, the other AI writing tools and the AI bot blocker are Premium features. On 30 October 2026 Premium was $118.80 a year excluding VAT."
   - q: "Does Yoast SEO AI help me show up in ChatGPT or Google AI Overviews?"
-    a: "No Yoast feature can guarantee that, and Yoast's own WordPress.org listing says nobody can. Google says AI Overviews and AI Mode have no technical requirements beyond normal Search eligibility, so the basics of your site matter more than any plugin setting."
+    a: "No Yoast feature can guarantee that, and Yoast's own WordPress.org listing says nobody can. Google asks for normal Search eligibility and a site included in its Search generative AI features, so the basics of your site matter more than any plugin setting."
   - q: "Can Yoast block AI bots from my WordPress site?"
     a: "Yes, in Premium. Since version 21.5 a toggle adds robots.txt rules for GPTBot, CCBot and Google-Extended, which Yoast describes as bots used to train AI systems. It does not name search crawlers such as OAI-SearchBot, so read your robots.txt afterwards."
   - q: "Does Yoast generate an llms.txt file?"
@@ -74,7 +76,7 @@ What you get is a first draft of a snippet. You still choose, edit and publish.
 
 Our recommendation is to check every generated line against the page it describes. Does the title say what the page actually covers? Does the description promise something the content does not deliver? Generated copy tends to sound plausible even when it is slightly off, and that is how errors slip through.
 
-A better meta description helps people scanning search results; that is the whole of its job. Google's documentation on AI features says a page needs to be indexed and eligible to show in Google Search with a snippet to appear as a link in AI Overviews or AI Mode, and that "there are no additional technical requirements." Nothing in that documentation makes a generated meta description a route into those answers.
+A better meta description helps people scanning search results; that is the whole of its job. Google's guide to generative AI features says a page needs to be indexed and eligible to show in Google Search with a snippet to appear as a link in AI Overviews or AI Mode, on a site included in Search generative AI features in Search Console. Nothing in that documentation makes a generated meta description a route into those answers.
 
 ## Blocking or allowing AI crawlers from Yoast
 
@@ -97,7 +99,7 @@ What Yoast cannot tell you is whether AI tools will read the file. llms.txt is a
 
 **Structured data.** The listing says the free plugin outputs Schema.org structured data. It says Premium "outputs significantly more schema types" and adds schema aggregation for NLWeb, which combines your site's structured data into one graph. For developers, Yoast's Schema API covers graph pieces including Article, Organization, Person, Breadcrumb and WebPage. Its HowTo and FAQ blocks output schema by default.
 
-The listing does not say which types appear on which of your templates. To see what your pages actually output, test them yourself. Google's AI features documentation asks that structured data match the visible text on the page, and repeats that there are no additional technical requirements for AI features. Our guide to [schema markup for AI](/schema-markup-for-ai/) covers what structured data can and cannot do.
+The listing does not say which types appear on which of your templates. To see what your pages actually output, test them yourself. Google's May 2025 post on AI experiences asks that structured data match the visible content, and its current guide says structured data is not required for generative AI search. Our guide to [schema markup for AI](/schema-markup-for-ai/) covers what structured data can and cannot do.
 
 ## AI brand tracking: what Yoast reports and how to treat the numbers
 

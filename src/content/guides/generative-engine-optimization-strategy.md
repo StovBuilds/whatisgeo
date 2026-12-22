@@ -12,8 +12,8 @@ ours:
     why: "If your strategy puts entity information first, it gives you an open, AI-readable profile that sets out your business details in one place."
 related: ["how-to-measure-ai-visibility","ai-visibility-audit","how-to-improve-ai-visibility","ai-crawlers-robots-txt","geo-vs-seo"]
 sources:
-  - label: "Google Search Central: AI features and your website"
-    url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Google Search Central: Optimizing your website for generative AI features on Google Search"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
   - label: "OpenAI: Overview of OpenAI crawlers"
     url: "https://platform.openai.com/docs/bots"
   - label: "Perplexity: Perplexity crawlers"
@@ -26,13 +26,17 @@ sources:
     url: "https://arxiv.org/abs/2311.09735"
   - label: "Aggarwal et al., GEO: Generative Engine Optimization, full text (HTML)"
     url: "https://arxiv.org/html/2311.09735v3"
+  - label: "Search Console Help: Generative AI performance report (Search)"
+    url: "https://support.google.com/webmasters/answer/16984139"
+  - label: "Google Search Central Blog: Top ways to ensure your content performs well in AI experiences on Search (May 2025)"
+    url: "https://developers.google.com/search/blog/2025/05/succeeding-in-ai-search"
 faq:
   - q: "What is a generative engine optimisation strategy?"
     a: "It is a short set of written decisions: which buyer questions matter, which AI platforms your buyers use, what you will fix first and how you will check progress. It comes before the tasks, and it cannot guarantee inclusion in AI answers because nobody can."
   - q: "What is the best GEO strategy for a small business?"
     a: "No single plan suits every business, but our recommendation is to keep it small: a short list of real buyer questions, a check that crawlers can reach your site, and accurate, consistent business details. Google's own SEO fundamentals include keeping your Business Profile up to date, which matters most for local firms."
   - q: "Is a GEO strategy different from an SEO strategy?"
-    a: "They overlap heavily. Google says its AI features have no additional technical requirements beyond being indexed and eligible for a snippet, and that SEO fundamentals still apply. A GEO strategy adds decisions about AI crawler access and a way of checking whether AI answers name and cite you."
+    a: "They overlap heavily. Google says its AI features need a page to be indexed and eligible for a snippet, on a site included in those features, and that SEO fundamentals still apply. A GEO strategy adds decisions about AI crawler access and a way of checking whether AI answers name and cite you."
   - q: "How long does a GEO strategy take to show results?"
     a: "We cannot give a reliable timeframe, and no platform documentation we have read gives one. Answers vary between runs, so you need repeated checks over time to see a pattern."
   - q: "How often should you review a GEO strategy?"
@@ -51,7 +55,7 @@ A strategy is the set of choices that tells you which tasks to do first. You dec
 
 It is no list of tricks and no promise of visibility. Many agency pages rank "factors" and attach confident percentages to them without a source you can check. Nobody outside the platforms controls what an AI answer says, and answers can differ each time a question is asked.
 
-One documented anchor makes planning easier. Google says that to be eligible as a supporting link in AI Overviews or AI Mode, a page must be indexed and eligible to be shown in Google Search with a snippet, and that there are no additional technical requirements. It adds that specific optimisation is not required and that existing SEO fundamentals continue to be worthwhile (documented). So a GEO strategy builds on your SEO foundations; [GEO vs SEO](/geo-vs-seo/) sets out what overlaps.
+One documented anchor makes planning easier. Google says that to be eligible as a supporting link in AI Overviews or AI Mode, a page must be indexed and eligible to be shown in Google Search with a snippet, and that the site must be included in Search generative AI features in Search Console. It adds that optimising for these features is still SEO (documented). So a GEO strategy builds on your SEO foundations; [GEO vs SEO](/geo-vs-seo/) sets out what overlaps.
 
 When you are ready for the doing, [how to improve AI visibility](/how-to-improve-ai-visibility/) covers the tactics. This page stays with the deciding.
 
@@ -67,7 +71,7 @@ The list shapes everything below. It tells you which pages need work, which fact
 
 Pick the platforms your buyers use, which may differ from the ones that get the most press. Ask customers how they research, check your analytics for referrals from AI tools, and think about your sector: a software buyer and someone hiring a local plumber may behave quite differently. If you are unsure, run your question list across the main assistants and let the results guide you (recommendation).
 
-For Google's AI features there is no separate report to plan around. Google says sites appearing in AI Overviews and AI Mode are included in the overall search traffic in Search Console, reported in the Performance report within the "Web" search type (documented).
+For Google's AI features, plan around Search Console's [generative AI performance report](https://support.google.com/webmasters/answer/16984139), which shows clicks and impressions for AI Overviews and AI Mode. The same traffic is also in the Performance report's "Web" search type (documented).
 
 Name a primary few platforms in your plan and go deep on those, then revisit the choice at each review.
 
@@ -87,14 +91,14 @@ The decision is which of these you allow, made on purpose. Blocking a training c
 
 Remember what robots.txt can and cannot do. RFC 9309, the standard behind it, describes rules that crawlers "are requested to honor" and says they "are not a form of access authorization" (documented). Treat the file as a statement of your wishes and never as a security control.
 
-On the Google side, Google lists checking that crawling is allowed in robots.txt and by any CDN or hosting infrastructure among its SEO fundamentals (documented). A firewall rule can shut a crawler out as surely as robots.txt can.
+On the Google side, Google asks for content to be crawlable (documented). A firewall rule can shut a crawler out as surely as robots.txt can.
 
 ## Choose where to put effort: content, entity and third-party mentions
 
 You cannot do everything at once, so split effort across three places and decide the order:
 
 - **Your own content:** the pages you control, starting with those that answer your highest-value buyer questions.
-- **Your entity information:** the facts about who you are, what you do and where, stated the same way on your site, your profiles and your structured data. Google's list of SEO fundamentals includes keeping Business Profile and Merchant Center information up to date and making sure structured data matches the visible text on the page (documented).
+- **Your entity information:** the facts about who you are, what you do and where, stated the same way on your site, your profiles and your structured data. Google's May 2025 post on AI experiences asks for up-to-date Business Profile and Merchant Center information and structured data that matches the visible content (documented).
 - **Third-party mentions:** what other sites, directories and reviews say about you. The platforms do not document how much this affects their answers, so treat it as a recommendation.
 
 **Research.** Aggarwal et al., "GEO: Generative Engine Optimization" (KDD 2024), tested content changes on GEO-bench, a benchmark of 10,000 queries, using a generative engine they built from the top five Google results plus a language model, and also ran tests on Perplexity.ai. Adding citations, quotations and statistics performed best on their visibility measures, with the abstract reporting gains of up to 40%, while keyword stuffing did poorly, and the effect varied across domains. These are the paper's own metrics in a test setup. Read the study as a sign that clear, well-sourced content helped in that setting; it does not forecast results for your site.
@@ -115,7 +119,7 @@ Budget sets the depth while the order stays the same. With little time: write th
 
 Decide the method before you start, so you are not inventing it afterwards to fit the results. Our recommendation: run the fixed question list on each chosen platform on a set schedule, record whether you are named, whether you are cited and what is said about you, and compare patterns across runs. Because answers vary, one result tells you little.
 
-Pair that with what you already have, including Search Console's Web search data and AI referrals in your analytics. [How to measure AI visibility](/how-to-measure-ai-visibility/) gives a full method, and an [AI visibility audit](/ai-visibility-audit/) gives you a baseline to measure from.
+Pair that with what you already have, including Search Console's Web search and generative AI data and AI referrals in your analytics. [How to measure AI visibility](/how-to-measure-ai-visibility/) gives a full method, and an [AI visibility audit](/ai-visibility-audit/) gives you a baseline to measure from.
 
 Set a review rhythm you can keep. The point of a review is to change the plan when the evidence says so: drop a platform, add a question, or move effort to a different page. If reviews never change anything, they are not doing their job.
 

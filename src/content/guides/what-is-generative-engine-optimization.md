@@ -13,8 +13,8 @@ sources:
     url: "https://arxiv.org/abs/2311.09735"
   - label: "Aggarwal et al., GEO: Generative Engine Optimization (full paper, v3)"
     url: "https://arxiv.org/html/2311.09735v3"
-  - label: "Google Search Central: AI features and your website"
-    url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Google Search Central: Optimizing your website for generative AI features on Google Search"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
   - label: "OpenAI: Overview of OpenAI crawlers"
     url: "https://developers.openai.com/api/docs/bots"
   - label: "Perplexity: Perplexity crawlers"
@@ -31,7 +31,7 @@ faq:
   - q: "How does generative engine optimization work?"
     a: "It comes down to access and clarity. Crawlers and search indexes have to be able to reach your pages, and the content has to be clear and checkable. The platforms document their crawlers and, in Google's case, the eligibility rules, but none of them publish how sources are chosen."
   - q: "Is GEO the same as AEO or SEO?"
-    a: "Wikipedia lists AEO, LLMO and AI SEO as other terms for the same concept, and none of them has a standard definition. GEO overlaps heavily with SEO. Google says its AI features need nothing beyond a page being indexed and eligible for a snippet."
+    a: "Wikipedia lists AEO, LLMO and AI SEO as other terms for the same concept, and none of them has a standard definition. GEO overlaps heavily with SEO. Google says its AI features need a page to be indexed and eligible for a snippet, on a site included in those features."
   - q: "Can you guarantee your site appears in ChatGPT or Google AI Overviews?"
     a: "No. Google says indexing and serving are not guaranteed, and none of the crawler documentation we read promises inclusion. Being eligible is not the same as being chosen."
   - q: "How do you start with generative engine optimization?"
@@ -66,7 +66,7 @@ The word has since spread well beyond academia, and plenty of agencies use it lo
 
 Different systems work differently, so we only describe what the platforms themselves document.
 
-**Google AI Overviews and AI Mode** are built on Google Search. Google's documentation says that to be shown as a supporting link, "a page must be indexed and eligible to be shown in Google Search with a snippet". It also says "There are no additional requirements to appear in AI Overviews or AI Mode, nor other special optimizations necessary". According to the same page, there is no special schema.org structured data to add and no need for new machine readable or AI text files. Both features may use "query fan-out", which means running several related searches across subtopics to build one response. Google also says plainly that "Indexing and serving isn't guaranteed."
+**Google AI Overviews and AI Mode** are built on Google Search. Google's documentation says that to be shown as a supporting link, "a page must be indexed and eligible to be shown in Google Search with a snippet". It also says the site must be included in Search generative AI features in Search Console. According to the same page, there is no special schema.org structured data to add and no need for new machine readable or AI text files. Both features may use "query fan-out", which means running several related searches across subtopics to build one response. Google also says plainly that "Indexing and serving aren't guaranteed."
 
 **OpenAI, Perplexity and Anthropic** each document separate crawlers for separate jobs:
 
@@ -128,7 +128,7 @@ Our working view is that GEO is the only one of these terms with a named researc
 
 A short, honest list, in this order:
 
-1. Check that your key pages are indexed and can show a snippet in Google Search. That is Google's stated requirement for its AI features.
+1. Check that your key pages are indexed and can show a snippet in Google Search. For Google's AI features, also check that your site is not excluded from them in Search Console.
 2. Read each AI company's crawler documentation and decide, bot by bot, what to allow in robots.txt.
 3. Rewrite your most important pages so the answer comes first and the sources are named.
 4. Make sure the important text is in the page itself, not only rendered by scripts.

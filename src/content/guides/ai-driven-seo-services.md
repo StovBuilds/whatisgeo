@@ -16,8 +16,8 @@ sources:
     url: "https://developers.google.com/search/docs/fundamentals/using-gen-ai-content"
   - label: "Google Search Central Blog: Google Search's guidance about AI-generated content (February 2023)"
     url: "https://developers.google.com/search/blog/2023/02/google-search-and-ai-content"
-  - label: "Google Search Central: AI features and your website"
-    url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Google Search Central: Optimizing your website for generative AI features on Google Search"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
   - label: "Aggarwal et al., GEO: Generative Engine Optimization (KDD 2024)"
     url: "https://arxiv.org/abs/2311.09735"
 faq:
@@ -30,7 +30,7 @@ faq:
   - q: "How much do AI SEO services cost?"
     a: "We do not quote prices because they depend on scope and provider, and we have not checked vendors' own pricing pages for this guide. Ask each shortlisted provider for a written scope and fee so you can compare like for like."
   - q: "Can an AI SEO service guarantee I appear in ChatGPT or AI Overviews?"
-    a: "No. Nobody outside the platforms controls what an AI answer says, and Google says there are no extra technical requirements for its AI features beyond being indexed and eligible to show with a snippet. Treat any guarantee as a red flag."
+    a: "No. Nobody outside the platforms controls what an AI answer says, and Google says a page must be indexed and eligible to show with a snippet, on a site included in its Search generative AI features, and that meeting the requirements does not guarantee it will be served. Treat any guarantee as a red flag."
 published: 2026-10-26
 updated: 2026-12-10
 status: "published"
@@ -67,7 +67,7 @@ This is the one part of the subject where there are written rules, so it is wort
 
 **Review is expected.** Google's guidance on generative AI content says it is "critical to manually factcheck and review all AI-generated content for accuracy and trustworthiness before publishing", and that this applies to titles, meta descriptions, structured data and image alt text as well.
 
-**AI Overviews and AI Mode have no extra requirements.** Google's page on AI features says a page must be indexed and eligible to show in Search with a snippet, and "there are no additional technical requirements". It adds that "specific optimization isn't required" and that normal SEO fundamentals still apply.
+**AI Overviews and AI Mode have short eligibility rules.** Google's guide to generative AI features says a page must be indexed and eligible to show in Search with a snippet, and the site must be included in Search generative AI features in Search Console (the default). It adds that optimising for these features is still SEO.
 
 How this maps onto a proposal:
 
@@ -76,7 +76,7 @@ How this maps onto a proposal:
 | AI-assisted drafts, edited and fact-checked by a person | Allowed; Google judges the quality of the result |
 | Hundreds of templated pages that differ mainly by keyword | Matches the scaled content abuse pattern if the pages add little for users |
 | AI-written titles, descriptions and schema pushed live unreviewed | Google says to review these before publishing |
-| A special technique for getting into AI Overviews or AI Mode | Google documents no extra technical requirements |
+| A special technique for getting into AI Overviews or AI Mode | Google documents eligibility rules, not a special technique |
 
 We cover the content question in more depth in [is AI content good for SEO](/is-ai-content-good-for-seo/).
 
@@ -111,7 +111,7 @@ Again, these are recommendations, though some tie back to Google's documentation
 | A guarantee of rankings, traffic or AI citations | Nobody outside the platforms controls the results |
 | Large-scale page production as the main deliverable | Can match Google's scaled content abuse pattern |
 | No named person reviewing content before it goes live | Google says AI output should be fact-checked by hand before publishing |
-| A special technique for Google's AI features | Google documents no extra technical requirements beyond normal Search eligibility |
+| A special technique for Google's AI features | Google documents only Search eligibility and inclusion in its AI features |
 | Vague scope, such as "AI optimisation", with no list of deliverables | You cannot check what you paid for |
 | Results shown without method, baseline or dates | You cannot tell the provider's effect from normal variation |
 | Refusal to name the tools or models used | You cannot judge data handling or quality control |
@@ -120,7 +120,7 @@ One of these may just mean a badly written proposal. Several together suggest a 
 
 ## How to judge whether it is working
 
-Agree on the measures before work starts. For standard SEO, that means search visibility, clicks, and the pages that bring the outcomes you care about. Google says traffic from AI Overviews and AI Mode is included in the Search Console Performance report under the Web search type, so no separate AI figure exists for a provider to point to. Our home guide covers [measurement](/guide/#measurement) in more detail.
+Agree on the measures before work starts. For standard SEO, that means search visibility, clicks, and the pages that bring the outcomes you care about. Search Console has a [generative AI performance report](https://support.google.com/webmasters/answer/16984139) for AI Overviews and AI Mode, so ask a provider to show you that report in your own account. Our home guide covers [measurement](/guide/#measurement) in more detail.
 
 For other AI answers, it is harder. Answers vary between runs and between platforms, so one screenshot proves very little. As a sensible practice, track a fixed set of buyer questions over time. Note whether your business is named and whether it is described accurately. Compare against a baseline you recorded before the work began. Our guide on [how to measure AI visibility](/how-to-measure-ai-visibility/) walks through the method.
 
@@ -130,6 +130,6 @@ If the proposal covers crawler access, check each platform's own documentation a
 
 ## When you may not need a service at all
 
-Sometimes the honest answer is that you do not need one. Google says the same SEO fundamentals apply to its AI features: crawling allowed in robots.txt, content findable through internal links, important content in text form, and structured data that matches what is on the page. If your site is small, your offer is clear and someone on the team can write well, doing these basics yourself may go further than a retainer.
+Sometimes the honest answer is that you do not need one. Google says the same SEO fundamentals apply to its AI features: content that can be crawled, a good page experience and little duplicate content. If your site is small, your offer is clear and someone on the team can write well, doing these basics yourself may go further than a retainer.
 
 A service is worth paying for when you lack the time, skills or capacity and can name the specific gap. If you cannot name the gap, you may be paying for reassurance more than for work.

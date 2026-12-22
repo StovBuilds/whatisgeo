@@ -14,8 +14,8 @@ sources:
     url: "https://arxiv.org/abs/2311.09735"
   - label: "Aggarwal et al., GEO: Generative Engine Optimization, full paper (HTML, v3)"
     url: "https://arxiv.org/html/2311.09735v3"
-  - label: "Google Search Central: AI features and your website"
-    url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Google Search Central: Optimizing your website for generative AI features on Google Search"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
   - label: "Search Console Help: how clicks, impressions and position are counted (AI Overviews and AI Mode)"
     url: "https://support.google.com/webmasters/answer/7042828"
   - label: "Pew Research Center: Google users are less likely to click on links when an AI summary appears (22 July 2025)"
@@ -26,6 +26,10 @@ sources:
     url: "https://www.gartner.com/en/documents/7807617"
   - label: "Search Engine Land: 37% of consumers start searches with AI instead of Google (coverage of Eight Oh Two survey)"
     url: "https://searchengineland.com/consumers-start-searches-ai-not-google-study-467159"
+  - label: "Search Console Help: Generative AI performance report (Search)"
+    url: "https://support.google.com/webmasters/answer/16984139"
+  - label: "Google Search Central Blog: Top ways to ensure your content performs well in AI experiences on Search (May 2025)"
+    url: "https://developers.google.com/search/blog/2025/05/succeeding-in-ai-search"
 faq:
   - q: "Where do the statistics on GEO and AI search come from?"
     a: "Three places: platform documentation (which gives rules and very few numbers), named research such as the Aggarwal et al. GEO paper and Pew Research Center's browsing study, and vendor, agency or consultancy reports. Only the first two usually show a method you can read."
@@ -61,18 +65,18 @@ Then put it in one of three grades:
 
 ## What platforms themselves document
 
-Google's page "AI features and your website" is the clearest platform statement. To be shown as a supporting link in AI Overviews or AI Mode, "a page must be indexed and eligible to be shown in Google Search with a snippet", and it adds: "There are no additional technical requirements." It also says "specific optimization isn't required for AI Overviews and AI Mode", while normal SEO fundamentals "continue to be worthwhile".
+Google's [guide to generative AI features](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) is the clearest platform statement. To be shown as a supporting link in AI Overviews or AI Mode, "a page must be indexed and eligible to be shown in Google Search with a snippet", and the site must be included in Search generative AI features in Search Console. It also says optimising for these features is still SEO.
 
-On measurement, the same page says sites appearing in AI features "are included in the overall search traffic" in Search Console, reported in the Performance report under the "Web" search type. Search Console's help page adds the counting rules:
+On measurement, AI feature traffic is included in Search Console's Performance report under the "Web" search type. Search Console's help page adds the counting rules:
 
 - Clicking a link to an external page in an AI Overview or AI Mode counts as a click.
 - An AI Overview occupies a single position, and every link in it is given that same position.
 - A follow-up question in AI Mode is treated as a new query.
 - Data from Search Labs experiments is not included.
 
-Neither page describes a separate report or filter for AI feature traffic, so you cannot read an "AI Overviews share" straight out of Search Console from what Google documents.
+A separate [generative AI performance report](https://support.google.com/webmasters/answer/16984139) shows clicks, impressions and click-through rate for AI Overviews and AI Mode together, not for AI Overviews alone.
 
-One line on Google's page deserves a grade of its own. Google says that clicks from results pages with AI Overviews "are higher quality (meaning, users are more likely to spend more time on the site)". It publishes no figure or method for this, so treat it as the platform's own claim about its own product.
+One Google claim deserves a grade of its own. A [May 2025 Search Central post](https://developers.google.com/search/blog/2025/05/succeeding-in-ai-search) says that clicks from results pages with AI Overviews "are higher quality, where users are more likely to spend more time on the site". It publishes no figure or method for this, so treat it as the platform's own claim about its own product.
 
 We found no number in OpenAI, Perplexity or Anthropic crawler documentation that bears on visibility statistics, so they do not appear here.
 
@@ -129,7 +133,7 @@ None of this makes the figures wrong. It means each one is the publisher's own c
 
 This section is our recommendation, not a research finding. Your own numbers will tell you more than anyone's headline, because they describe your pages and your buyers.
 
-1. **Search Console for Google.** Watch clicks and impressions in the Performance report. Remember that AI Overview and AI Mode activity is counted inside the "Web" search type rather than reported separately.
+1. **Search Console for Google.** Watch clicks and impressions in the Performance report. AI Overview and AI Mode activity is counted inside the "Web" search type, and the generative AI performance report also shows it separately.
 2. **Referrals in your analytics.** Look for visits referred by AI assistants and note how they change over time.
 3. **A fixed set of buyer questions, checked on a schedule.** Write down the questions your customers actually ask, run them on the platforms you care about, and log whether your business is named, cited and described accurately.
 

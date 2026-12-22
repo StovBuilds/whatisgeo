@@ -30,8 +30,10 @@ sources:
     url: "https://developers.google.com/search/docs/essentials/spam-policies"
   - label: "Google Search Central: Creating helpful, reliable, people-first content"
     url: "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
-  - label: "Google Search Central: AI features and your website"
-    url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Google Search Central: Optimizing your website for generative AI features on Google Search"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+  - label: "Search Console Help: Generative AI performance report (Search)"
+    url: "https://support.google.com/webmasters/answer/16984139"
 faq:
   - q: "Is Jasper AI good for SEO?"
     a: "It is built for drafting and optimising content, and Jasper documents SEO agents and a Semrush integration for research. Whether pages rank depends on their quality and usefulness, which Google judges however they were written."
@@ -40,7 +42,7 @@ faq:
   - q: "Can Jasper do keyword research or track rankings?"
     a: "Jasper says its agents can use Semrush keyword, competitor and SERP data if you connect a Semrush Business plan with API units. The Jasper pages we read describe no rank tracker of its own, so use Search Console or an SEO suite for that."
   - q: "Does Jasper help with AI Overviews or ChatGPT citations?"
-    a: "Jasper's GEO Hub, on the Business plan, reports how often ChatGPT, Gemini, Claude and Perplexity mention and cite your brand, using Jasper's own method. Google says AI Overviews eligibility needs only normal indexing and snippet eligibility, so no tool can guarantee inclusion."
+    a: "Jasper's GEO Hub, on the Business plan, reports how often ChatGPT, Gemini, Claude and Perplexity mention and cite your brand, using Jasper's own method. Google says even a page that meets every requirement is not guaranteed to be served, so no tool can guarantee inclusion."
   - q: "Do I need Surfer SEO as well as Jasper?"
     a: "Not necessarily. Jasper documents its own optimisation agents and a Semrush integration, so check whether those cover what you need before paying for a second tool."
 published: 2026-10-31
@@ -94,7 +96,7 @@ So the useful question is whether a page is made for people or made to game a re
 | Rank tracking | No rank tracker of its own on the pages we read; Semrush tools such as Organic Positions can be added to Studio Agents | Google Search Console or an SEO suite remains the usual source |
 | Schema markup | An agent that generates JSON-LD | Google says structured data must match the visible text; validate it |
 | Mentions in ChatGPT, Gemini, Claude and Perplexity | GEO Hub, Business plan, paid in credits | Jasper's own method, on queries you choose |
-| Google AI Overviews | Claimed on the SEO and AEO page | Google counts AI Overviews and AI Mode traffic in Search Console's Performance report, under the "Web" search type |
+| Google AI Overviews | Claimed on the SEO and AEO page | Search Console reports AI Overviews and AI Mode in its generative AI performance report |
 | Rankings or citations | Not guaranteed | Nobody can guarantee them |
 
 If you are weighing Jasper against other tools, [AI SEO tools](/ai-seo-tools/) explains what each type of tool can and cannot tell you.
@@ -117,7 +119,7 @@ Notice what is missing: any trick. The safe route is the boring one. Make someth
 
 It can help you write and structure pages. It cannot put you in an answer.
 
-Google says a page is eligible to appear as a supporting link in AI Overviews or AI Mode if it is indexed and eligible to be shown in Search with a snippet, and that "there are no additional technical requirements". It also says specific optimisation is not required for these features. So there is no special AI markup a writing tool can add to make a page eligible. The foundations are the same as for ordinary search.
+Google says a page is eligible to appear as a supporting link in AI Overviews or AI Mode if it is indexed and eligible to be shown in Search with a snippet, on a site included in Search generative AI features in Search Console. It also says no special markup is needed. So there is no special AI markup a writing tool can add to make a page eligible. The foundations are the same as for ordinary search.
 
 Measuring whether ChatGPT, Gemini, Claude or Perplexity mention you is a separate job. The GEO Hub is one way to do it inside Jasper, if you are on the Business plan. Whatever you use, a visibility score reflects a sample of queries chosen by you or the vendor, so check a few answers yourself. [How to measure AI visibility](/how-to-measure-ai-visibility/) and our guide to an [AI visibility checker](/ai-visibility-checker/) cover the methods.
 

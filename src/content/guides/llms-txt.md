@@ -17,8 +17,8 @@ sources:
     url: "https://llmstxt.org/changes.html"
   - label: "Chrome Lighthouse: llms.txt audit"
     url: "https://developer.chrome.com/docs/lighthouse/agentic-browsing/llms-txt"
-  - label: "Google Search Central: AI features and your website"
-    url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Google Search Central: Optimizing your website for generative AI features on Google Search"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
   - label: "RFC 9309: Robots Exclusion Protocol"
     url: "https://www.rfc-editor.org/rfc/rfc9309"
   - label: "Sitemaps.org: Sitemaps XML format"
@@ -41,7 +41,7 @@ faq:
   - q: "Does llms.txt really work for getting cited by ChatGPT or Perplexity?"
     a: "We found no controlled evidence that it does. An observational study by the SEO vendor SE Ranking, covering nearly 300,000 domains, found no correlation between having the file and being cited by AI systems."
   - q: "Does Google use llms.txt?"
-    a: "Google's guidance for AI Overviews and AI Mode says you don't need to create new machine readable files, AI text files or markup to appear in them. A page needs to be indexed and eligible to show with a snippet, and Google says there are no additional technical requirements."
+    a: "Google's guidance for AI Overviews and AI Mode says you don't need to create new machine readable files, AI text files, markup or Markdown to appear in them. A page needs to be indexed and eligible to show with a snippet, and the site needs to be included in Search generative AI features in Search Console, which is the default."
   - q: "Is llms.txt needed, and how is it different from robots.txt?"
     a: "It is not needed. robots.txt is an IETF standard (RFC 9309) that tells crawlers what they may access. llms.txt is an informal proposal that only describes your site, and no tool is obliged to read it."
 published: 2026-10-18
@@ -148,9 +148,9 @@ We found no controlled experiment with published results showing that adding llm
 
 ## llms.txt and Google
 
-Google's guidance on AI features in Search (AI Overviews and AI Mode) is direct: "You don't need to create new machine readable files, AI text files, or markup to appear in these features." It also says there is no special schema.org structured data to add. To be eligible, a page must be indexed and eligible to be shown in Google Search with a snippet, and "there are no additional technical requirements".
+Google's guidance on generative AI features in Search (such as AI Overviews and AI Mode) is direct: "You don't need to create new machine readable files, AI text files, markup, or Markdown to appear in Google Search (including its generative AI capabilities), as Google Search itself doesn't use them." It also says there is no special schema.org structured data to add. To be eligible, a page must be indexed and eligible to be shown in Google Search with a snippet, and the site must be included in Search generative AI features in Search Console.
 
-The page does not name llms.txt, but its wording covers it, since it says no AI text file is needed. So for Google, the documented route is ordinary indexing, which is the same ground covered in [GEO vs SEO](/guide/#geo-vs-seo).
+The page names llms.txt and says Google Search ignores such files, while other services may use them. So for Google, the documented route is ordinary indexing, which is the same ground covered in [GEO vs SEO](/guide/#geo-vs-seo).
 
 ## Should you add one? A sensible-practice checklist
 

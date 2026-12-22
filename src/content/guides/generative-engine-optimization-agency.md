@@ -10,8 +10,8 @@ ours:
     why: "If you want a repeatable baseline to judge an agency against, it tracks whether ChatGPT, Claude, Gemini and Perplexity name and cite your company for buyers' questions."
 related: ["what-is-generative-engine-optimization","geo-vs-seo","seo-vs-geo-vs-aeo","what-is-ai-visibility"]
 sources:
-  - label: "Google Search Central: AI features and your website"
-    url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Google Search Central: Optimizing your website for generative AI features on Google Search"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
   - label: "Google Search Central: Spam policies for Google web search"
     url: "https://developers.google.com/search/docs/essentials/spam-policies"
   - label: "Aggarwal et al., GEO: Generative Engine Optimization (KDD 2024)"
@@ -26,6 +26,8 @@ sources:
     url: "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"
   - label: "RFC 9309: Robots Exclusion Protocol"
     url: "https://www.rfc-editor.org/rfc/rfc9309"
+  - label: "Search Console Help: Generative AI performance report (Search)"
+    url: "https://support.google.com/webmasters/answer/16984139"
 faq:
   - q: "What is the best agency for generative engine optimization?"
     a: "No honest answer applies to everyone, and we do not name or rank agencies. The right one depends on your site, your budget and the work you need done, so compare shortlisted agencies on how specific their method is, how clear their measurement plan is and how openly they describe limits."
@@ -34,14 +36,14 @@ faq:
   - q: "Is a GEO agency different from an SEO agency?"
     a: "Partly. The overlap is large, and Google says SEO best practices remain relevant for its AI features. The extra work is mostly crawler choices across several AI products, content written to be quoted, and new ways of measuring, so compare the scope of work and ignore the label."
   - q: "How do I know if a GEO agency is working?"
-    a: "Record a baseline before work starts: your key questions, what each AI tool says in answer, and your analytics and Search Console data. Repeat the same checks at agreed intervals and keep your own copy. Google includes AI Overviews and AI Mode traffic in the Performance report's Web search type, so there is no separate AI line to point to."
+    a: "Record a baseline before work starts: your key questions, what each AI tool says in answer, and your analytics and Search Console data. Repeat the same checks at agreed intervals and keep your own copy. Search Console also has a generative AI performance report showing clicks and impressions from AI Overviews and AI Mode. It covers Google's own AI features only."
   - q: "Do I need an agency for GEO or can I do it in-house?"
     a: "Often you can do it in-house. Checking crawler access, improving key pages and adding basic markup are within reach of most capable teams; an agency helps most when you lack capacity, technical help or an outside view on measurement."
 published: 2026-10-18
 updated: 2026-12-10
 status: "published"
 ---
-Before you talk to any agency, know that the work is mostly ordinary website work you can check, and the platforms decide the outcome. Google says plainly that "indexing and serving isn't guaranteed" even for pages that meet all its requirements, so a good agency sells a method and a way of measuring it, and a bad one sells certainty.
+Before you talk to any agency, know that the work is mostly ordinary website work you can check, and the platforms decide the outcome. Google says plainly that "Indexing and serving aren't guaranteed" even for pages that meet all its requirements, so a good agency sells a method and a way of measuring it, and a bad one sells certainty.
 
 This page ranks no agencies. It sets out what the work consists of, which parts rest on platform documentation, which on research and which on practice, and how to check an agency's claims yourself. If you want the background first, start with [what GEO is](/guide/#what-is-geo).
 
@@ -68,7 +70,7 @@ This is the section sales pages skip. Claims about GEO come from three different
 
 ### Documented by the platforms
 
-- **Google.** Its "AI features and your website" page says there are "no additional requirements to appear in AI Overviews or AI Mode, nor other special optimizations necessary", that SEO best practices remain relevant, and that a page must be indexed and eligible to show with a snippet.
+- **Google.** Its guide to generative AI features says SEO best practices continue to be relevant, that a page must be indexed and eligible to show with a snippet, and that the site must be included in Search generative AI features in Search Console.
 - **OpenAI.** OAI-SearchBot is for search and GPTBot is used for training its foundation models. OpenAI says each robots.txt setting is independent, so you can allow one and block the other. ChatGPT-User handles visits a user starts, and OpenAI says robots.txt rules may not apply to those.
 - **Perplexity.** PerplexityBot surfaces and links sites in Perplexity's search results. Perplexity-User fetches pages when a user asks a question, and Perplexity says it "generally ignores robots.txt rules" because a person triggered the fetch.
 - **Anthropic.** ClaudeBot collects content that may be used for training, Claude-User fetches pages when people ask Claude questions, and Claude-SearchBot indexes content for search. Each can be controlled in robots.txt, set separately for each subdomain.
@@ -86,7 +88,7 @@ Everything else: prompt tracking, entity work, which page formats seem to get qu
 
 ## Do you need an agency at all?
 
-Possibly not, and sales pages never say so. If you have someone who owns your site's content and someone who can edit robots.txt and markup, you already have most of the skills. Checking robots.txt against the crawler names above, reading Google's AI features page and rewriting key pages so they answer questions clearly is ordinary work for a capable in-house team.
+Possibly not, and sales pages never say so. If you have someone who owns your site's content and someone who can edit robots.txt and markup, you already have most of the skills. Checking robots.txt against the crawler names above, reading Google's guide to generative AI features and rewriting key pages so they answer questions clearly is ordinary work for a capable in-house team.
 
 An agency can earn its fee when you have a large site and no capacity, no technical help, or you want an outside view on measurement. If your SEO basics are shaky, fix those first: Google says they still apply, and a new layer on a weak foundation is poor value. The [30-day plan](/guide/#getting-started) is a reasonable way to try the basics yourself before deciding.
 
@@ -127,7 +129,7 @@ Most buyers hire, wait, and then try to work out whether anything changed. By th
 - What each AI tool currently says in answer, saved with the date.
 - What your analytics and Search Console show.
 
-Know what Search Console can and cannot tell you. Google says traffic from AI Overviews and AI Mode is included in the Performance report under the "Web" search type, so there is no separate AI line. Be wary of anyone who presents one as if it came from Google.
+Know what Search Console can and cannot tell you. Google's [generative AI performance report](https://support.google.com/webmasters/answer/16984139) shows clicks, impressions and click-through rate for AI Overviews and AI Mode, and that traffic also stays in the Performance report's "Web" totals. The report does not cover the Gemini app or other companies' assistants, so be wary of anyone who presents an AI figure for those as if it came from Search Console.
 
 Then repeat the same checks at agreed intervals: same questions, same tools, same method. Keep your own copy of the records. That is your independent check, and it works whether or not you hire anyone.
 

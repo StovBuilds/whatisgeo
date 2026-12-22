@@ -9,8 +9,8 @@ ours:
   - product: "visibilitytoai"
     why: "Once your pages are in order, the next question is whether ChatGPT, Claude, Gemini and Perplexity actually name and cite you, and this tracks exactly that."
 sources:
-  - label: "Google Search Central: AI features and your website"
-    url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Google Search Central: Optimizing your website for generative AI features on Google Search"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
   - label: "OpenAI: Overview of OpenAI crawlers"
     url: "https://platform.openai.com/docs/bots"
   - label: "Perplexity: Perplexity crawlers"
@@ -25,13 +25,15 @@ sources:
     url: "https://www.rfc-editor.org/rfc/rfc9309"
   - label: "The /llms.txt file proposal"
     url: "https://llmstxt.org"
+  - label: "Search Console Help: Generative AI performance report (Search)"
+    url: "https://support.google.com/webmasters/answer/16984139"
 faq:
   - q: "What does AEO stand for and what is an answer engine?"
     a: "AEO stands for answer engine optimization. An answer engine is any system that replies to a question with a written answer, usually with a few linked sources, instead of only a list of results. ChatGPT search, Perplexity, Claude and Google's AI Overviews and AI Mode all work this way."
   - q: "Is AEO the same as GEO?"
     a: "Mostly, yes. Vendors draw the line in slightly different places, and our reading is that the two terms describe the same work from different angles. That is our view of the terminology. There is no official definition."
   - q: "Will AEO replace SEO?"
-    a: "Anyone who says it will is making a prediction. Google's own documentation says that to appear in AI Overviews or AI Mode, a page must be indexed and eligible to show in Search with a snippet, and that no extra requirements apply. For Google, at least, AEO rests on ordinary search eligibility."
+    a: "Anyone who says it will is making a prediction. Google's own documentation says that to appear in AI Overviews or AI Mode, a page must be indexed and eligible to show in Search with a snippet, and the site must be included in Search generative AI features in Search Console. For Google, at least, AEO rests on ordinary search eligibility."
   - q: "How do I do answer engine optimization?"
     a: "Let the search crawlers of each platform reach your site, make sure your pages are indexed, answer questions plainly near the top of each page, and keep the facts about your business consistent everywhere. Then check by hand, at regular intervals, whether you appear for the questions your customers ask."
   - q: "Do I need special markup or an llms.txt file for AEO?"
@@ -68,13 +70,13 @@ An answer engine replies to a question with a written answer, usually with links
 
 The detail differs by platform, but the broad shape is the same. The system has to reach your page, either through its own index or by fetching it when a user asks. Then it has to read the page and decide whether to use it.
 
-**Platform documentation:** Google says AI Overviews and AI Mode may use "query fan-out", issuing multiple related searches across subtopics and data sources to build a response, which lets them show a wider set of supporting links. The mechanics are covered in [how AI answers happen](/guide/#how-it-works).
+**Platform documentation:** Google says AI Overviews and AI Mode may use "query fan-out", a set of related searches run at the same time to fetch more results for a response. The mechanics are covered in [how AI answers happen](/guide/#how-it-works).
 
 ## What the platforms themselves say you need to do
 
 These points are all **platform documentation**, taken from each company's own pages.
 
-**Google (AI Overviews and AI Mode).** Google says there are no additional requirements to appear in AI Overviews or AI Mode, and no special optimisations are necessary. A page has to be indexed and eligible to appear in Search with a snippet. You do not need to create new machine-readable files, AI text files or markup, and no special schema.org structured data is required. Inclusion is still not guaranteed. To limit what is shown from your pages, Google points to `nosnippet`, `data-nosnippet`, `max-snippet` and `noindex`. Traffic from these features is counted in your overall Search Console figures, under the "Web" search type.
+**Google (AI Overviews and AI Mode).** Google says optimising for AI Overviews and AI Mode is still SEO. A page has to be indexed and eligible to appear in Search with a snippet, and the site has to be included in Search generative AI features in Search Console. You do not need to create new machine-readable files, AI text files or markup, and no special schema.org structured data is required. Inclusion is still not guaranteed. To limit what is shown from your pages, Google points to `nosnippet`, `data-nosnippet`, `max-snippet` and `noindex`. Traffic from these features is counted in your overall Search Console figures, under the "Web" search type, and in a separate [generative AI performance report](https://support.google.com/webmasters/answer/16984139).
 
 **OpenAI (ChatGPT).** OpenAI runs separate user agents, and each setting is independent. OAI-SearchBot is for search: sites that block it will not be shown in ChatGPT search answers, though they can still appear as navigational links. GPTBot crawls content that may be used to train OpenAI's models, so you can block GPTBot and still allow OAI-SearchBot. ChatGPT-User visits pages when a user asks, and OpenAI says robots.txt rules may not apply to it. OpenAI notes that changes to robots.txt can take about 24 hours to take effect for search.
 
@@ -103,7 +105,7 @@ Read the paper as evidence that content choices can change visibility in AI answ
 These are **our recommendations**, based on the documentation and research above. None of them guarantees inclusion. The thinking behind them is in [principles](/guide/#principles).
 
 1. **Let the search crawlers in.** Check your robots.txt, and any firewall or bot protection, for OAI-SearchBot, PerplexityBot, Claude-SearchBot and Googlebot. Decide separately whether to allow the training bots (GPTBot, ClaudeBot).
-2. **Be indexable.** Confirm in Google Search Console that your key pages are indexed and can show a snippet. Google says nothing more is required for its AI features.
+2. **Be indexable.** Confirm in Google Search Console that your key pages are indexed and can show a snippet. For its AI features, Google also requires the site to be included in them in Search Console, which is the default.
 3. **Answer the question early.** Give a direct, plain answer near the top of the page, then the detail.
 4. **Back up claims.** Cite sources and give specific facts. This matches what did well in the GEO study, but only claim figures you can stand behind.
 5. **Keep your facts consistent.** Your name, what you do, where you work and your prices should say the same thing on your site and your profiles.
@@ -111,7 +113,7 @@ These are **our recommendations**, based on the documentation and research above
 
 ## How to tell whether it is working
 
-No platform gives you a single report of how often you were quoted. Google counts AI feature traffic within your normal Search Console totals, so you cannot pick it out from there.
+No platform gives you a single report of how often you were quoted everywhere. Google's generative AI performance report in Search Console covers its own AI features only.
 
 **Our recommendation:**
 

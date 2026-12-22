@@ -2,16 +2,16 @@
 # scriptgrain: generation 9fa7d07b-49b8-4ed7-a3c9-a715022fa701, voice match 0.76 (2026-10-18), then Claude edit + fact-check (page-pipeline item 708)
 title: "Does schema markup help with AI search? What is documented, what is tested, and what to do"
 seoTitle: "Schema Markup for AI Search: What Is Documented"
-summary: "Google says AI Overviews and AI Mode have no additional technical requirements, so schema is not required. It does help machines read a page, so add accurate markup for the facts you already show."
-metaDescription: "Google says AI Overviews and AI Mode have no extra technical requirements, so schema is optional. It helps machines read a page, so mark up what you show."
+summary: "Google says structured data is not required for AI Overviews or AI Mode. It does help machines read a page, so add accurate markup for the facts you already show."
+metaDescription: "Google says schema is not required for AI Overviews or AI Mode, so it is optional. It helps machines read a page, so mark up what you show."
 category: "technical"
 ours:
   - product: "hilyt"
     why: "If your next question is how AI systems describe your business, Hilyt publishes an open, AI-readable profile alongside the markup on your own site."
 related: ["how-to-rank-in-google-ai-overviews","what-is-ai-visibility","how-to-rank-in-chatgpt"]
 sources:
-  - label: "Google Search Central: AI features and your website"
-    url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Google Search Central: Optimizing your website for generative AI features on Google Search"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
   - label: "Google Search Central: Introduction to structured data markup"
     url: "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data"
   - label: "Google Search Central: General structured data guidelines"
@@ -28,9 +28,11 @@ sources:
     url: "https://search.google.com/test/rich-results"
   - label: "Schema Markup Validator"
     url: "https://validator.schema.org/"
+  - label: "Google Search Central Blog: Top ways to ensure your content performs well in AI experiences on Search (May 2025)"
+    url: "https://developers.google.com/search/blog/2025/05/succeeding-in-ai-search"
 faq:
   - q: "Does schema markup help you appear in Google AI Overviews?"
-    a: "Google says a page only needs to be indexed and eligible to show with a snippet, and that \"there are no additional technical requirements\". It does say Google uses structured data to understand pages, so accurate markup can help in that way. Nobody can guarantee a place in an AI Overview."
+    a: "Google says structured data is not required for generative AI search. A page must be indexed and eligible to show with a snippet, on a site included in those features. It does say Google uses structured data to understand pages, so accurate markup can help in that way. Nobody can guarantee a place in an AI Overview."
   - q: "Do ChatGPT, Perplexity or Claude read schema markup?"
     a: "This page makes no claim either way, because we have not read documentation from OpenAI, Perplexity or Anthropic that says how their systems use schema markup. If it matters to you, check each provider's own documentation and treat second-hand claims with care."
   - q: "Which schema types should a small business add first?"
@@ -57,9 +59,9 @@ No platform we cite here says that schema decides which sources an AI answer use
 
 ### Google on AI Overviews and AI Mode
 
-Google's guide to AI features says that to be eligible as a supporting link in AI Overviews or AI Mode, "a page must be indexed and eligible to be shown in Google Search with a snippet, fulfilling the Search technical requirements. There are no additional technical requirements." It adds: "While specific optimization isn't required for AI Overviews and AI Mode, all existing SEO fundamentals continue to be worthwhile."
+Google's guide to generative AI features says that to be eligible as a supporting link in AI Overviews or AI Mode, "a page must be indexed and eligible to be shown in Google Search with a snippet, fulfilling the Search technical requirements", and that the site must be included in Search generative AI features in Search Console. It adds: "Structured data isn't required for generative AI search, and there's no special schema.org markup you need to add."
 
-Structured data appears once in that list of fundamentals: "Making sure your structured data matches the visible text on the page." In other words, Google's AI guidance mentions schema as something to keep accurate. It never presents it as a way in. Our guide to [ranking in Google AI Overviews](/how-to-rank-in-google-ai-overviews/) covers the rest of that list.
+The guide still suggests using structured data as part of SEO, for rich results. Google's [May 2025 post on AI experiences](https://developers.google.com/search/blog/2025/05/succeeding-in-ai-search) asks that the markup matches what is visible on the page. Neither presents schema as a way in. Our guide to [ranking in Google AI Overviews](/how-to-rank-in-google-ai-overviews/) covers the rest of Google's advice.
 
 ### Google on structured data in general
 
@@ -137,7 +139,7 @@ Where you put the markup also matters. Google says it can read JSON-LD that is i
 
 ## Keep the markup honest: match the visible page
 
-This is the point with the most documentation behind it. Google's guidelines say: "Don't mark up content that is not visible to readers of the page." Its AI features guide repeats the idea: make sure structured data "matches the visible text on the page". Fake reviews and misleading markup can lead to a manual action. Google says this takes away rich result eligibility but "doesn't affect how the page ranks in Google web search".
+This is the point with the most documentation behind it. Google's guidelines say: "Don't mark up content that is not visible to readers of the page." Its May 2025 post on AI experiences repeats the idea: make sure "all the content in your markup is also visible on your web page". Fake reviews and misleading markup can lead to a manual action. Google says this takes away rich result eligibility but "doesn't affect how the page ranks in Google web search".
 
 In practice:
 

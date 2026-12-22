@@ -33,8 +33,10 @@ sources:
     url: "https://udm14.com/"
   - label: "Firefox Add-ons: udm14 (third-party add-on)"
     url: "https://addons.mozilla.org/en-US/firefox/addon/udm14/"
-  - label: "Google Search Central: AI features and your website"
-    url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Google Search Central: Optimizing your website for generative AI features on Google Search"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+  - label: "Search Console Help: Search generative AI control"
+    url: "https://support.google.com/webmasters/answer/16908024"
 faq:
   - q: "Can you turn off AI Overviews in Google Search?"
     a: "No. Google's Search Help page calls AI Overviews a core Search feature and says features cannot be turned off. It points to the Web filter as the way to see results without them."
@@ -139,4 +141,4 @@ This section is our reading. Every method above changes what you see and nothing
 
 If you hide AI Overviews in your own browser, your view of where your pages appear will be skewed (our reading). Other searchers may still see AI Overviews above your results. Check from a normal, unfiltered search, and measure over time from outside your own setup. [How to track AI Overviews](/how-to-track-ai-overviews/) covers what Google reports and what you can check yourself.
 
-As a site owner, the documented controls you have work on your pages, not on anyone's screen. Google Search Central says that to limit the information shown from your pages in Search you can use `nosnippet`, `data-nosnippet` or `max-snippet`. To work on the other side, appearing in AI Overviews, see [how to rank in Google AI Overviews](/how-to-rank-in-google-ai-overviews/) and, for the conversational version of Search, [Google AI Mode and SEO](/google-ai-mode-seo/).
+As a site owner, the documented controls you have work on your pages and site, not on anyone's screen. Google Search Central says that to limit the information shown from your pages in Search you can use `nosnippet`, `data-nosnippet` or `max-snippet`, and Search Console has a [Search generative AI control](https://support.google.com/webmasters/answer/16908024) that excludes a whole site from AI Overviews and AI Mode. To work on the other side, appearing in AI Overviews, see [how to rank in Google AI Overviews](/how-to-rank-in-google-ai-overviews/) and, for the conversational version of Search, [Google AI Mode and SEO](/google-ai-mode-seo/).

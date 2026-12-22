@@ -9,8 +9,8 @@ ours:
   - product: "visibilitytoai"
     why: "Once the basics are in place, the next question is whether ChatGPT, Claude, Gemini and Perplexity actually name and cite you, and this measures that."
 sources:
-  - label: "Google Search Central: AI features and your website"
-    url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Google Search Central: Optimizing your website for generative AI features on Google Search"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
   - label: "OpenAI: Overview of OpenAI crawlers"
     url: "https://developers.openai.com/api/docs/bots"
   - label: "Perplexity: Perplexity crawlers"
@@ -68,7 +68,7 @@ So most of the practical work is on the retrieval side. On the training side, ab
 
 The platforms have published more about this than many guides admit. Everything in this section is a documented platform statement.
 
-**Google.** Google's "AI features and your website" page says that to be eligible as a supporting link in AI Overviews or AI Mode, a page must be indexed and eligible to show in Google Search with a snippet, and that there are no additional technical requirements. It also says specific optimisation is not required for these features, while existing SEO fundamentals are still worthwhile. Its examples include allowing crawling in robots.txt and in your CDN or hosting setup, internal linking, and making sure important content is available as text.
+**Google.** Google's guide to generative AI features says that to be eligible as a supporting link in AI Overviews or AI Mode, a page must be indexed and eligible to show in Google Search with a snippet, and that the site must be included in Search generative AI features in Search Console. It also says existing SEO fundamentals are still worthwhile. Its examples include keeping content crawlable, a good page experience and less duplicate content.
 
 **OpenAI.** OpenAI documents separate crawlers. Sites opted out of OAI-SearchBot will not be shown in ChatGPT search answers. Disallowing GPTBot signals that your content should not be used to train its foundation models. ChatGPT-User makes visits a user has asked for, and OpenAI says robots.txt rules may not apply to it. OpenAI also says each setting is independent of the others, so you can allow search and block training.
 
@@ -111,7 +111,7 @@ Everything in this section is a recommendation. Where a platform or the research
 | Keep pages current and specific | Sensible practice |
 
 1. **Get the basics right first.** Check that your important pages are indexed and nothing blocks them from showing with a snippet.
-2. **Set crawler access on purpose.** Search crawlers and training crawlers are separate, so you can allow OAI-SearchBot, PerplexityBot and Claude-SearchBot while making your own decision about GPTBot, ClaudeBot and Google-Extended. Check your CDN or firewall too, since Google notes they can block crawling.
+2. **Set crawler access on purpose.** Search crawlers and training crawlers are separate, so you can allow OAI-SearchBot, PerplexityBot and Claude-SearchBot while making your own decision about GPTBot, ClaudeBot and Google-Extended. Check your CDN or firewall too, since a block there stops crawling.
 3. **Answer early.** Put the direct answer near the top, then the detail. A page that states its point plainly is easier to quote accurately.
 4. **Source your claims.** Say where each figure comes from. It helps readers, and it matches what the GEO paper tested.
 5. **Describe yourself consistently.** Use the same name, the same description of what you do and the same key facts on your site and your profiles. When those differ, an AI tool has conflicting material to work from.

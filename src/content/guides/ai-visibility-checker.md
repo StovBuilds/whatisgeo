@@ -10,12 +10,18 @@ ours:
     why: "If rerunning the manual check by hand gets tedious, it runs buyer questions across ChatGPT, Claude, Gemini and Perplexity and records whether your company is named and cited; ask it the same questions you would ask any checker."
 related: ["how-to-measure-ai-visibility","ai-visibility-audit","generative-engine-optimization-tools","what-is-ai-visibility"]
 sources:
-  - label: "Google Search Central: AI features and your website"
-    url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Google Search Central: Optimizing your website for generative AI features on Google Search"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
   - label: "OpenAI: Overview of OpenAI crawlers"
     url: "https://platform.openai.com/docs/bots"
   - label: "RFC 9309: Robots Exclusion Protocol"
     url: "https://www.rfc-editor.org/rfc/rfc9309"
+  - label: "Search Console Help: Generative AI performance report (Search)"
+    url: "https://support.google.com/webmasters/answer/16984139"
+  - label: "Google Search Central: Attribution and factuality in Search generative AI features"
+    url: "https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality"
+  - label: "Google: AI Overviews and AI Mode in Search (May 2025)"
+    url: "https://search.google/pdf/google-about-AI-overviews-AI-Mode.pdf"
 faq:
   - q: "What is an AI visibility checker?"
     a: "It is a tool that puts questions to AI assistants, scans your site, or does both, and then reports whether your business is named or cited. What it shows you is a small set of observations from one day, so it is not a full picture."
@@ -26,7 +32,7 @@ faq:
   - q: "What is the difference between an AI visibility checker and a tracker?"
     a: "A checker is usually a one-off look. A tracker runs the same questions again on a schedule so you can see movement over time. Since any single run is a sample, the repetition is where most of the value comes from."
   - q: "Does a high readiness score mean AI will cite me?"
-    a: "No. A readiness score is about access and structure, and it cannot tell you what an assistant chooses to say. Google, for example, says being indexed and eligible for a snippet makes a page eligible for AI Overviews and AI Mode, and it promises nothing beyond eligibility."
+    a: "No. A readiness score is about access and structure, and it cannot tell you what an assistant chooses to say. Google, for example, says a page must be indexed and eligible for a snippet, on a site included in its Search generative AI features, and it promises nothing beyond eligibility."
 published: 2026-10-18
 updated: 2026-12-10
 status: "published"
@@ -51,7 +57,7 @@ The three labels below are ours, for clarity. They are not an industry standard,
 
 The three answer different questions. Sampling asks "was I named?" A readiness scan asks "could I be?" A simulation asks "might I be?" Most misreadings of checker results come from treating one of these as if it answered another.
 
-A readiness scan is on firmest ground when it checks things platforms document themselves. Google's guidance on AI features lists, among its SEO basics, making sure crawling is allowed in robots.txt and by any CDN or hosting setup, and making sure important content is available as text. Anything a scanner scores beyond documented requirements like these is the vendor's own judgement, so read it as their judgement.
+A readiness scan is on firmest ground when it checks things platforms document themselves. Google's guide to generative AI features lists crawlable content among its basics, and its [attribution page](https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality) asks for important information to be available in text. Anything a scanner scores beyond documented requirements like these is the vendor's own judgement, so read it as their judgement.
 
 ## What a single free check cannot tell you
 
@@ -61,9 +67,9 @@ So one run leaves three questions open.
 
 1. **Consistency.** You might be named once and missing the next few times, or the other way round.
 2. **Phrasing.** Buyers ask the same thing many different ways. A checker only tests the wording it was given.
-3. **Readiness versus outcome.** Good access is good news, and it is only a starting point. For Google, a page must be indexed and eligible to appear with a snippet to be shown as a supporting link in AI Overviews or AI Mode, and Google says there are no additional technical requirements. Eligibility is all that gives you. It does not promise inclusion.
+3. **Readiness versus outcome.** Good access is good news, and it is only a starting point. For Google, a page must be indexed and eligible to appear with a snippet to be shown as a supporting link in AI Overviews or AI Mode, and the site must be included in Search generative AI features in Search Console. Eligibility is all that gives you. It does not promise inclusion.
 
-Google also notes that AI Overviews and AI Mode may use different models and techniques, so the responses and links they show will vary between the two. A check of one AI feature tells you little about another.
+Google also notes that AI Mode and AI Overviews are likely to show different responses and links for the same query. A check of one AI feature tells you little about another.
 
 ## How to run your own check in 15 minutes
 
@@ -84,7 +90,7 @@ Look for patterns across runs and assistants, not single answers. If you are nam
 
 Do not read much into one missing mention. A pattern that repeats across prompts, assistants and days is worth acting on.
 
-Fix access problems first, because they are usually cheap and clear. If you want a structured review, an [AI visibility audit](/ai-visibility-audit/) works through access, prompts, cited sources and accuracy in order. For a repeatable method with scoring, see [how to measure AI visibility](/how-to-measure-ai-visibility/), and for the other signals worth tracking, including Search Console, which Google says counts AI Overviews and AI Mode traffic in its Performance report under the Web search type, see [measuring progress](/guide/#measurement).
+Fix access problems first, because they are usually cheap and clear. If you want a structured review, an [AI visibility audit](/ai-visibility-audit/) works through access, prompts, cited sources and accuracy in order. For a repeatable method with scoring, see [how to measure AI visibility](/how-to-measure-ai-visibility/), and for the other signals worth tracking, including Search Console, which has a generative AI performance report for AI Overviews and AI Mode, see [measuring progress](/guide/#measurement).
 
 Repeat the manual check on a regular schedule. How often is up to you; we suggest monthly as a sensible default for a small site. The trend across dated checks matters more than any single result.
 

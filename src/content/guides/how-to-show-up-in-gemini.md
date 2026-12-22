@@ -10,8 +10,8 @@ ours:
     why: "Once you have checked a few questions by hand, it tracks whether Gemini and other assistants name and cite your company for your buyers' questions over time."
 related: ["how-to-rank-in-google-ai-overviews","google-ai-mode-seo","perplexity-seo"]
 sources:
-  - label: "Google Search Central: AI features and your website"
-    url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Google Search Central: Optimizing your website for generative AI features on Google Search"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
   - label: "Google: List of Google's common crawlers (Google-Extended)"
     url: "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers"
   - label: "Google AI for Developers: Grounding with Google Search"
@@ -22,15 +22,21 @@ sources:
     url: "https://arxiv.org/abs/2311.09735"
   - label: "Aggarwal et al., GEO: Generative Engine Optimization, full paper (HTML, v3)"
     url: "https://arxiv.org/html/2311.09735v3"
+  - label: "Search Console Help: Generative AI performance report (Search)"
+    url: "https://support.google.com/webmasters/answer/16984139"
+  - label: "Google: AI Overviews and AI Mode in Search (May 2025)"
+    url: "https://search.google/pdf/google-about-AI-overviews-AI-Mode.pdf"
+  - label: "Google Search Central: Control how your content is used for generative AI at Google"
+    url: "https://developers.google.com/search/docs/fundamentals/gen-ai-controls"
 faq:
   - q: "How do I get my website to show up in Gemini?"
-    a: "Nobody can guarantee it. Google's stated requirement for AI Overviews and AI Mode is that a page is indexed and eligible to show with a snippet, with no additional technical requirements. Beyond that, clear pages, consistent business details and testing with real buyer questions are our recommendations."
+    a: "Nobody can guarantee it. Google's stated requirement for AI Overviews and AI Mode is that a page is indexed and eligible to show with a snippet, on a site included in Search generative AI features in Search Console. Beyond that, clear pages, consistent business details and testing with real buyer questions are our recommendations."
   - q: "Does blocking Google-Extended stop me appearing in Gemini or AI Overviews?"
-    a: "Google says Google-Extended does not affect inclusion or ranking in Google Search, and points to Googlebot as the robots.txt control for AI features in Search. It does govern whether Google may use your content to train future Gemini models and to ground answers in the Gemini apps, so blocking it can affect the Gemini app."
+    a: "Google says Google-Extended does not affect inclusion or ranking in Google Search, and says its Search generative AI control in Search Console is separate. It does govern whether Google may use your content to train future Gemini models and to ground answers in the Gemini apps, so blocking it can affect the Gemini app."
   - q: "Is Gemini SEO different from Google SEO?"
-    a: "For AI Overviews and AI Mode, Google says the same foundational SEO practices apply and no specific optimisation is required. Anything beyond that is someone's opinion, including ours."
+    a: "For AI Overviews and AI Mode, Google says the same foundational SEO practices apply and optimising for them is still SEO. Anything beyond that is someone's opinion, including ours."
   - q: "Do I need to submit my site to Gemini?"
-    a: "None of the Google documentation we checked describes a separate submission step. For AI features in Search, the stated condition is being indexed and eligible for a snippet."
+    a: "None of the Google documentation we checked describes a separate submission step. For AI features in Search, the stated conditions are being indexed, eligible for a snippet and included in those features in Search Console."
   - q: "Is Gemini better than ChatGPT for SEO?"
     a: "We have no evidence to rank them. They reach web content in different ways, so test each one with your own buyer questions and compare the answers you actually get."
 published: 2026-10-18
@@ -50,11 +56,11 @@ Start by working out which Gemini your customers actually use, because Google do
 | AI Mode | A conversational mode inside Google Search | Google Search Central |
 | Gemini API with Search grounding | Apps that developers build on Gemini | Google AI for Developers |
 
-The most common mistake is treating all four as one channel. Google's own Search documentation says AI Mode and AI Overviews "may use different models and techniques, so the set of responses and links they show will vary", and those two are the closest pair. If your buyers mostly meet you on a results page, read our guides to [ranking in Google AI Overviews](/how-to-rank-in-google-ai-overviews/) and [Google AI Mode SEO](/google-ai-mode-seo/). This page covers what applies across all four.
+The most common mistake is treating all four as one channel. Google's own Search documentation says "a different set of responses and links will likely appear for the same query" in AI Mode and AI Overviews, and those two are the closest pair. If your buyers mostly meet you on a results page, read our guides to [ranking in Google AI Overviews](/how-to-rank-in-google-ai-overviews/) and [Google AI Mode SEO](/google-ai-mode-seo/). This page covers what applies across all four.
 
 ## What Google documents about how Gemini finds web content
 
-**AI Overviews and AI Mode (documented).** Google Search Central's page on AI features says that to be eligible as a supporting link, "a page must be indexed and eligible to be shown in Google Search with a snippet", and that "there are no additional technical requirements." It also says specific optimisation "isn't required" and that the usual SEO fundamentals still apply. Google adds that both features may use "query fan-out", running several related searches across subtopics to build one answer.
+**AI Overviews and AI Mode (documented).** Google Search Central's guide to generative AI features says that to be eligible as a supporting link, "a page must be indexed and eligible to be shown in Google Search with a snippet", and that the site must be included in Search generative AI features in Search Console. It also says the usual SEO fundamentals still apply. Google adds that both features may use "query fan-out", running several related searches to build one answer.
 
 **The Gemini app (documented).** Google's crawler documentation describes grounding in the Gemini apps as "providing content from the Google Search index to the model at prompt time." The Gemini Apps Help Centre says the apps "may provide links to sources and related content", which can include public websites. It also says that not every response includes sources. If there is no Sources button, the app gave no links for that answer.
 
@@ -66,7 +72,7 @@ Across all three, the web content Google describes comes from its Search index. 
 
 You control two separate settings, and they are easy to mix up. Our home guide's section on [crawler access](/guide/#crawler-access) explains the general idea.
 
-**Googlebot controls Search, including its AI features (documented).** Google says AI is "integral to how Search functions", so robots.txt rules for Googlebot are how you control crawling for Search. To limit what Search shows from a page, it points to `nosnippet`, `data-nosnippet`, `max-snippet` and `noindex`. Because snippet eligibility is a stated condition, a page with `nosnippet` or `noindex` cannot be a supporting link in AI Overviews or AI Mode.
+**Googlebot controls Search, including its AI features (documented).** Google says content available to Googlebot may be used by Search, including its generative AI features. To limit what Search shows from a page, it points to `nosnippet`, `data-nosnippet`, `max-snippet` and `noindex`. Because snippet eligibility is a stated condition, a page with `nosnippet` or `noindex` cannot be a supporting link in AI Overviews or AI Mode.
 
 **Google-Extended controls Gemini training and app grounding (documented).** Google describes Google-Extended as "a standalone product token" for robots.txt. It does not crawl on its own and has no separate user agent. It decides whether content Google crawls from your site may be used to train future Gemini models (for the Gemini apps and the Vertex AI API for Gemini) and for grounding in the Gemini apps and in Grounding with Google Search on Vertex AI. Google states that it "does not impact a site's inclusion in Google Search nor is it used as a ranking signal in Google Search."
 
@@ -98,7 +104,7 @@ These are our recommendations. They follow from the documentation above, and non
 1. **Make sure key pages are indexable and snippet-eligible.** This is the one step with documentation behind it. Use the URL Inspection tool in Search Console to check.
 2. **Check robots.txt for Googlebot and Google-Extended separately.** Decide on purpose what each one should be allowed to do.
 3. **Answer the question early and in plain words.** Put the fact, price or condition near the top of the page, where a model summarising it has less to misread.
-4. **Keep business details consistent.** Use the same name, description, location and offer on your site, your Google Business Profile and other listings. Google's AI features page itself advises keeping Business Profile and Merchant Center information up to date.
+4. **Keep business details consistent.** Use the same name, description, location and offer on your site, your Google Business Profile and other listings. Google's guide to generative AI features itself points to Business Profile and Merchant Center.
 5. **Test with real buyer questions,** the ones customers actually ask before they buy.
 
 This is mostly good Search practice. That is to be expected, because the documented route into Gemini runs through Search.
@@ -107,7 +113,7 @@ This is mostly good Search practice. That is to be expected, because the documen
 
 Nobody can promise you a mention in Gemini, and that includes Google, agencies, tool vendors and us. Google does not document any inclusion guarantee for any Gemini surface. The research does not offer one either. Nobody can honestly promise a timeframe or a percentage uplift.
 
-Answers also vary. Google says AI Overviews often do not appear at all, and that AI Mode and AI Overviews can show different links for the same question. One check therefore tells you very little. If someone sells you numbered steps, ask which Google page or paper each step comes from.
+Answers also vary. Google says AI Overviews do not appear on every query, and that AI Mode and AI Overviews can show different links for the same question. One check therefore tells you very little. If someone sells you numbered steps, ask which Google page or paper each step comes from.
 
 ## How to check whether Gemini names you, step by step
 
@@ -118,7 +124,7 @@ You can run this yourself. It shows where you stand today and predicts nothing.
 3. **Ask each question and record the result.** Note whether you are named, whether you are linked (in the app, open the Sources panel) and which sites appear instead.
 4. **Repeat on other days.** Answers shift between runs, so look for patterns.
 5. **Check the basics on any page you expected to see.** Is it indexed? Is it eligible for a snippet? Is Google-Extended set the way you intended?
-6. **Use Search Console for AI Overviews and AI Mode.** Google says clicks and impressions from these features count in the Performance report under the "Web" search type. They are combined with ordinary results there, not broken out separately.
+6. **Use Search Console for AI Overviews and AI Mode.** Google says clicks and impressions from these features count in the Performance report under the "Web" search type. A separate [generative AI performance report](https://support.google.com/webmasters/answer/16984139) also shows them on their own. It does not include the Gemini app.
 
 For a fuller method that covers other assistants too, read [how to measure AI visibility](/how-to-measure-ai-visibility/).
 

@@ -14,8 +14,8 @@ sources:
     url: "https://support.google.com/webmasters/answer/9128668"
   - label: "Search Console Help: Performance report (Search results)"
     url: "https://support.google.com/webmasters/answer/7576553"
-  - label: "Google Search Central: AI features and your website"
-    url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Google Search Central: Optimizing your website for generative AI features on Google Search"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
   - label: "Bing Webmaster Tools: About"
     url: "https://www.bing.com/webmasters/about"
   - label: "Bing Webmaster Blog: Introducing AI Performance in Bing Webmaster Tools Public Preview (February 2026)"
@@ -38,13 +38,15 @@ sources:
     url: "https://developers.google.com/search/docs/fundamentals/using-gen-ai-content"
   - label: "Google Search Central Blog: Google Search's guidance about AI-generated content (February 2023)"
     url: "https://developers.google.com/search/blog/2023/02/google-search-and-ai-content"
+  - label: "Search Console Help: Generative AI performance report (Search)"
+    url: "https://support.google.com/webmasters/answer/16984139"
 faq:
   - q: "Are there really free AI tools for SEO?"
     a: "Yes, but read \"free\" carefully. Google describes Search Console as a free service, Microsoft says you can get started with Bing Webmaster Tools for free, and Google points site owners to the Rich Results Test and Schema Markup Validator for checking markup. Most third-party \"free\" offers are capped tiers or trials, so check the vendor page on the date you read it."
   - q: "Can ChatGPT do SEO for free?"
     a: "A free AI assistant can help with drafting and analysis. It cannot see your Search Console data unless you give it, and Google warns that generative AI predicts likely words instead of retrieving facts, so check everything it produces. Free plan limits change, so check OpenAI's own plans page."
   - q: "Is Google Search Console free, and does it show AI Overviews data?"
-    a: "Google describes Search Console as a free service. Google's documentation says AI Overviews and AI Mode are counted towards the overall data in Search Console, so that traffic is already in your totals."
+    a: "Google describes Search Console as a free service. Google's documentation says AI Overviews and AI Mode are counted towards the overall data in Search Console, so that traffic is already in your totals. A separate generative AI performance report also shows it on its own."
   - q: "Are free AI visibility checkers accurate?"
     a: "Treat any single result as one observation, because AI answers can differ between runs of the same question. That is a working rule from practice, not a statistic. A checker is only as useful as the method it discloses: how many runs, which prompts and which model."
   - q: "Do I need to pay for an AI SEO tool at all?"
@@ -75,7 +77,7 @@ Set these up first. Everything else depends on them.
 
 **Google Search Console.** Google describes it as "a free service offered by Google" that helps you monitor and troubleshoot your site's presence in Google Search. Its Performance report shows clicks, impressions, click-through rate and average position, and you can group the data by the queries people typed. That is your baseline: what people searched for, when Google showed you and whether they clicked.
 
-On AI features, Google's documentation says AI Overviews and AI Mode are counted towards the overall data in Search Console. That traffic is already inside your totals. Check the report's filters yourself before assuming you can separate it out.
+On AI features, Google's documentation says AI Overviews and AI Mode are counted towards the overall data in Search Console. That traffic is already inside your totals, and a [generative AI performance report](https://support.google.com/webmasters/answer/16984139) also shows clicks and impressions for AI Overviews and AI Mode on their own.
 
 **Bing Webmaster Tools.** Microsoft says you can "get started for free". In February 2026 it announced an AI Performance report in public preview. The report shows how often your content is cited in Microsoft Copilot, in AI-generated summaries in Bing and in some partner integrations. It also shows which URLs were cited and a sample of the phrases the AI used to find them. Microsoft is clear that these counts show citation activity, not ranking or importance. Previews change, so check the report's status when you sign in.
 
