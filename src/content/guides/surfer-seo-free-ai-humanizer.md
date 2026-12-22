@@ -113,6 +113,6 @@ If the answer to all five is yes, the detector score matters very little for sea
 
 ## How this fits with AI search visibility
 
-Detector scores and AI search visibility are separate questions. Google's page on AI features says the same foundational SEO best practices apply to AI Overviews and AI Mode, that there are "no additional technical requirements", and that "specific optimization isn't required". A page that is useful, crawlable and accurate is what gets considered for citation, and how human a paragraph scores is not part of any documented requirement. Nobody can guarantee inclusion in an AI answer.
+Detector scores and AI search visibility are separate questions. Google's guide to generative AI features says SEO best practices still apply to AI Overviews and AI Mode, and that a page must be indexed and snippet-eligible, on a site included in those features. A page that is useful, crawlable and accurate is what gets considered for citation, and how human a paragraph scores is not part of any documented requirement. Nobody can guarantee inclusion in an AI answer.
 
 If AI search is your goal, read [how to write content for AI search](/how-to-write-content-for-ai-search/) next, and see [AI SEO tools](/ai-seo-tools/) for the wider set of tools and what each one actually measures.

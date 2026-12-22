@@ -2,8 +2,8 @@
 # scriptgrain: generation edb75080-1f75-4c3c-a26c-7d45eb1ac3aa, voice match 0.73 (2026-10-18), then Claude edit + fact-check (page-pipeline item 702)
 title: "Google AI Mode and SEO: what changes, and what to do about it"
 seoTitle: "Google AI Mode SEO: What Changes and What to Do"
-summary: "Google says the same SEO foundations apply to AI Mode, with no extra technical requirements. A page must be indexed and eligible to show a snippet to be linked, and nobody can guarantee a citation."
-metaDescription: "Google says the same SEO foundations apply to AI Mode, with no extra technical requirements. A page must be indexed and snippet-eligible to be linked."
+summary: "Google says SEO foundations apply to AI Mode. A page must be indexed and snippet-eligible, on a site included in Google's AI search features, and nobody can guarantee a citation."
+metaDescription: "Google says SEO foundations apply to AI Mode. A page must be indexed and snippet-eligible, on a site included in Google's AI search features."
 category: "platforms"
 ours:
   - product: "visibilitytoai"
@@ -25,7 +25,7 @@ sources:
     url: "https://support.google.com/webmasters/answer/16984139"
 faq:
   - q: "Do I need to do anything different for Google AI Mode?"
-    a: "Google says no. The same foundational SEO best practices apply and there are no additional technical requirements. A page has to be indexed and eligible to show with a snippet before it can be a supporting link."
+    a: "No special technique, Google says. The same foundational SEO best practices apply. A page has to be indexed and eligible to show with a snippet, and the site included in Search generative AI features in Search Console, before it can be a supporting link."
   - q: "Is AI Mode SEO different from AI Overviews SEO?"
     a: "Google gives one set of guidance that covers both. It also says the two may use different models and techniques, so the answers and links each one shows will vary."
   - q: "How do I stop my content appearing in AI Mode?"

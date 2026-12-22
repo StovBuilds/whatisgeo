@@ -63,7 +63,7 @@ Then put it in one of three grades:
 
 ## What platforms themselves document
 
-Google's page "AI features and your website" is the clearest platform statement. To be shown as a supporting link in AI Overviews or AI Mode, "a page must be indexed and eligible to be shown in Google Search with a snippet", and it adds: "There are no additional technical requirements." It also says "specific optimization isn't required for AI Overviews and AI Mode", while normal SEO fundamentals "continue to be worthwhile".
+Google's page "AI features and your website" is the clearest platform statement. To be shown as a supporting link in AI Overviews or AI Mode, "a page must be indexed and eligible to be shown in Google Search with a snippet", and the site must be included in Search generative AI features in Search Console. It also says optimising for these features is still SEO.
 
 On measurement, the same page says sites appearing in AI features "are included in the overall search traffic" in Search Console, reported in the Performance report under the "Web" search type. Search Console's help page adds the counting rules:
 

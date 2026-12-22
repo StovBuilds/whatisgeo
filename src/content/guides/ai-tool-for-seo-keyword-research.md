@@ -106,7 +106,7 @@ For other no-cost options, see [free AI tools for SEO](/free-ai-tools-for-seo/).
 
 People type short phrases into a search box, but they often ask an AI assistant a full question with context attached. "Which accountant suits a small bakery that has just hired its first employee?" carries far more detail than "bakery accountant". We recommend adding a second layer to your research to cover questions like that.
 
-Google's documentation on AI features adds a relevant detail. AI Overviews and AI Mode may use a "query fan-out" technique, issuing multiple related searches across subtopics and data sources to build a response. So a single question can touch several subtopics, which is a good reason to cover the follow-up questions around a topic as well as the main phrase. The same page says that to be shown as a supporting link in AI Overviews or AI Mode, a page must be indexed and eligible to appear in Google Search with a snippet, and that there are no additional technical requirements.
+Google's documentation on AI features adds a relevant detail. AI Overviews and AI Mode may use a "query fan-out" technique, issuing multiple related searches across subtopics and data sources to build a response. So a single question can touch several subtopics, which is a good reason to cover the follow-up questions around a topic as well as the main phrase. The same page says that to be shown as a supporting link in AI Overviews or AI Mode, a page must be indexed and eligible to appear in Google Search with a snippet, on a site included in Search generative AI features in Search Console.
 
 To build a prompt list (our recommendation):
 

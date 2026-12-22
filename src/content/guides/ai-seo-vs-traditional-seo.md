@@ -30,7 +30,7 @@ sources:
     url: "https://arxiv.org/html/2311.09735v3"
 faq:
   - q: "Is AI SEO replacing traditional SEO?"
-    a: "Not according to the platforms. Google says the same foundational SEO best practices apply to AI Overviews and AI Mode, with no additional technical requirements, so traditional SEO stays the base for both meanings of AI SEO."
+    a: "Not according to the platforms. Google says the same foundational SEO best practices apply to AI Overviews and AI Mode, with the added condition that a site is included in Google's Search generative AI features, so traditional SEO stays the base for both meanings of AI SEO."
   - q: "Is AI SEO the same as GEO or AEO?"
     a: "Only in one of its two meanings. GEO and AEO are names for optimising to appear in AI answers, while \"AI SEO\" is also used for doing SEO work with AI tools."
   - q: "Do I need to stop doing traditional SEO to appear in AI answers?"
@@ -78,7 +78,7 @@ Cost, ROI and speed figures attached to AI SEO tools usually come from the compa
 Google's AI features page is the clearest primary source here (documented):
 
 - You can apply the same foundational SEO best practices to AI features as to Google Search overall.
-- To be shown as a supporting link, a page must be indexed and eligible to be shown in Google Search with a snippet. Google says there are "no additional technical requirements".
+- To be shown as a supporting link, a page must be indexed and eligible to be shown in Google Search with a snippet. The site must also be included in Search generative AI features in Search Console, which is the default.
 - Specific optimisation "isn't required" for AI Overviews and AI Mode, though existing SEO fundamentals "continue to be worthwhile".
 - AI Overviews only appear when Google's systems judge them to add something to classic Search, and they "often don't trigger".
 - robots.txt rules for Googlebot control how your site is crawled for Search. Google-Extended is a separate control for training and grounding in some of Google's other systems.

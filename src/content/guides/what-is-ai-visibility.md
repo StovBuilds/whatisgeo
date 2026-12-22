@@ -31,7 +31,7 @@ faq:
   - q: "What does AI visibility mean?"
     a: "It means whether AI answer tools such as ChatGPT, Perplexity, Claude and Google's AI features bring up your business when people ask relevant questions, and whether what they say is right. It is easiest to judge in three parts: are you named, are you linked as a source, and are you described accurately."
   - q: "How is AI visibility different from SEO rankings?"
-    a: "A ranking is a position in a list of results. An AI answer is written text that may name several businesses, one or none, and Google says its AI Overviews and AI Mode can show different responses and links. For Google's features the documented requirement is the same as for Search: be indexed and eligible to show with a snippet."
+    a: "A ranking is a position in a list of results. An AI answer is written text that may name several businesses, one or none, and Google says its AI Overviews and AI Mode can show different responses and links. For Google's features be indexed and eligible to show with a snippet, as for Search, on a site included in its Search generative AI features."
   - q: "How do I check whether ChatGPT or Perplexity mentions my business?"
     a: "Write a fixed list of questions a buyer would ask, put each one to each tool, and record the date, the exact wording and the full answer. Score each answer on named, linked and accurate, then repeat with the same questions on another day, because one answer proves very little."
   - q: "Can I guarantee my brand appears in AI answers?"
@@ -70,7 +70,7 @@ A search ranking is a position. You are third or tenth for a query, and two peop
 
 An AI answer is written text put together for that question. It may name five businesses, one or none, so there is no position three to hold. When a tool gives you an AI visibility score, it is summarising something with no fixed scale underneath.
 
-SEO still matters. Google's documentation says that to be eligible as a supporting link in AI Overviews or AI Mode, a page must be indexed and eligible to show in Google Search with a snippet, and that there are no additional technical requirements. It also says specific optimisation is not required for these features and that existing SEO fundamentals still apply. For the longer comparison, see [GEO vs SEO](/guide/#geo-vs-seo).
+SEO still matters. Google's documentation says that to be eligible as a supporting link in AI Overviews or AI Mode, a page must be indexed and eligible to show in Google Search with a snippet, and that the site must be included in Search generative AI features in Search Console. It also says existing SEO fundamentals still apply. For the longer comparison, see [GEO vs SEO](/guide/#geo-vs-seo).
 
 ## Why AI visibility is hard to pin down
 
@@ -84,7 +84,7 @@ These are three different kinds of evidence. Bad advice often starts when they g
 
 ### Documented by the platforms
 
-- **Google:** pages must be indexed and eligible for a snippet. Robots.txt rules for Googlebot control crawling for Search, including its AI features. A separate token, Google-Extended, limits training and grounding in some of Google's other systems.
+- **Google:** pages must be indexed and eligible for a snippet, and the site included in Search generative AI features. Robots.txt rules for Googlebot control crawling for Search, including its AI features. A separate token, Google-Extended, limits training and grounding in some of Google's other systems.
 - **OpenAI:** OAI-SearchBot is for search. Sites that opt out of it will not be shown in ChatGPT search answers, though they can still appear as navigational links. GPTBot crawls content that may be used for training, and each setting is independent. ChatGPT-User handles certain user-initiated actions, and OpenAI says robots.txt rules may not apply to it.
 - **Perplexity:** PerplexityBot surfaces and links sites in Perplexity search results, and Perplexity says it is not used to crawl content for AI foundation models. Perplexity-User fetches pages when a user asks a question, and because a user requested the fetch it generally ignores robots.txt.
 - **Anthropic:** ClaudeBot collects content that may be used for training. Claude-User fetches pages when people ask Claude questions. Claude-SearchBot indexes content to improve search results. Anthropic says its bots honour robots.txt, and that blocking Claude-User or Claude-SearchBot may reduce your visibility in user searches.

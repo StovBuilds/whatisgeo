@@ -112,7 +112,7 @@ The [GEO principles](/guide/#principles) in our main guide apply the same thinki
 
 ## Does this change for AI Overviews, ChatGPT and Perplexity?
 
-For Google, no. Google's page on AI features says the same foundational SEO best practices apply to AI Overviews and AI Mode as to Search overall, including creating helpful, reliable, people-first content. To be shown as a supporting link, a page must be indexed and eligible to appear in Search with a snippet, and "there are no additional technical requirements". It also says "specific optimization isn't required". Our guide to [Google AI Overviews](/how-to-rank-in-google-ai-overviews/) goes into more detail.
+For Google, no. Google's page on AI features says the same foundational SEO best practices apply to AI Overviews and AI Mode as to Search overall, including creating helpful, reliable, people-first content. To be shown as a supporting link, a page must be indexed and eligible to appear in Search with a snippet, and the site must be included in Search generative AI features in Search Console. Our guide to [Google AI Overviews](/how-to-rank-in-google-ai-overviews/) goes into more detail.
 
 For ChatGPT, Perplexity and other assistants, this page quotes no documentation on AI-written content, and we will not invent any. As practice and no more: accurate, clearly sourced pages with a named author seem sensible to aim for if you want to be cited, and nothing guarantees a mention. For how the two disciplines overlap, see [GEO vs SEO](/guide/#geo-vs-seo) and our guide to [LLM SEO](/llm-seo/).
 

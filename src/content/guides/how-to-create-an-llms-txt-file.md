@@ -175,7 +175,7 @@ A generator or plugin saves typing, and on Shopify, or with Yoast switched on, o
 No one can guarantee that this file changes whether or how an AI assistant cites you. Here is what the sources we checked actually say.
 
 - **The spec** presents llms.txt as a proposal for helping agents while they assist users. It says thousands of sites publish one and that the files are used most heavily for software documentation. Those are the spec's own statements.
-- **Google's** AI features documentation says that to be a supporting link in AI Overviews or AI Mode, a page must be indexed and eligible to show with a snippet, and "there are no additional technical requirements". It also says "specific optimization isn't required". It does not mention llms.txt.
+- **Google's** AI features documentation says that to be a supporting link in AI Overviews or AI Mode, a page must be indexed and eligible to show with a snippet, and the site must be included in Search generative AI features in Search Console. It also says you don't need AI text files or Markdown to appear there, because Google Search ignores them.
 - **OpenAI, Anthropic and Perplexity** describe their bots and robots.txt controls in their crawler documentation. None of those pages says the crawlers read a website's llms.txt. OpenAI and Perplexity publish llms.txt files for their own developer docs. That shows the format in use for documentation. It does not show that ChatGPT or Perplexity read your file when answering.
 - **Webflow** calls the format "experimental", says it "doesn't guarantee your site will be read by LLMs", and says its effects on AI-driven search "are unclear".
 

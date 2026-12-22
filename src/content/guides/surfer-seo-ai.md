@@ -44,7 +44,7 @@ faq:
   - q: "Is Surfer SEO legit, and does it work?"
     a: "It is a real product with published plans, a help centre and documented cancellation terms. Whether it works for you depends on your process, so test it on one real page during the trial and judge it on how accurate and useful its suggestions are."
   - q: "Does content written with Surfer AI rank, or get cited in ChatGPT?"
-    a: "No tool can guarantee either. Google says appropriate use of AI is not against its guidelines, but you should fact-check AI content, and mass-producing pages with no added value counts as spam. For AI Overviews and AI Mode, Google says no special optimisation is required."
+    a: "No tool can guarantee either. Google says appropriate use of AI is not against its guidelines, but you should fact-check AI content, and mass-producing pages with no added value counts as spam. For AI Overviews and AI Mode, Google says optimising for them is still SEO."
 published: 2026-10-26
 updated: 2026-12-10
 status: "published"
@@ -107,7 +107,7 @@ Our guide to [measuring AI visibility](/how-to-measure-ai-visibility/) goes thro
 
 **Can content changes move those numbers?** There is some research. Aggarwal et al. (GEO, KDD 2024) built a benchmark of 10,000 queries called GEO-bench. They tested nine ways of rewriting source pages in a generative engine they set up themselves, which fetched the top five Google results for each query. Adding citations, quotations and statistics did best, raising the paper's own visibility measures by up to 40%. Keyword stuffing did poorly. They also ran tests on Perplexity. The results varied by subject area, and they came from a research setup, so they may not carry over to today's commercial assistants. The paper does not test Surfer or any other commercial tool.
 
-Google's position on its own AI features is simpler: "specific optimization isn't required for AI Overviews and AI Mode". A page must be indexed and eligible to show in Search with a snippet, and "there are no additional technical requirements". Normal SEO practice applies.
+Google's position on its own AI features is simpler: optimising for them is "still SEO". A page must be indexed and eligible to show in Search with a snippet, on a site included in Search generative AI features in Search Console. Normal SEO practice applies.
 
 ## Can you use Surfer for free, and what does it cost?
 

@@ -42,7 +42,7 @@ faq:
   - q: "What is the difference between GEO tools, AEO tools and LLM SEO tools?"
     a: "In our view the labels overlap so much that they are mostly branding, and vendors use them interchangeably. Ignore the label and look at the job the tool does and how it collects its data."
   - q: "Can any tool guarantee my site is cited by ChatGPT or Google AI Overviews?"
-    a: "No. No tool controls what an engine writes. Google documents that AI Overviews and AI Mode have no extra technical requirements beyond being indexed and eligible for a snippet, and that specific optimisation isn't required."
+    a: "No. No tool controls what an engine writes. Google documents that a page must be indexed and eligible for a snippet, on a site included in its Search generative AI features, and that serving is not guaranteed."
 published: 2026-10-18
 updated: 2026-12-10
 status: "published"
@@ -55,7 +55,7 @@ Most "best GEO tools" pages are written by vendors. They put their own product f
 
 A tracker sends questions (prompts) to AI engines and records the answers. An audit tool looks at your site from the outside: robots.txt rules, whether pages can be reached and how the content is structured. A content assistant suggests edits. All three can be useful, but they only observe and advise. None of them controls what an engine writes.
 
-Google's documentation is plain about its own AI features. To be eligible as a supporting link in AI Overviews or AI Mode, "a page must be indexed and eligible to be shown in Google Search with a snippet", and "there are no additional technical requirements". It adds that "specific optimization isn't required" and that the usual SEO basics still apply. Be wary of any tool that promises guaranteed inclusion in AI answers, because Google documents no special lever for it. For how this fits with ordinary search work, see [GEO vs SEO](/guide/#geo-vs-seo).
+Google's documentation is plain about its own AI features. To be eligible as a supporting link in AI Overviews or AI Mode, "a page must be indexed and eligible to be shown in Google Search with a snippet", and the site must be included in Search generative AI features in Search Console. It adds that the usual SEO basics still apply. Be wary of any tool that promises guaranteed inclusion in AI answers, because Google documents no special lever for it. For how this fits with ordinary search work, see [GEO vs SEO](/guide/#geo-vs-seo).
 
 ## The four kinds of tool
 

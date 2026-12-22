@@ -40,7 +40,7 @@ faq:
   - q: "Is there an AEO checklist, and is it the same thing?"
     a: "AEO, LLM SEO and GEO checklists describe almost the same work, so one list covers all three. The labels differ more than the steps do."
   - q: "Do I need llms.txt or schema markup on the checklist?"
-    a: "Neither is required by Google, which says there are no additional technical requirements beyond being indexed and snippet-eligible. If you use structured data, Google says it should match the visible text, and llms.txt is a proposal that the major AI crawler documents we read do not mention."
+    a: "Neither is required by Google, which asks for a page to be indexed and snippet-eligible, on a site included in its Search generative AI features. If you use structured data, Google says it should match the visible text, and llms.txt is a proposal that the major AI crawler documents we read do not mention."
   - q: "How do I know if the checklist worked?"
     a: "Put a fixed set of buyer questions to the same AI platforms on a regular schedule and record who is named, cited and how you are described. For Google, AI feature traffic is counted inside the Search Console Performance report's Web search type and also shown in a separate generative AI performance report."
 published: 2026-10-18
@@ -99,7 +99,7 @@ The full walkthrough, with example rules, is in [AI crawlers and robots.txt](/ai
 
 **Label: documented.**
 
-Google's guidance on its AI features is direct. To be eligible as a supporting link in AI Overviews or AI Mode, a page must be indexed and eligible to be shown in Google Search with a snippet. Google says there are no additional technical requirements.
+Google's guidance on its AI features is direct. To be eligible as a supporting link in AI Overviews or AI Mode, a page must be indexed and eligible to be shown in Google Search with a snippet. The site must also be included in Search generative AI features in Search Console.
 
 That makes the first Google check an ordinary one. Is the page indexed? Can it show with a snippet, or has a `nosnippet` or `noindex` rule removed it? Google suggests verifying your site in Search Console to catch technical problems. Fix these before anything cleverer.
 
@@ -137,7 +137,7 @@ More on the content side is in [how to improve AI visibility](/how-to-improve-ai
 
 **Label: documented for what Google requires; otherwise our recommendation.**
 
-*Schema.* Google says there are no additional technical requirements for its AI features, so structured data is not a gate. Where you do use it, Google's advice is to make sure it matches the visible text on the page. Use it for its own reasons and keep it honest.
+*Schema.* Google says structured data is not required for generative AI search, so it is not a gate. Where you do use it, Google's advice is to make sure it matches the visible text on the page. Use it for its own reasons and keep it honest.
 
 *llms.txt.* This is a proposal published at llmstxt.org, with no standards-body status. The proposal notes that thousands of sites publish one and that the AI labs publish llms.txt files for their own developer docs. None of the crawler documents from OpenAI, Perplexity or Anthropic that we read for this page mentions using it, and neither does Google's AI features guidance. It is cheap to add, and that is the whole case for it. The detail is in our [llms.txt guide](/llms-txt/).
 
@@ -156,7 +156,7 @@ The method, and what to do with the results, is in [how to measure AI visibility
 ## What to skip or treat with caution
 
 - **Guaranteed inclusion.** None of the platform documents we read offers one.
-- **Schema or special files sold as a Google requirement.** Google says there are no additional technical requirements beyond indexing and snippet eligibility.
+- **Schema or special files sold as a Google requirement.** Google asks for indexing, snippet eligibility and inclusion in its Search generative AI features, and no special schema or files.
 - **llms.txt as a proven lever.** It is a proposal, and the major AI crawler documents we read do not mention it.
 - **Keyword stuffing.** In the GEO paper's benchmark it did not perform well.
 - **robots.txt as protection.** RFC 9309 says its rules are not access authorisation, and some user-initiated fetchers may not follow them.

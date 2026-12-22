@@ -28,7 +28,7 @@ faq:
   - q: "What is the difference between an AI visibility checker and a tracker?"
     a: "A checker is usually a one-off look. A tracker runs the same questions again on a schedule so you can see movement over time. Since any single run is a sample, the repetition is where most of the value comes from."
   - q: "Does a high readiness score mean AI will cite me?"
-    a: "No. A readiness score is about access and structure, and it cannot tell you what an assistant chooses to say. Google, for example, says being indexed and eligible for a snippet makes a page eligible for AI Overviews and AI Mode, and it promises nothing beyond eligibility."
+    a: "No. A readiness score is about access and structure, and it cannot tell you what an assistant chooses to say. Google, for example, says a page must be indexed and eligible for a snippet, on a site included in its Search generative AI features, and it promises nothing beyond eligibility."
 published: 2026-10-18
 updated: 2026-12-10
 status: "published"
@@ -63,7 +63,7 @@ So one run leaves three questions open.
 
 1. **Consistency.** You might be named once and missing the next few times, or the other way round.
 2. **Phrasing.** Buyers ask the same thing many different ways. A checker only tests the wording it was given.
-3. **Readiness versus outcome.** Good access is good news, and it is only a starting point. For Google, a page must be indexed and eligible to appear with a snippet to be shown as a supporting link in AI Overviews or AI Mode, and Google says there are no additional technical requirements. Eligibility is all that gives you. It does not promise inclusion.
+3. **Readiness versus outcome.** Good access is good news, and it is only a starting point. For Google, a page must be indexed and eligible to appear with a snippet to be shown as a supporting link in AI Overviews or AI Mode, and the site must be included in Search generative AI features in Search Console. Eligibility is all that gives you. It does not promise inclusion.
 
 Google also notes that AI Overviews and AI Mode may use different models and techniques, so the responses and links they show will vary between the two. A check of one AI feature tells you little about another.
 

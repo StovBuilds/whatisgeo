@@ -31,7 +31,7 @@ faq:
   - q: "Do AI Mode and AI Overviews show the same sources?"
     a: "Not necessarily. Google says the two may use different models and techniques, so the responses and links they show will vary, and that a different set of links will likely appear for the same query."
   - q: "Do I need to optimise differently for AI Mode and AI Overviews?"
-    a: "No. Google says specific optimisation isn't required for either, and the same foundational SEO practices apply. A page needs to be indexed and eligible to show with a snippet, and even then Google does not guarantee it will appear."
+    a: "No. Google says specific optimisation isn't required for either, and the same foundational SEO practices apply. A page needs to be indexed and eligible to show with a snippet, on a site included in Search generative AI features, and even then Google does not guarantee it will appear."
   - q: "Can I turn off AI Mode or AI Overviews?"
     a: "Searchers cannot switch AI Overviews off, but Google's Web filter shows only text links. Site owners can use nosnippet, max-snippet, data-nosnippet or noindex to limit what both features use, though these also affect ordinary results. Blocking Google-Extended does not affect Search."
 published: 2026-10-18
@@ -49,7 +49,7 @@ The real difference is how people arrive. An AI Overview appears by itself on a 
 | Follow-up questions | On mobile, Show more leads into AI Mode | Built in: ask, then keep asking |
 | Query fan-out | May be used | May be used; described in AI Mode's help page |
 | Model, as Google describes it | A customised Gemini model working with Search systems | A custom version of Gemini, with more advanced models |
-| To be a supporting link | Indexed and eligible to show with a snippet | The same |
+| To be a supporting link | Indexed, snippet-eligible, site included in AI features | The same |
 | nosnippet and max-snippet | Apply | Apply |
 | Search Console | In Web totals and the generative AI report | In Web totals and the generative AI report |
 
@@ -69,7 +69,7 @@ For each feature in more depth, see [what are Google AI Overviews](/what-are-goo
 
 Search Central says both features "may use a 'query fan-out' technique", which means issuing multiple related searches across subtopics and data sources to build a response. AI Mode's Help page describes it in plain terms: it divides your question into subtopics and searches for each one simultaneously. In practice your page could be found for a sub-question the searcher never typed. The [how it works](/guide/#how-it-works) section of our main guide covers this retrieval step in more detail.
 
-Eligibility is the same for both. To be eligible as a supporting link in either feature, Google says a page "must be indexed and eligible to be shown in Google Search with a snippet", and "there are no additional technical requirements." Eligibility is the minimum. It does not mean a page will be shown.
+Eligibility is the same for both. To be eligible as a supporting link in either feature, Google says a page "must be indexed and eligible to be shown in Google Search with a snippet", and the site [must be included in Search generative AI features](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) in Search Console, which is the default. Eligibility is the minimum. It does not mean a page will be shown.
 
 Snippet controls apply to both as well. Google's robots meta tag documentation says `nosnippet` also prevents content "from being used as a direct input for AI Overviews and AI Mode", and `max-snippet` limits how much content may be used as that input. Both rules also change how the page appears in ordinary results, so check before you add one for an unrelated reason.
 

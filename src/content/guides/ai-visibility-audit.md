@@ -59,7 +59,7 @@ It is no score and no promise. None of the platform documents listed on this pag
 
 A classic SEO audit asks whether your pages can rank in a list of links. This audit asks whether you get named, cited and described correctly inside a written answer. Much of the groundwork overlaps.
 
-For Google, the overlap is close to total. Google says that to be eligible as a supporting link in AI Overviews or AI Mode, a page must be indexed and eligible to show in Google Search with a snippet, and that there are no additional technical requirements (documented). Bing says its Bing and Copilot search experiences rely on the same crawling, indexing and ranking foundation as traditional search (documented). So an indexing problem found in an SEO audit is an AI visibility problem too.
+For Google, the overlap is close to total. Google says that to be eligible as a supporting link in AI Overviews or AI Mode, a page must be indexed and eligible to show in Google Search with a snippet, and that the site must be included in Search generative AI features in Search Console (documented). Bing says its Bing and Copilot search experiences rely on the same crawling, indexing and ranking foundation as traditional search (documented). So an indexing problem found in an SEO audit is an AI visibility problem too.
 
 Measurement is the other neighbour. An audit runs once, with a start and an end. Tracking the same questions on a schedule is a separate job, covered in the [measurement section](/guide/#measurement) of our main guide.
 

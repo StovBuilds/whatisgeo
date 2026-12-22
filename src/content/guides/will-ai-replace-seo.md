@@ -28,7 +28,7 @@ sources:
     url: "https://support.google.com/webmasters/answer/16984139"
 faq:
   - q: "Is SEO going away with AI?"
-    a: "No source we have read says so. Google documents that pages need to be indexed and eligible to show with a snippet to appear in AI Overviews and AI Mode, and that existing SEO fundamentals continue to be worthwhile."
+    a: "No source we have read says so. Google documents that pages need to be indexed and eligible to show with a snippet, on a site included in those features, to appear in AI Overviews and AI Mode, and that existing SEO fundamentals continue to be worthwhile."
   - q: "Is SEO dead after ChatGPT?"
     a: "We found nothing that shows it. OpenAI documents that sites which block its search crawler, OAI-SearchBot, will not be shown in ChatGPT search answers. That makes crawler access a dependency, which is classic SEO ground."
   - q: "Will ChatGPT replace SEO?"
@@ -56,7 +56,7 @@ They have different answers. A channel can change shape while the work inside it
 
 ## What platforms document about AI answers and ordinary search
 
-**Documented (Google).** Google's page on AI features and your website says that to be eligible as a supporting link in AI Overviews or AI Mode, "a page must be indexed and eligible to be shown in Google Search with a snippet", and that "there are no additional technical requirements." It adds that "all existing SEO fundamentals continue to be worthwhile". Its examples include allowing crawling in robots.txt and by any CDN or hosting infrastructure, internal links, important content available as text, and structured data that matches the visible page.
+**Documented (Google).** Google's page on AI features and your website says that to be eligible as a supporting link in AI Overviews or AI Mode, "a page must be indexed and eligible to be shown in Google Search with a snippet", and that the site must be included in Search generative AI features in Search Console. It adds that the best practices for SEO "continue to be relevant". Its examples include crawlable content, a good page experience and less duplicate content.
 
 Google's Search Central blog post on succeeding in its AI experiences (May 2025) says the same in plainer words: "The underpinnings of what Google has long advised carries across to these new experiences," and "Meeting the technical requirements covers you for search generally, including AI formats."
 

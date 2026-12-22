@@ -41,7 +41,7 @@ faq:
   - q: "Does llms.txt really work for getting cited by ChatGPT or Perplexity?"
     a: "We found no controlled evidence that it does. An observational study by the SEO vendor SE Ranking, covering nearly 300,000 domains, found no correlation between having the file and being cited by AI systems."
   - q: "Does Google use llms.txt?"
-    a: "Google's guidance for AI Overviews and AI Mode says you don't need to create new machine readable files, AI text files or markup to appear in them. A page needs to be indexed and eligible to show with a snippet, and Google says there are no additional technical requirements."
+    a: "Google's guidance for AI Overviews and AI Mode says you don't need to create new machine readable files, AI text files or markup to appear in them. A page needs to be indexed and eligible to show with a snippet, and the site needs to be included in Search generative AI features in Search Console, which is the default."
   - q: "Is llms.txt needed, and how is it different from robots.txt?"
     a: "It is not needed. robots.txt is an IETF standard (RFC 9309) that tells crawlers what they may access. llms.txt is an informal proposal that only describes your site, and no tool is obliged to read it."
 published: 2026-10-18
@@ -148,7 +148,7 @@ We found no controlled experiment with published results showing that adding llm
 
 ## llms.txt and Google
 
-Google's guidance on AI features in Search (AI Overviews and AI Mode) is direct: "You don't need to create new machine readable files, AI text files, or markup to appear in these features." It also says there is no special schema.org structured data to add. To be eligible, a page must be indexed and eligible to be shown in Google Search with a snippet, and "there are no additional technical requirements".
+Google's guidance on AI features in Search (AI Overviews and AI Mode) is direct: "You don't need to create new machine readable files, AI text files, or markup to appear in these features." It also says there is no special schema.org structured data to add. To be eligible, a page must be indexed and eligible to be shown in Google Search with a snippet, and the site must be included in Search generative AI features in Search Console.
 
 The page does not name llms.txt, but its wording covers it, since it says no AI text file is needed. So for Google, the documented route is ordinary indexing, which is the same ground covered in [GEO vs SEO](/guide/#geo-vs-seo).
 

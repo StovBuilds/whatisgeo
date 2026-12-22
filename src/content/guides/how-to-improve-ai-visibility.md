@@ -29,11 +29,11 @@ sources:
     url: "https://support.google.com/webmasters/answer/16984139"
 faq:
   - q: "How do I improve my business's visibility in ChatGPT and AI Overviews?"
-    a: "Record a baseline, check the right crawlers can reach you, make pages clear and quotable, keep your business details consistent, then re-check the same way. For ChatGPT search, OpenAI recommends allowing OAI-SearchBot in robots.txt. For AI Overviews and AI Mode, Google says a page must be indexed and eligible for a snippet, with no additional technical requirements."
+    a: "Record a baseline, check the right crawlers can reach you, make pages clear and quotable, keep your business details consistent, then re-check the same way. For ChatGPT search, OpenAI recommends allowing OAI-SearchBot in robots.txt. For AI Overviews and AI Mode, Google says a page must be indexed and eligible for a snippet, and the site must be included in Search generative AI features in Search Console."
   - q: "Is AI visibility different from SEO rankings?"
     a: "They overlap but they are not the same thing. Google says the same foundational SEO best practices apply to its AI features, so good SEO groundwork still counts there. AI visibility asks whether generated answers name, cite and correctly describe you, and those answers vary rather than sitting in a fixed position."
   - q: "Can I pay or submit my site to get into AI answers?"
-    a: "None of the crawler and AI features documentation we read from Google, OpenAI, Perplexity or Anthropic describes a way to pay or submit your way into the answer itself. OpenAI's crawler page does mention ads on ChatGPT, which are a separate paid placement. Google's documentation says no special optimisation is required for AI Overviews and AI Mode."
+    a: "None of the crawler and AI features documentation we read from Google, OpenAI, Perplexity or Anthropic describes a way to pay or submit your way into the answer itself. OpenAI's crawler page does mention ads on ChatGPT, which are a separate paid placement. Google's documentation says optimising for AI Overviews and AI Mode is still SEO."
   - q: "How do I check whether AI mentions my business?"
     a: "Ask the assistants your customers use the questions a buyer would ask, several times each on different days, and record whether you are named, cited and described correctly. Answers vary between runs, so compare patterns across many runs. For Google, Search Console's generative AI performance report shows clicks and impressions from AI Overviews and AI Mode."
   - q: "How long does it take to improve AI visibility?"
@@ -93,7 +93,7 @@ Robots.txt is only part of it. Google lists making sure crawling is allowed "by 
 
 Two cautions. First, robots.txt is a request, not a lock. RFC 9309, the standard that defines it, says its rules "are not a form of access authorization". If something needs to be private, put it behind a login.
 
-Second, Google works differently. For AI Overviews and AI Mode, Google says the same foundational SEO best practices apply. To be shown as a supporting link, a page must be indexed and eligible to appear in Search with a snippet, and "there are no additional technical requirements". Google also says robots.txt rules for Googlebot are the control for Search, including its AI features. Google-Extended is a separate control for training and grounding in some of Google's other systems, so it is not the switch for AI Overviews. More detail is in [crawler access](/guide/#crawler-access).
+Second, Google works differently. For AI Overviews and AI Mode, Google says the same foundational SEO best practices apply. To be shown as a supporting link, a page must be indexed and eligible to appear in Search with a snippet, and the site must be included in Search generative AI features in Search Console. Google also says robots.txt rules for Googlebot are the control for Search, including its AI features. Google-Extended is a separate control for training and grounding in some of Google's other systems, so it is not the switch for AI Overviews. More detail is in [crawler access](/guide/#crawler-access).
 
 ## Step 3: Make pages easy to quote
 

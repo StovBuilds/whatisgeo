@@ -68,7 +68,7 @@ So most of the practical work is on the retrieval side. On the training side, ab
 
 The platforms have published more about this than many guides admit. Everything in this section is a documented platform statement.
 
-**Google.** Google's "AI features and your website" page says that to be eligible as a supporting link in AI Overviews or AI Mode, a page must be indexed and eligible to show in Google Search with a snippet, and that there are no additional technical requirements. It also says specific optimisation is not required for these features, while existing SEO fundamentals are still worthwhile. Its examples include allowing crawling in robots.txt and in your CDN or hosting setup, internal linking, and making sure important content is available as text.
+**Google.** Google's "AI features and your website" page says that to be eligible as a supporting link in AI Overviews or AI Mode, a page must be indexed and eligible to show in Google Search with a snippet, and that the site must be included in Search generative AI features in Search Console. It also says existing SEO fundamentals are still worthwhile. Its examples include allowing crawling in robots.txt and in your CDN or hosting setup, internal linking, and making sure important content is available as text.
 
 **OpenAI.** OpenAI documents separate crawlers. Sites opted out of OAI-SearchBot will not be shown in ChatGPT search answers. Disallowing GPTBot signals that your content should not be used to train its foundation models. ChatGPT-User makes visits a user has asked for, and OpenAI says robots.txt rules may not apply to it. OpenAI also says each setting is independent of the others, so you can allow search and block training.
 

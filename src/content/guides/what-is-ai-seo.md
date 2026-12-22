@@ -74,8 +74,8 @@ This is the most solid ground, because it is written down by the companies runni
 
 Google Search Central's page on AI features says:
 
-- **No special optimisation is required.** It says specific optimisation is not required for AI Overviews and AI Mode, and that the same foundational SEO best practices apply as for Google Search overall.
-- **Eligibility.** To be shown as a supporting link, a page must be indexed and eligible to appear in Google Search with a snippet. It states there are no additional technical requirements.
+- **No special optimisation is required.** It says optimising for these features is still SEO, and you don't need to write in a specific way for them.
+- **Eligibility.** To be shown as a supporting link, a page must be indexed and eligible to appear in Google Search with a snippet. The site must also be included in Search generative AI features in Search Console.
 - **Controls.** Robots.txt rules for Googlebot control crawling for Search, including its AI features. To limit what is shown from your pages, use `nosnippet`, `data-nosnippet`, `max-snippet` or `noindex`. Google-Extended is the separate control for limiting AI training and grounding in some of Google's other systems.
 - **Measurement.** Traffic from AI features is included in Search Console's Performance report, under the "Web" search type. A separate [generative AI performance report](https://support.google.com/webmasters/answer/16984139) shows clicks and impressions for AI Overviews and AI Mode.
 

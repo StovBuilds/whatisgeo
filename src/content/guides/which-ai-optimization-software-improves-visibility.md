@@ -26,7 +26,7 @@ faq:
   - q: "Which AI optimisation software improves visibility the most?"
     a: "Nobody can honestly name one. We know of no independent study that compares products by the visibility they added to the same sites under the same conditions. Test any tool on your own site with a fixed prompt set, a repeated baseline and an untouched control."
   - q: "Can software guarantee my brand appears in ChatGPT or AI Overviews?"
-    a: "No. Google says a page has to be indexed and eligible for a snippet to appear as a supporting link, and that AI Overviews often do not show at all. Being eligible is no promise of inclusion, and no vendor controls what an assistant chooses to say."
+    a: "No. Google says a page has to be indexed and eligible for a snippet, on a site included in its Search generative AI features, to appear as a supporting link, and that AI Overviews often do not show at all. Being eligible is no promise of inclusion, and no vendor controls what an assistant chooses to say."
   - q: "What is the difference between an AI visibility tracker and an optimisation tool?"
     a: "A tracker asks AI assistants questions and records whether you are named or cited. An optimisation tool suggests or makes changes to your content. Many products do both, so ask which feature does which."
   - q: "How do I know if an AI visibility tool is working?"
@@ -61,7 +61,7 @@ The evidence comes in two kinds: what the platforms document, and what one resea
 
 ### What the platforms document
 
-**Google.** Google's guidance on AI Overviews and AI Mode says you can apply the same foundational SEO best practices as for Search overall. To be eligible as a supporting link, a page must be indexed and eligible to be shown in Search with a snippet, and Google states there are "no additional technical requirements". It also says specific optimisation is not required for these features. Any tool claiming a special method for Google's AI features is claiming something Google's own documentation does not support.
+**Google.** Google's guidance on AI Overviews and AI Mode says you can apply the same foundational SEO best practices as for Search overall. To be eligible as a supporting link, a page must be indexed and eligible to be shown in Search with a snippet, on a site included in Search generative AI features in Search Console. Any tool claiming a special method for Google's AI features is claiming something Google's own documentation does not support.
 
 **Crawler access.** Whether an AI system can reach your pages is something you control, and the platforms document it:
 

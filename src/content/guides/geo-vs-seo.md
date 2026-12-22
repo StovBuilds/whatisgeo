@@ -31,13 +31,13 @@ faq:
   - q: "What is the difference between GEO and SEO?"
     a: "SEO aims to rank pages in search results. GEO aims to get your content cited or accurately described in AI-generated answers. The technical foundations are largely shared; the goal and the way you measure it differ."
   - q: "Is GEO replacing SEO?"
-    a: "No. Google says pages need no additional technical requirements for AI Overviews and AI Mode beyond being indexed and eligible for a snippet, and Bing says Copilot relies on the same crawling, indexing and ranking foundation as its search. GEO builds on SEO."
+    a: "No. Google says a page must be indexed and eligible for a snippet, on a site included in its Search generative AI features, and Bing says Copilot relies on the same crawling, indexing and ranking foundation as its search. GEO builds on SEO."
   - q: "Do I need to do GEO if my SEO is already good?"
     a: "Good SEO covers most of what the platforms document. Our recommendation is to add a few things on top: make key facts easy to quote, choose which AI crawlers to allow, and regularly check how AI tools describe your business."
   - q: "What is AEO vs GEO vs SEO?"
     a: "SEO targets rankings in search results. AEO (answer engine optimisation) and GEO both target being used in answers rather than a list of links. No standards body defines these labels, so ask anyone using them what they would actually change."
   - q: "Does Google treat AI Overviews content differently from normal ranking?"
-    a: "Google documents no extra requirements: a page must be indexed and eligible to show with a snippet, and existing SEO fundamentals still apply. Google also notes that AI Overviews and AI Mode may use different models and techniques, so the links they show vary."
+    a: "A page must be indexed and eligible to show with a snippet, the site must be included in Google's Search generative AI features, and existing SEO fundamentals still apply. Google also notes that AI Overviews and AI Mode may use different models and techniques, so the links they show vary."
   - q: "Is Google Ads part of SEO?"
     a: "No. Google Ads is paid advertising, while SEO concerns unpaid results. Google states that it does not accept payment for crawling, indexing or ranking."
 published: 2026-10-18
@@ -75,7 +75,7 @@ The middle rows barely change. The differences sit at the top and bottom: what y
 
 Everything in this section is documented behaviour. Where a platform says nothing, we leave the gap.
 
-**Google (AI Overviews and AI Mode).** To be shown as a supporting link, "a page must be indexed and eligible to be shown in Google Search with a snippet", and "there are no additional technical requirements." Google adds that specific optimisation "isn't required" for these features, while existing SEO fundamentals "continue to be worthwhile". It also notes that the two features may use different models and techniques, so the links they show will vary.
+**Google (AI Overviews and AI Mode).** To be shown as a supporting link, "a page must be indexed and eligible to be shown in Google Search with a snippet", and the site must be included in Search generative AI features in Search Console. Google adds that optimising for these features is still SEO. It also notes that the two features may use different models and techniques, so the links they show will vary.
 
 **Bing (Copilot).** Bing's guidelines say its search and Copilot experiences "rely on the same core crawling, indexing, and ranking foundation as traditional search", and that SEO best practices also support eligibility for AI answers and citations. They also flag that some page controls affect Copilot: for example, NOCACHE limits Copilot to the URL, title and snippet.
 
@@ -114,7 +114,7 @@ None of this is exotic. It is an extra layer on top of normal SEO.
 
 ## Does GEO replace SEO?
 
-No. Google says AI Overviews and AI Mode need nothing beyond being indexed and eligible for a snippet. Bing says Copilot runs on the same foundation as its search. OpenAI, Perplexity and Anthropic all point site owners to robots.txt, the same access layer SEO has always relied on. Nothing in the documentation we read suggests the foundations stopped mattering.
+No. Google says AI Overviews and AI Mode rest on the same foundations: pages indexed and eligible for a snippet, on a site included in those features. Bing says Copilot runs on the same foundation as its search. OpenAI, Perplexity and Anthropic all point site owners to robots.txt, the same access layer SEO has always relied on. Nothing in the documentation we read suggests the foundations stopped mattering.
 
 What nobody can guarantee is a particular outcome. Bing puts it plainly: "SEO does not guarantee rankings or traffic, and GEO does not guarantee grounding or citations in AI experiences." Google likewise says it cannot guarantee that content will be crawled, indexed or served. If someone promises you a guaranteed place in AI answers, ask for their source. The home guide's [GEO vs SEO section](/guide/#geo-vs-seo) has the short version.
 

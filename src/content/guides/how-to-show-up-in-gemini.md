@@ -26,13 +26,13 @@ sources:
     url: "https://support.google.com/webmasters/answer/16984139"
 faq:
   - q: "How do I get my website to show up in Gemini?"
-    a: "Nobody can guarantee it. Google's stated requirement for AI Overviews and AI Mode is that a page is indexed and eligible to show with a snippet, with no additional technical requirements. Beyond that, clear pages, consistent business details and testing with real buyer questions are our recommendations."
+    a: "Nobody can guarantee it. Google's stated requirement for AI Overviews and AI Mode is that a page is indexed and eligible to show with a snippet, on a site included in Search generative AI features in Search Console. Beyond that, clear pages, consistent business details and testing with real buyer questions are our recommendations."
   - q: "Does blocking Google-Extended stop me appearing in Gemini or AI Overviews?"
     a: "Google says Google-Extended does not affect inclusion or ranking in Google Search, and points to Googlebot as the robots.txt control for AI features in Search. It does govern whether Google may use your content to train future Gemini models and to ground answers in the Gemini apps, so blocking it can affect the Gemini app."
   - q: "Is Gemini SEO different from Google SEO?"
-    a: "For AI Overviews and AI Mode, Google says the same foundational SEO practices apply and no specific optimisation is required. Anything beyond that is someone's opinion, including ours."
+    a: "For AI Overviews and AI Mode, Google says the same foundational SEO practices apply and optimising for them is still SEO. Anything beyond that is someone's opinion, including ours."
   - q: "Do I need to submit my site to Gemini?"
-    a: "None of the Google documentation we checked describes a separate submission step. For AI features in Search, the stated condition is being indexed and eligible for a snippet."
+    a: "None of the Google documentation we checked describes a separate submission step. For AI features in Search, the stated conditions are being indexed, eligible for a snippet and included in those features in Search Console."
   - q: "Is Gemini better than ChatGPT for SEO?"
     a: "We have no evidence to rank them. They reach web content in different ways, so test each one with your own buyer questions and compare the answers you actually get."
 published: 2026-10-18
@@ -56,7 +56,7 @@ The most common mistake is treating all four as one channel. Google's own Search
 
 ## What Google documents about how Gemini finds web content
 
-**AI Overviews and AI Mode (documented).** Google Search Central's page on AI features says that to be eligible as a supporting link, "a page must be indexed and eligible to be shown in Google Search with a snippet", and that "there are no additional technical requirements." It also says specific optimisation "isn't required" and that the usual SEO fundamentals still apply. Google adds that both features may use "query fan-out", running several related searches across subtopics to build one answer.
+**AI Overviews and AI Mode (documented).** Google Search Central's page on AI features says that to be eligible as a supporting link, "a page must be indexed and eligible to be shown in Google Search with a snippet", and that the site must be included in Search generative AI features in Search Console. It also says the usual SEO fundamentals still apply. Google adds that both features may use "query fan-out", running several related searches across subtopics to build one answer.
 
 **The Gemini app (documented).** Google's crawler documentation describes grounding in the Gemini apps as "providing content from the Google Search index to the model at prompt time." The Gemini Apps Help Centre says the apps "may provide links to sources and related content", which can include public websites. It also says that not every response includes sources. If there is no Sources button, the app gave no links for that answer.
 

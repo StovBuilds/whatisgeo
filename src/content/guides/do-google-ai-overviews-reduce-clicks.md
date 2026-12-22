@@ -123,7 +123,7 @@ Work out the cause first. If rankings fell, that is an SEO problem to fix before
 If the pattern points to AI Overviews, these are sensible steps (our recommendations):
 
 - **Look at value, not only clicks.** Google's own guide suggests tracking conversions and time on site in a tool such as Google Analytics. A smaller number of visits that convert may matter more than the raw count.
-- **Make sure you can be cited.** Google says a page only needs to be indexed and eligible to show with a snippet to appear as a link in AI Overviews, with no extra technical requirements. [How to rank in Google AI Overviews](/how-to-rank-in-google-ai-overviews/) covers the rest.
+- **Make sure you can be cited.** Google says a page must be indexed and eligible to show with a snippet to appear in AI Overviews, and the site must be included in Search generative AI features in Search Console. [How to rank in Google AI Overviews](/how-to-rank-in-google-ai-overviews/) covers the rest.
 - **Think before opting out.** Snippet controls such as nosnippet limit what Google can show, and they also limit how your page appears in search results generally.
 - **Look at which content still earns clicks.** Define Media Group found breaking news held up for its publishers while evergreen content fell. That finding applies to news sites, but the habit of checking which content types are holding up applies to any site.
 

@@ -34,7 +34,7 @@ faq:
   - q: "Are there free AI SEO tools worth using?"
     a: "The most useful free starting point isn't sold as an AI product. Google says Search Console is a free service, and its Performance report shows your clicks, impressions, click-through rate and position by query. Microsoft's Bing Webmaster Tools is worth adding too, and its AI Performance report (in public preview) shows citations in Copilot and Bing's AI summaries."
   - q: "Do AI SEO tools get you ranked or cited in AI answers?"
-    a: "No tool can guarantee that. Google says there are no additional requirements or special optimisations needed to appear in AI Overviews or AI Mode, so a tool can help you work and report, but it can't control the outcome."
+    a: "No tool can guarantee that. Google says a page must be indexed and eligible for a snippet, on a site included in its Search generative AI features, and that serving is not guaranteed, so a tool can help you work and report, but it can't control the outcome."
   - q: "Is it safe to use AI to write SEO content?"
     a: "Google says appropriate use of AI or automation is not against its guidelines. Using automation mainly to manipulate rankings is spam, and generating many pages without adding value for users is listed under scaled content abuse. Google also tells you to fact-check and review AI-generated content before publishing."
   - q: "What should a small business look for in an AI SEO tool?"
@@ -104,7 +104,7 @@ The useful part is the record. Without one you're relying on someone's screensho
 
 The limit, stated plainly: nobody can guarantee a ranking or a citation in AI answers, and no tool changes that. A tracker reports on what the AI system did; it doesn't control what it does next.
 
-Google's documentation on AI features says there are no additional requirements or special optimisations needed to appear in AI Overviews or AI Mode, and that you don't need new machine-readable files, AI text files or special structured data. Be wary of any product that sells a special switch for Google's AI features.
+Google's guide to generative AI features says you don't need to write in a special way for them, and that you don't need new machine-readable files, AI text files or special structured data to appear. Be wary of any product that sells a special switch for Google's AI features.
 
 There is research on how content changes affect visibility in AI answers. Aggarwal et al. ("GEO: Generative Engine Optimization", accepted to KDD 2024) built a benchmark of queries across several domains, tested content changes against generative engines in their own setup, and reported visibility gains of up to 40%, with the most effective changes varying by domain. That is a finding from a defined experimental setup and is no forecast for your site. If you want to check your own position step by step, the [AI visibility audit](/ai-visibility-audit/) guide walks through it.
 

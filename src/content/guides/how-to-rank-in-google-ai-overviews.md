@@ -20,15 +20,15 @@ sources:
     url: "https://support.google.com/webmasters/answer/16984139"
 faq:
   - q: "Is there a way to rank in Google AI Overviews?"
-    a: "Not in the sense of climbing to a position. Google says a page must be indexed and eligible to be shown with a snippet, and that there are no additional technical requirements. Beyond that, nobody can guarantee inclusion."
+    a: "Not in the sense of climbing to a position. Google says a page must be indexed and eligible to be shown with a snippet, and the site must be included in Search generative AI features in Search Console. Beyond that, nobody can guarantee inclusion."
   - q: "Do I need to do anything different from normal SEO to appear in AI Overviews?"
-    a: "Google says specific optimisation isn't required for AI Overviews and AI Mode. Its guidance points to the same fundamentals as before: helpful, people-first content, good page experience, crawl access and structured data that matches the visible page."
+    a: "Google says optimising for AI Overviews and AI Mode is still SEO. Its guidance points to the same fundamentals as before: helpful, people-first content, good page experience, crawl access and structured data that matches the visible page."
   - q: "Do I need to rank on page one to be cited in an AI Overview?"
     a: "Google does not document that requirement. It says AI Overviews may use query fan-out, running related searches across subtopics, and can show a wider set of links than a classic search, so supporting links can differ from the top classic results."
   - q: "Can I stop my content appearing in AI Overviews?"
     a: "Yes. Google says nosnippet, data-nosnippet, max-snippet and noindex control what is shown from your pages in Search, including AI features, but they also affect classic results. Blocking Google-Extended does not do it, because Google says that token does not affect inclusion in Search."
   - q: "Do schema markup or llms.txt help me appear in AI Overviews?"
-    a: "Google says there are no additional technical requirements for AI features. It asks that any structured data matches the visible text on the page, and its AI features documentation does not mention llms.txt."
+    a: "Google says structured data is not required for generative AI search, and you don't need AI text files such as llms.txt. It asks that any structured data you use matches the visible text."
 published: 2026-10-18
 updated: 2026-12-10
 status: "published"
@@ -41,8 +41,8 @@ Most popular guides on this topic present guesses and correlation studies as pro
 
 Google's Search Central page "AI features and your website" covers AI Overviews and AI Mode from a site owner's point of view. These are its key statements:
 
-- **Eligibility.** To be eligible as a supporting link in AI Overviews or AI Mode, a page must be indexed and eligible to be shown in Google Search with a snippet, meeting the normal Search technical requirements. Google adds: "There are no additional technical requirements."
-- **No special optimisation.** Google says specific optimisation isn't required for AI Overviews and AI Mode, and that existing SEO fundamentals continue to be worthwhile.
+- **Eligibility.** To be eligible as a supporting link in AI Overviews or AI Mode, a page must be indexed and eligible to be shown in Google Search with a snippet, meeting the normal Search technical requirements. The site must also be included in Search generative AI features in Search Console.
+- **No special optimisation.** Google says optimising for these features is still SEO, and you don't need to write in a specific way for them.
 - **AI Overviews often don't appear.** Google says they are only shown when its systems decide they add something beyond classic Search, "and as such, often don't trigger."
 - **The two features differ.** AI Mode and AI Overviews may use different models and techniques, so the responses and links they show will vary.
 
@@ -55,6 +55,7 @@ Google's wording turns into a short checklist. Each item comes from the AI featu
 | Condition | What to check |
 | --- | --- |
 | Indexed | The page is in Google's index. Verify your site in Search Console, which Google recommends for diagnosing technical issues, and look for a forgotten `noindex`. |
+| Included | Your site has not been excluded from Search generative AI features in Search Console. |
 | Snippet-eligible | Nothing on the page stops Google showing a snippet, such as a `nosnippet` rule. |
 | Crawlable | robots.txt allows crawling, and your CDN or hosting is not blocking Googlebot. |
 | Working page | Google receives an HTTP 200 status and the page has indexable content. |
@@ -143,6 +144,6 @@ Be wary of any tool that claims to split AI Overviews from AI Mode using Search 
 - **"We guarantee you a place."** Google does not promise inclusion, so nobody else can.
 - **"This tactic is proven."** If the proof is a correlation study or a test on a different engine, it is not proof for Google.
 - **"Block Google-Extended to stay out of AI Overviews."** Google says Google-Extended does not affect inclusion in Search.
-- **"You need a special file or markup for AI Overviews."** Google says there are no additional technical requirements.
+- **"You need a special file or markup for AI Overviews."** Google's eligibility rules ask for neither.
 
 A claim is only as good as its source, so ask where it comes from.

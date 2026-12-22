@@ -34,7 +34,7 @@ faq:
   - q: "Can I turn off Google AI Overviews?"
     a: "Searchers cannot. Google's Search Help says features cannot be turned off, but the Web filter shows only text-based links. Publishers can use nosnippet, max-snippet or noindex, though these also affect how the page appears in ordinary results."
   - q: "Do I need special markup or a file to appear in an AI Overview?"
-    a: "No. Google says a page must be indexed and eligible to show with a snippet, and that there are no additional technical requirements. Meeting those conditions makes a page eligible but does not guarantee it will appear."
+    a: "No. Google says a page must be indexed and eligible to show with a snippet, and the site must be included in Search generative AI features in Search Console. Meeting those conditions makes a page eligible but does not guarantee it will appear."
   - q: "How are AI Overviews different from AI Mode?"
     a: "An AI Overview appears within normal search results and only on some queries. AI Mode is a conversational experience for questions that need more exploration or comparison. Google says the two may use different models and techniques, so their answers and links can differ."
   - q: "Does blocking Google-Extended remove my site from AI Overviews?"
@@ -85,7 +85,7 @@ Google says AI Mode and AI Overviews "may use different models and techniques", 
 
 ## What decides whether your site appears as a link
 
-**Google's documentation.** Search Central puts it this way: "To be eligible to be shown as a supporting link in AI Overviews or AI Mode, a page must be indexed and eligible to be shown in Google Search with a snippet". It adds: "There are no additional technical requirements." Google also says specific optimisation "isn't required" and that the usual SEO fundamentals still apply. Those include allowing crawling in robots.txt and at your CDN or host, linking to pages internally, putting important content in text, and keeping structured data consistent with the visible page.
+**Google's documentation.** Search Central puts it this way: "To be eligible to be shown as a supporting link in AI Overviews or AI Mode, a page must be indexed and eligible to be shown in Google Search with a snippet". It adds that the site "must be included in Search generative AI features in Search Console". Google also says the usual SEO fundamentals still apply, including keeping pages crawlable and easy to use.
 
 Eligibility does not mean inclusion. A page that meets every condition may still never be cited, and nobody can promise otherwise.
 

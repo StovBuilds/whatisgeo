@@ -25,7 +25,7 @@ faq:
   - q: "Is AEO part of GEO, or the other way round?"
     a: "Neither has an official definition, so it depends on who is writing. Some top-ranking pages treat AEO as a subset of GEO, others reverse it, and some use the two interchangeably (that is our observation, not a documented fact). Pick a definition, say what it is, and move on."
   - q: "Is GEO just SEO with a new name?"
-    a: "Partly. Google says the same foundational SEO best practices apply to AI Overviews and AI Mode, with no additional technical requirements. GEO is still a useful label because the thing you are trying to earn is a citation or mention in a written answer, which may or may not bring a click."
+    a: "Partly. Google says the same foundational SEO best practices apply to AI Overviews and AI Mode, and a site must also be included in Google's Search generative AI features. GEO is still a useful label because the thing you are trying to earn is a citation or mention in a written answer, which may or may not bring a click."
   - q: "Do I need separate strategies for SEO, AEO and GEO?"
     a: "In our view, no. One plan covers all three: healthy technical SEO, clear direct answers, accurate sourced facts, deliberate crawler rules and a consistent description of your business."
   - q: "What about AIO, LLMO and 'AI SEO'? Are they the same thing?"
@@ -68,7 +68,7 @@ Read the table as a map of emphasis. One page can serve all three columns at onc
 
 They overlap on most of the work.
 
-Google's guidance on its AI features (AI Overviews and AI Mode) is direct about this. To be eligible as a supporting link, a page must be indexed and eligible to be shown in Google Search with a snippet, and Google says there are no additional technical requirements. It also says specific optimisation is not required for these features, and that existing SEO fundamentals stay worthwhile: allowing crawling in robots.txt (and at your CDN or host), internal links, good page experience, important content available as text, and structured data that matches the visible page.
+Google's guidance on its AI features (AI Overviews and AI Mode) is direct about this. To be eligible as a supporting link, a page must be indexed and eligible to be shown in Google Search with a snippet, on a site included in Search generative AI features in Search Console. It also says existing SEO fundamentals stay worthwhile, including crawlable pages and a good page experience.
 
 So a crawlable, indexable, clearly written page with accurate information sits underneath all three labels. If that foundation is broken, no label fixes it. If it is sound, you have done most of the work for each.
 
@@ -87,7 +87,7 @@ Mixing these three kinds of claim is how a lot of confident nonsense gets publis
 
 ### What the platforms document
 
-**Google.** For AI Overviews and AI Mode: indexed plus snippet-eligible, no extra technical requirements, SEO fundamentals still apply. Google says these features surface links to supporting websites, and that AI Overviews only appear when its systems judge them additive, so they often do not trigger. Google treats robots.txt rules for Googlebot as the control over crawling for Search, including its AI features. To limit what is shown from your pages, it points to `nosnippet`, `data-nosnippet`, `max-snippet` and `noindex`. Google-Extended is a separate control for AI training and grounding in some of Google's other systems.
+**Google.** For AI Overviews and AI Mode: indexed plus snippet-eligible, on a site included in Search generative AI features, SEO fundamentals still apply. Google says these features surface links to supporting websites, and that AI Overviews only appear when its systems judge them additive, so they often do not trigger. Google treats robots.txt rules for Googlebot as the control over crawling for Search, including its AI features. To limit what is shown from your pages, it points to `nosnippet`, `data-nosnippet`, `max-snippet` and `noindex`. Google-Extended is a separate control for AI training and grounding in some of Google's other systems.
 
 **OpenAI.** OpenAI documents separate user agents. OAI-SearchBot is for surfacing sites in ChatGPT's search features, and sites that block it will not be shown in ChatGPT search answers (though they can still appear as navigational links). GPTBot crawls content that may be used to train its foundation models. ChatGPT-User visits pages for certain user actions, and OpenAI notes that robots.txt rules may not apply to it because a user starts those visits. You can allow one and block another.
 

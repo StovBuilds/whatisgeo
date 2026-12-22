@@ -103,7 +103,7 @@ Tools add scale and repetition. They run many prompts on a schedule across sever
 
 They cannot explain a result. A tool can report that a competitor appeared in a share of its sampled answers. It cannot show why the model chose them, and its prompts may not match your buyers. Any competitor share-of-voice figure is the vendor's own estimate, shaped by the vendor's choice of prompts, models and sampling. Quote it as theirs, and if you quote a vendor's figure or price anywhere, take it from the vendor's own page and date the check.
 
-Google's documentation sets one more limit. It says the same foundational SEO practices apply to AI Overviews and AI Mode, with no additional technical requirements and no specific optimisation required. Search Console counts traffic from these features inside the Performance report's Web search type, and also shows it in a separate generative AI performance report. Both show your own site only, so it will not show you rivals.
+Google's documentation sets one more limit. It says the same foundational SEO practices apply to AI Overviews and AI Mode, and adds one condition: the site must be included in Search generative AI features in Search Console. Search Console counts traffic from these features inside the Performance report's Web search type, and also shows it in a separate generative AI performance report. Both show your own site only, so it will not show you rivals.
 
 ## Kinds of tool compared
 

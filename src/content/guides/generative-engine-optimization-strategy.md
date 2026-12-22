@@ -34,7 +34,7 @@ faq:
   - q: "What is the best GEO strategy for a small business?"
     a: "No single plan suits every business, but our recommendation is to keep it small: a short list of real buyer questions, a check that crawlers can reach your site, and accurate, consistent business details. Google's own SEO fundamentals include keeping your Business Profile up to date, which matters most for local firms."
   - q: "Is a GEO strategy different from an SEO strategy?"
-    a: "They overlap heavily. Google says its AI features have no additional technical requirements beyond being indexed and eligible for a snippet, and that SEO fundamentals still apply. A GEO strategy adds decisions about AI crawler access and a way of checking whether AI answers name and cite you."
+    a: "They overlap heavily. Google says its AI features need a page to be indexed and eligible for a snippet, on a site included in those features, and that SEO fundamentals still apply. A GEO strategy adds decisions about AI crawler access and a way of checking whether AI answers name and cite you."
   - q: "How long does a GEO strategy take to show results?"
     a: "We cannot give a reliable timeframe, and no platform documentation we have read gives one. Answers vary between runs, so you need repeated checks over time to see a pattern."
   - q: "How often should you review a GEO strategy?"
@@ -53,7 +53,7 @@ A strategy is the set of choices that tells you which tasks to do first. You dec
 
 It is no list of tricks and no promise of visibility. Many agency pages rank "factors" and attach confident percentages to them without a source you can check. Nobody outside the platforms controls what an AI answer says, and answers can differ each time a question is asked.
 
-One documented anchor makes planning easier. Google says that to be eligible as a supporting link in AI Overviews or AI Mode, a page must be indexed and eligible to be shown in Google Search with a snippet, and that there are no additional technical requirements. It adds that specific optimisation is not required and that existing SEO fundamentals continue to be worthwhile (documented). So a GEO strategy builds on your SEO foundations; [GEO vs SEO](/geo-vs-seo/) sets out what overlaps.
+One documented anchor makes planning easier. Google says that to be eligible as a supporting link in AI Overviews or AI Mode, a page must be indexed and eligible to be shown in Google Search with a snippet, and that the site must be included in Search generative AI features in Search Console. It adds that optimising for these features is still SEO (documented). So a GEO strategy builds on your SEO foundations; [GEO vs SEO](/geo-vs-seo/) sets out what overlaps.
 
 When you are ready for the doing, [how to improve AI visibility](/how-to-improve-ai-visibility/) covers the tactics. This page stays with the deciding.
 
