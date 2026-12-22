@@ -26,13 +26,15 @@ sources:
     url: "https://arxiv.org/abs/2311.09735"
   - label: "Search Console Help: Generative AI performance report (Search)"
     url: "https://support.google.com/webmasters/answer/16984139"
+  - label: "Search Console Help: Search generative AI control"
+    url: "https://support.google.com/webmasters/answer/16908024"
 faq:
   - q: "What are Google AI Overviews?"
     a: "They are AI-generated snapshots of key information that Google shows in some search results, with links to web pages for more detail. Google shows them only when its systems judge that generative AI adds something to the classic results."
   - q: "When did Google AI Overviews start, and when did they reach the UK?"
     a: "Google announced on 14 May 2024 that AI Overviews were rolling out to everyone in the US, after an experiment in Search Labs. On 15 August 2024 Google announced they were coming to six more countries, including the United Kingdom."
   - q: "Can I turn off Google AI Overviews?"
-    a: "Searchers cannot. Google's Search Help says features cannot be turned off, but the Web filter shows only text-based links. Publishers can use nosnippet, max-snippet or noindex, though these also affect how the page appears in ordinary results."
+    a: "Searchers cannot. Google's Search Help says features cannot be turned off, but the Web filter shows only text-based links. Publishers can use nosnippet, max-snippet or noindex, though these also affect how the page appears in ordinary results. Search Console also has a control that keeps a site out of AI features only."
   - q: "Do I need special markup or a file to appear in an AI Overview?"
     a: "No. Google says a page must be indexed and eligible to show with a snippet, and the site must be included in Search generative AI features in Search Console. Meeting those conditions makes a page eligible but does not guarantee it will appear."
   - q: "How are AI Overviews different from AI Mode?"
@@ -106,7 +108,7 @@ Searchers and publishers get different answers.
 - `data-nosnippet`: an HTML attribute that keeps specific parts of a page out of snippets.
 - `noindex`: removes the page from Google Search altogether.
 
-The catch is that these controls work across all of Search. `nosnippet` also removes the text snippet in ordinary web results, and `noindex` removes the page from Google entirely. Google offers no setting that only takes you out of AI Overviews.
+The catch is that these controls work across all of Search. `nosnippet` also removes the text snippet in ordinary web results, and `noindex` removes the page from Google entirely. To stay out of AI features only, Search Console has a [Search generative AI control](https://support.google.com/webmasters/answer/16908024). It covers AI Overviews, AI Mode and Discover's AI features together, not AI Overviews alone.
 
 **Google-Extended does not cover this.** Google's crawler documentation says the Google-Extended token governs whether your content may be used to train Gemini models and to ground answers in Gemini Apps and Vertex AI. It also says it "does not impact a site's inclusion in Google Search". Blocking it will not remove you from AI Overviews.
 

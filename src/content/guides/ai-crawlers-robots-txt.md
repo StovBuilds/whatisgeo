@@ -30,6 +30,8 @@ sources:
     url: "https://www.bing.com/webmasters/help/how-to-create-a-robots-txt-file-cb7c31ec"
   - label: "Bing Webmaster Blog: New options for webmasters to control usage of their content in Bing Chat (September 2023)"
     url: "https://blogs.bing.com/webmaster/september-2023/Announcing-new-options-for-webmasters-to-control-usage-of-their-content-in-Bing-Chat"
+  - label: "Search Console Help: Search generative AI control"
+    url: "https://support.google.com/webmasters/answer/16908024"
 faq:
   - q: "Does robots.txt stop AI crawlers?"
     a: "Only crawlers that choose to obey it. RFC 9309 says robots.txt rules are not a form of access authorisation, and some user-requested fetchers, such as Perplexity-User, say they generally ignore it. To actually refuse requests you need server, firewall or CDN rules."
@@ -38,7 +40,7 @@ faq:
   - q: "If I block GPTBot, will ChatGPT stop mentioning my site?"
     a: "Not according to OpenAI's documentation. Blocking GPTBot signals your content should not be used for training; ChatGPT search relies on OAI-SearchBot, which you control separately. Nobody can guarantee ChatGPT will mention you either way."
   - q: "Does blocking Google-Extended remove me from Google AI Overviews?"
-    a: "No. Google says Google-Extended does not affect inclusion in Google Search, and AI Overviews and AI Mode are part of Search. Google points to Googlebot rules and the nosnippet, data-nosnippet, max-snippet and noindex controls for those features."
+    a: "No. Google says Google-Extended does not affect inclusion in Google Search, and AI Overviews and AI Mode are part of Search. Google offers a Search generative AI control in Search Console to exclude a site from those features, and nosnippet, data-nosnippet, max-snippet and noindex to limit what is shown."
   - q: "How can I check whether AI bots are crawling my site?"
     a: "Search your server or CDN logs for the user-agent names the vendors document, and note which URLs they request. User-agent text can be faked, so check the request's IP address against the lists OpenAI, Anthropic and Perplexity publish."
 published: 2026-10-18
@@ -114,7 +116,7 @@ Perplexity publishes IP lists for both.
 
 **Google-Extended** is a robots.txt token, not a separate crawler: Google crawls with its usual user agents and reads the token as a control. It decides whether content Google crawls may be used to train future Gemini models and for grounding in Gemini Apps and Grounding with Google Search on Vertex AI. Google says it does not affect inclusion in Google Search and is not a ranking signal.
 
-AI Overviews and AI Mode are part of Search. Google's AI features guide says robots.txt rules for Googlebot are the control for Search crawling. To limit what Search shows from your pages, including in AI features, use `nosnippet`, `data-nosnippet`, `max-snippet` or `noindex`.
+AI Overviews and AI Mode are part of Search. Google's AI features guide says robots.txt rules for Googlebot are the control for Search crawling. To limit what Search shows from your pages, including in AI features, use `nosnippet`, `data-nosnippet`, `max-snippet` or `noindex`. To keep a whole site out of AI Overviews and AI Mode, use the [Search generative AI control](https://support.google.com/webmasters/answer/16908024) in Search Console.
 
 ### Microsoft Bing
 

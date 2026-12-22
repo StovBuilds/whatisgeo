@@ -18,6 +18,8 @@ sources:
     url: "https://arxiv.org/abs/2311.09735"
   - label: "Search Console Help: Generative AI performance report (Search)"
     url: "https://support.google.com/webmasters/answer/16984139"
+  - label: "Search Console Help: Search generative AI control"
+    url: "https://support.google.com/webmasters/answer/16908024"
 faq:
   - q: "Is there a way to rank in Google AI Overviews?"
     a: "Not in the sense of climbing to a position. Google says a page must be indexed and eligible to be shown with a snippet, and the site must be included in Search generative AI features in Search Console. Beyond that, nobody can guarantee inclusion."
@@ -26,7 +28,7 @@ faq:
   - q: "Do I need to rank on page one to be cited in an AI Overview?"
     a: "Google does not document that requirement. It says AI Overviews may use query fan-out, running related searches across subtopics, and can show a wider set of links than a classic search, so supporting links can differ from the top classic results."
   - q: "Can I stop my content appearing in AI Overviews?"
-    a: "Yes. Google says nosnippet, data-nosnippet, max-snippet and noindex control what is shown from your pages in Search, including AI features, but they also affect classic results. Blocking Google-Extended does not do it, because Google says that token does not affect inclusion in Search."
+    a: "Yes. Google says nosnippet, data-nosnippet, max-snippet and noindex control what is shown from your pages in Search, including AI features, but they also affect classic results. Search Console's Search generative AI control takes a site out of AI features only. Blocking Google-Extended does not do it, because Google says that token does not affect inclusion in Search."
   - q: "Do schema markup or llms.txt help me appear in AI Overviews?"
     a: "Google says structured data is not required for generative AI search, and you don't need AI text files such as llms.txt. It asks that any structured data you use matches the visible text."
 published: 2026-10-18
@@ -123,7 +125,7 @@ Google says AI is built into Search, so the controls for AI features are the nor
 | `max-snippet:[number]` | Sets a maximum snippet length. |
 | `noindex` | Keeps the page out of Google's index, and so out of Search entirely. |
 
-Google says "more restrictive permissions will limit how your content is featured in our AI experiences." These controls apply to Search as a whole, so `nosnippet` also removes your snippet from classic results. Make that trade deliberately.
+Google says "more restrictive permissions will limit how your content is featured in our AI experiences." These controls apply to Search as a whole, so `nosnippet` also removes your snippet from classic results. Make that trade deliberately. To leave Google's AI features without touching classic results, Search Console has a [Search generative AI control](https://support.google.com/webmasters/answer/16908024).
 
 Two further points from Google's documentation:
 

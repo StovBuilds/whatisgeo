@@ -30,11 +30,13 @@ sources:
     url: "https://seranking.com/position-tracking.html"
   - label: "Search Console Help: Generative AI performance report (Search)"
     url: "https://support.google.com/webmasters/answer/16984139"
+  - label: "Google Search Central: Identify Google Search traffic"
+    url: "https://developers.google.com/search/docs/monitor-debug/identify-google-search-traffic"
 faq:
   - q: "Can you see AI Overviews in Google Search Console?"
     a: "Yes. The generative AI performance report shows clicks, impressions and click-through rate for AI Overviews and AI Mode together, not AI Overviews alone. The traffic is also in the Performance report under the \"Web\" search type."
   - q: "How do you track traffic from AI Overviews in GA4?"
-    a: "You cannot isolate it in GA4 alone. Google Analytics Help says the Organic Search channel includes Google's AI Overviews and AI Mode, so those visits arrive as ordinary Google organic traffic."
+    a: "Mostly not in GA4 alone, except that Google tags UK clicks from its AI features with googsrc=ai-uk. Google Analytics Help says the Organic Search channel includes Google's AI Overviews and AI Mode, so those visits arrive as ordinary Google organic traffic."
   - q: "Do AI Overview clicks show up as organic search traffic?"
     a: "Yes. Search Console Help says clicking an external link in an AI Overview counts as a click, and GA4 puts AI Overviews and AI Mode in the Organic Search channel. They are excluded from GA4's AI Assistant channel."
   - q: "Do I need a paid tool to track AI Overviews?"
@@ -87,7 +89,7 @@ On variation, Google's documentation says responses differ between AI Mode and A
 
 **GA4.** Google Analytics Help defines the Organic Search channel as visits from non-ad links in organic search results, "including Google's AI Overviews and AI Mode". The AI Assistant channel, which covers referrals from tools such as ChatGPT, Gemini and Copilot, explicitly excludes AI Overviews and AI Mode. Google's guide to using Search Console and Analytics together identifies Google search visits by session source "google" and session medium "organic".
 
-So in GA4, an AI Overview click arrives as ordinary Google organic traffic, and the documentation describes no way to split it out. Any "AI Overviews traffic" figure from GA4 alone is an estimate.
+So in GA4, an AI Overview click arrives as ordinary Google organic traffic, with one exception: for users in the United Kingdom, Google [adds `googsrc=ai-uk`](https://developers.google.com/search/docs/monitor-debug/identify-google-search-traffic) to links in its generative AI features. That tag does not separate AI Overviews from AI Mode, so any "AI Overviews traffic" figure from GA4 alone is an estimate.
 
 Do not expect Search Console and GA4 to agree exactly. Google says clicks and sessions are calculated differently, and that what matters is that the general trends follow the same pattern.
 

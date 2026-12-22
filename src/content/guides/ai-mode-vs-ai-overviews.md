@@ -23,6 +23,8 @@ sources:
     url: "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers"
   - label: "Search Console Help: Generative AI performance report (Search)"
     url: "https://support.google.com/webmasters/answer/16984139"
+  - label: "Search Console Help: Search generative AI control"
+    url: "https://support.google.com/webmasters/answer/16908024"
 faq:
   - q: "What is the difference between AI Mode and AI Overviews?"
     a: "An AI Overview is a summary Google shows on some results pages when its systems judge it useful. AI Mode is a separate experience that people open themselves, where they ask a question and keep asking follow-ups. Google's guidance for site owners is the same for both."
@@ -33,7 +35,7 @@ faq:
   - q: "Do I need to optimise differently for AI Mode and AI Overviews?"
     a: "No. Google says specific optimisation isn't required for either, and the same foundational SEO practices apply. A page needs to be indexed and eligible to show with a snippet, on a site included in Search generative AI features, and even then Google does not guarantee it will appear."
   - q: "Can I turn off AI Mode or AI Overviews?"
-    a: "Searchers cannot switch AI Overviews off, but Google's Web filter shows only text links. Site owners can use nosnippet, max-snippet, data-nosnippet or noindex to limit what both features use, though these also affect ordinary results. Blocking Google-Extended does not affect Search."
+    a: "Searchers cannot switch AI Overviews off, but Google's Web filter shows only text links. Site owners can use nosnippet, max-snippet, data-nosnippet or noindex to limit what both features use, though these also affect ordinary results. To leave AI features without that, there is a Search generative AI control in Search Console. Blocking Google-Extended does not affect Search."
 published: 2026-10-18
 updated: 2026-12-10
 status: "published"
@@ -71,7 +73,7 @@ Search Central says both features "may use a 'query fan-out' technique", which m
 
 Eligibility is the same for both. To be eligible as a supporting link in either feature, Google says a page "must be indexed and eligible to be shown in Google Search with a snippet", and the site [must be included in Search generative AI features](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) in Search Console, which is the default. Eligibility is the minimum. It does not mean a page will be shown.
 
-Snippet controls apply to both as well. Google's robots meta tag documentation says `nosnippet` also prevents content "from being used as a direct input for AI Overviews and AI Mode", and `max-snippet` limits how much content may be used as that input. Both rules also change how the page appears in ordinary results, so check before you add one for an unrelated reason.
+Snippet controls apply to both as well. Google's robots meta tag documentation says `nosnippet` also prevents content "from being used as a direct input for AI Overviews and AI Mode", and `max-snippet` limits how much content may be used as that input. Both rules also change how the page appears in ordinary results, so check before you add one for an unrelated reason. To stay out of both features without changing ordinary results, use the [Search generative AI control](https://support.google.com/webmasters/answer/16908024) in Search Console.
 
 ## What Google says may differ
 

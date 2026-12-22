@@ -36,6 +36,8 @@ sources:
     url: "https://support.google.com/webmasters/answer/16984139"
   - label: "Google Search Central Blog: Introducing Search Generative AI performance reports in Search Console"
     url: "https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports"
+  - label: "Search Console Help: Search generative AI control"
+    url: "https://support.google.com/webmasters/answer/16908024"
 faq:
   - q: "Do Google AI Overviews reduce clicks to websites?"
     a: "Every study we checked finds fewer clicks on searches where an AI Overview appears. The only randomised experiment we found measured 39.8% fewer outbound organic clicks on those searches. Google says overall click volume has been relatively stable, and none of these studies predicts what happens to a particular site."
@@ -124,7 +126,7 @@ If the pattern points to AI Overviews, these are sensible steps (our recommendat
 
 - **Look at value, not only clicks.** Google's own guide suggests tracking conversions and time on site in a tool such as Google Analytics. A smaller number of visits that convert may matter more than the raw count.
 - **Make sure you can be cited.** Google says a page must be indexed and eligible to show with a snippet to appear in AI Overviews, and the site must be included in Search generative AI features in Search Console. [How to rank in Google AI Overviews](/how-to-rank-in-google-ai-overviews/) covers the rest.
-- **Think before opting out.** Snippet controls such as nosnippet limit what Google can show, and they also limit how your page appears in search results generally.
+- **Think before opting out.** Snippet controls such as nosnippet limit what Google can show, and they also limit how your page appears in search results generally. The [Search generative AI control](https://support.google.com/webmasters/answer/16908024) in Search Console affects AI features only.
 - **Look at which content still earns clicks.** Define Media Group found breaking news held up for its publishers while evergreen content fell. That finding applies to news sites, but the habit of checking which content types are holding up applies to any site.
 
 Nobody can guarantee a click or a citation in an AI Overview, and any promise of a recovery should be treated with suspicion.
