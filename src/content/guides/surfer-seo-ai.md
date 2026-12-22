@@ -30,8 +30,8 @@ sources:
     url: "https://developers.google.com/search/docs/fundamentals/using-gen-ai-content"
   - label: "Google Search Central: Spam policies for Google web search (scaled content abuse)"
     url: "https://developers.google.com/search/docs/essentials/spam-policies"
-  - label: "Google Search Central: AI features and your website"
-    url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Google Search Central: Optimizing your website for generative AI features on Google Search"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
   - label: "Aggarwal et al., GEO: Generative Engine Optimization (KDD 2024, arXiv 2311.09735)"
     url: "https://arxiv.org/abs/2311.09735"
 faq:

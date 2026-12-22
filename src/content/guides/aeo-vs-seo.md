@@ -9,8 +9,6 @@ ours:
   - product: "visibilitytoai"
     why: "Once the groundwork is done, it shows whether ChatGPT, Claude, Gemini and Perplexity actually name and cite you for your buyers' questions."
 sources:
-  - label: "Google Search Central: AI features and your website"
-    url: "https://developers.google.com/search/docs/appearance/ai-features"
   - label: "Google Search Central: Optimizing your website for generative AI features on Google Search"
     url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
   - label: "OpenAI: Overview of OpenAI crawlers"
@@ -23,6 +21,8 @@ sources:
     url: "https://www.rfc-editor.org/rfc/rfc9309"
   - label: "Aggarwal et al., GEO: Generative Engine Optimization (KDD 2024)"
     url: "https://arxiv.org/abs/2311.09735"
+  - label: "Google Search Central Blog: Top ways to ensure your content performs well in AI experiences on Search (May 2025)"
+    url: "https://developers.google.com/search/blog/2025/05/succeeding-in-ai-search"
 faq:
   - q: "What is the difference between SEO and AEO?"
     a: "SEO is the wider work of making a site findable, useful and credible in search. AEO is a looser label for making pages easy for answer engines to quote or name. They share most of their foundations."
@@ -56,7 +56,7 @@ SEO is the broader discipline. It covers technical access, so search engines can
 
 Most of the work. An answer engine cannot quote a page it cannot reach, and a page that is not indexed will not surface in a search feature. Clear writing helps a human reader and a summarising system alike. Consistent facts help everywhere.
 
-Google says this directly about its own AI features (documented behaviour). Its Search Central page on AI features states that "The best practices for SEO remain relevant for AI features in Google Search" and that "There are no additional requirements to appear in AI Overviews or AI Mode, nor other special optimizations necessary." To be eligible as a supporting link, "a page must be indexed and eligible to be shown in Google Search with a snippet."
+Google says this directly about its own AI features (documented behaviour). Its guide to generative AI features states that "The best practices for SEO continue to be relevant" and that optimising for generative AI search is "still SEO". To be eligible, "a page must be indexed and eligible to be shown in Google Search with a snippet", and the site "must be included in Search generative AI features in Search Console".
 
 So if your SEO foundations are weak, an AEO layer on top will not rescue them. For the closely related comparison, see [GEO vs SEO](/guide/#geo-vs-seo).
 
@@ -94,7 +94,7 @@ OpenAI says its settings are independent: a site can allow OAI-SearchBot to appe
 Google's guide to optimising for generative AI features on Google Search is the most direct statement we have found from any platform on this subject. Among other things, it says:
 
 - You do not need new machine readable files, "AI text files, markup, or Markdown" to appear in Google Search, and Google Search itself does not use them.
-- "Structured data isn't required for generative AI search, and there's no special schema.org markup you need to add." Google still recommends structured data for rich result eligibility, and its AI features page asks that structured data matches the visible text on the page.
+- "Structured data isn't required for generative AI search, and there's no special schema.org markup you need to add." Google still recommends structured data for rich result eligibility, and its May 2025 post on AI experiences asks that structured data matches the visible content.
 - "There's no requirement to break your content into tiny pieces for AI to better understand it."
 - Prioritise "effective SEO strategies" over what it calls "AEO/GEO hacks", and "Be wary of third-party tools that promise ranking success or claim to use 'internal' Google metrics."
 
@@ -116,7 +116,7 @@ They also state their limits: the methods "may need to adapt over time" as engin
 
 This checklist is our recommendation, with no guarantee attached.
 
-1. Check your key pages are indexed and can show a snippet, which is Google's stated condition. Look for stray `noindex` or `nosnippet` tags.
+1. Check your key pages are indexed and can show a snippet, and that your site is not excluded from Google's AI features in Search Console. Look for stray `noindex` or `nosnippet` tags.
 2. Read your robots.txt and confirm it is not blocking crawlers you want, such as OAI-SearchBot, PerplexityBot or Claude-SearchBot.
 3. Rewrite the headings on your most important pages as the questions buyers ask, with a direct answer in the first sentence or two beneath.
 4. Keep facts consistent across your site and your external profiles: names, descriptions, locations, what you offer.

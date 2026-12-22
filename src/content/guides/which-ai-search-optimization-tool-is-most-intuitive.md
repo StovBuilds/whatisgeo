@@ -14,8 +14,10 @@ sources:
     url: "https://www.semrush.com/kb/1493-ai-toolkit"
   - label: "Ahrefs: Brand Radar"
     url: "https://ahrefs.com/brand-radar"
-  - label: "Google Search Central: AI features and your website"
-    url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Google Search Central: Optimizing your website for generative AI features on Google Search"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+  - label: "Google: AI Overviews and AI Mode in Search (May 2025)"
+    url: "https://search.google/pdf/google-about-AI-overviews-AI-Mode.pdf"
 faq:
   - q: "Which AI search optimisation tool is the easiest to use?"
     a: "We did not find an independent usability ranking, so we cannot name one honestly. Run the same task list on two or three tools and let your own scores decide."
@@ -74,7 +76,7 @@ Keep the list the same for every tool.
 | Export | Get the data out | Whether you get rows (date, engine, prompt, answer) or only charts and screenshots |
 | Explain it | Tell a colleague what the tool found in two sentences | If you can't, the report isn't doing its job |
 
-The repeat check matters because AI answers are not fixed. Google, for example, says AI Mode and AI Overviews "may use different models and techniques, so the set of responses and links they show will vary." A tool that hides that variation behind one number is easier to read but tells you less. Our guide to [how to measure AI visibility](/how-to-measure-ai-visibility/) explains why repeat runs matter.
+The repeat check matters because AI answers are not fixed. Google, for example, says "a different set of responses and links will likely appear" in AI Mode and AI Overviews for the same query. A tool that hides that variation behind one number is easier to read but tells you less. Our guide to [how to measure AI visibility](/how-to-measure-ai-visibility/) explains why repeat runs matter.
 
 ## What differs by kind of tool: add-ons to an SEO suite, dedicated trackers, and doing it by hand
 

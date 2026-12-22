@@ -13,8 +13,8 @@ sources:
     url: "https://arxiv.org/abs/2311.09735"
   - label: "Aggarwal et al., GEO: Generative Engine Optimization (full paper, v3)"
     url: "https://arxiv.org/html/2311.09735v3"
-  - label: "Google Search Central: AI features and your website"
-    url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Google Search Central: Optimizing your website for generative AI features on Google Search"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
   - label: "OpenAI: Overview of OpenAI crawlers"
     url: "https://developers.openai.com/api/docs/bots"
   - label: "Perplexity: Perplexity crawlers"
@@ -66,7 +66,7 @@ The word has since spread well beyond academia, and plenty of agencies use it lo
 
 Different systems work differently, so we only describe what the platforms themselves document.
 
-**Google AI Overviews and AI Mode** are built on Google Search. Google's documentation says that to be shown as a supporting link, "a page must be indexed and eligible to be shown in Google Search with a snippet". It also says the site must be included in Search generative AI features in Search Console. According to the same page, there is no special schema.org structured data to add and no need for new machine readable or AI text files. Both features may use "query fan-out", which means running several related searches across subtopics to build one response. Google also says plainly that "Indexing and serving isn't guaranteed."
+**Google AI Overviews and AI Mode** are built on Google Search. Google's documentation says that to be shown as a supporting link, "a page must be indexed and eligible to be shown in Google Search with a snippet". It also says the site must be included in Search generative AI features in Search Console. According to the same page, there is no special schema.org structured data to add and no need for new machine readable or AI text files. Both features may use "query fan-out", which means running several related searches across subtopics to build one response. Google also says plainly that "Indexing and serving aren't guaranteed."
 
 **OpenAI, Perplexity and Anthropic** each document separate crawlers for separate jobs:
 

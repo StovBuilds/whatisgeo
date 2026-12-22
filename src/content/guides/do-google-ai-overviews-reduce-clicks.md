@@ -24,8 +24,8 @@ sources:
     url: "https://www.definemg.com/breaking-news-thrives-in-the-age-of-ai/"
   - label: "Search Engine Land: Google AI Overviews cut search clicks 42%: Report"
     url: "https://searchengineland.com/google-ai-overviews-cut-search-clicks-report-471497"
-  - label: "Google Search Central: AI features and your website"
-    url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Google Search Central: Optimizing your website for generative AI features on Google Search"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
   - label: "Google: AI in Search is driving more queries and higher quality clicks (Liz Reid, 6 August 2025)"
     url: "https://blog.google/products/search/ai-search-driving-more-queries-higher-quality-clicks/"
   - label: "Search Engine Land: Google says AI Search features send billions of clicks to websites each week"
@@ -38,6 +38,8 @@ sources:
     url: "https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports"
   - label: "Search Console Help: Search generative AI control"
     url: "https://support.google.com/webmasters/answer/16908024"
+  - label: "Google Search Central Blog: Top ways to ensure your content performs well in AI experiences on Search (May 2025)"
+    url: "https://developers.google.com/search/blog/2025/05/succeeding-in-ai-search"
 faq:
   - q: "Do Google AI Overviews reduce clicks to websites?"
     a: "Every study we checked finds fewer clicks on searches where an AI Overview appears. The only randomised experiment we found measured 39.8% fewer outbound organic clicks on those searches. Google says overall click volume has been relatively stable, and none of these studies predicts what happens to a particular site."
@@ -89,7 +91,7 @@ Time matters as well. Ahrefs' own estimate moved from 34.5% to 58% between its t
 
 These are Google's own claims about its own product, and they are labelled as such here.
 
-- In its Search Central guide to AI features, Google says that when people click from results pages with AI Overviews, "these clicks are higher quality (meaning, users are more likely to spend more time on the site)."
+- In a May 2025 Search Central post, Google says that when people click from results pages with AI Overviews, "these clicks are higher quality, where users are more likely to spend more time on the site."
 - In August 2025, Google's head of Search, Liz Reid, wrote that total organic click volume from Google Search to websites had been "relatively stable year-over-year" and that Google was sending slightly more quality clicks, defined as clicks where users do not quickly click back. The same post called third-party reports of dramatic declines inaccurate and "often based on flawed methodologies". It also said traffic was shifting, with some sites losing and others gaining.
 - Google's Nick Fox later said Google sends "billions of clicks to websites every week through AI features in Search alone", as reported by Search Engine Land, which noted that Google has not shared the click data behind it.
 
@@ -124,7 +126,7 @@ Work out the cause first. If rankings fell, that is an SEO problem to fix before
 
 If the pattern points to AI Overviews, these are sensible steps (our recommendations):
 
-- **Look at value, not only clicks.** Google's own guide suggests tracking conversions and time on site in a tool such as Google Analytics. A smaller number of visits that convert may matter more than the raw count.
+- **Look at value, not only clicks.** Google's May 2025 post suggests looking at conversions and engagement, not only clicks. A smaller number of visits that convert may matter more than the raw count.
 - **Make sure you can be cited.** Google says a page must be indexed and eligible to show with a snippet to appear in AI Overviews, and the site must be included in Search generative AI features in Search Console. [How to rank in Google AI Overviews](/how-to-rank-in-google-ai-overviews/) covers the rest.
 - **Think before opting out.** Snippet controls such as nosnippet limit what Google can show, and they also limit how your page appears in search results generally. The [Search generative AI control](https://support.google.com/webmasters/answer/16908024) in Search Console affects AI features only.
 - **Look at which content still earns clicks.** Define Media Group found breaking news held up for its publishers while evergreen content fell. That finding applies to news sites, but the habit of checking which content types are holding up applies to any site.

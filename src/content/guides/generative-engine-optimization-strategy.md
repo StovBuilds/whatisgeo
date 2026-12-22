@@ -12,8 +12,8 @@ ours:
     why: "If your strategy puts entity information first, it gives you an open, AI-readable profile that sets out your business details in one place."
 related: ["how-to-measure-ai-visibility","ai-visibility-audit","how-to-improve-ai-visibility","ai-crawlers-robots-txt","geo-vs-seo"]
 sources:
-  - label: "Google Search Central: AI features and your website"
-    url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Google Search Central: Optimizing your website for generative AI features on Google Search"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
   - label: "OpenAI: Overview of OpenAI crawlers"
     url: "https://platform.openai.com/docs/bots"
   - label: "Perplexity: Perplexity crawlers"
@@ -28,6 +28,8 @@ sources:
     url: "https://arxiv.org/html/2311.09735v3"
   - label: "Search Console Help: Generative AI performance report (Search)"
     url: "https://support.google.com/webmasters/answer/16984139"
+  - label: "Google Search Central Blog: Top ways to ensure your content performs well in AI experiences on Search (May 2025)"
+    url: "https://developers.google.com/search/blog/2025/05/succeeding-in-ai-search"
 faq:
   - q: "What is a generative engine optimisation strategy?"
     a: "It is a short set of written decisions: which buyer questions matter, which AI platforms your buyers use, what you will fix first and how you will check progress. It comes before the tasks, and it cannot guarantee inclusion in AI answers because nobody can."
@@ -89,14 +91,14 @@ The decision is which of these you allow, made on purpose. Blocking a training c
 
 Remember what robots.txt can and cannot do. RFC 9309, the standard behind it, describes rules that crawlers "are requested to honor" and says they "are not a form of access authorization" (documented). Treat the file as a statement of your wishes and never as a security control.
 
-On the Google side, Google lists checking that crawling is allowed in robots.txt and by any CDN or hosting infrastructure among its SEO fundamentals (documented). A firewall rule can shut a crawler out as surely as robots.txt can.
+On the Google side, Google asks for content to be crawlable (documented). A firewall rule can shut a crawler out as surely as robots.txt can.
 
 ## Choose where to put effort: content, entity and third-party mentions
 
 You cannot do everything at once, so split effort across three places and decide the order:
 
 - **Your own content:** the pages you control, starting with those that answer your highest-value buyer questions.
-- **Your entity information:** the facts about who you are, what you do and where, stated the same way on your site, your profiles and your structured data. Google's list of SEO fundamentals includes keeping Business Profile and Merchant Center information up to date and making sure structured data matches the visible text on the page (documented).
+- **Your entity information:** the facts about who you are, what you do and where, stated the same way on your site, your profiles and your structured data. Google's May 2025 post on AI experiences asks for up-to-date Business Profile and Merchant Center information and structured data that matches the visible content (documented).
 - **Third-party mentions:** what other sites, directories and reviews say about you. The platforms do not document how much this affects their answers, so treat it as a recommendation.
 
 **Research.** Aggarwal et al., "GEO: Generative Engine Optimization" (KDD 2024), tested content changes on GEO-bench, a benchmark of 10,000 queries, using a generative engine they built from the top five Google results plus a language model, and also ran tests on Perplexity.ai. Adding citations, quotations and statistics performed best on their visibility measures, with the abstract reporting gains of up to 40%, while keyword stuffing did poorly, and the effect varied across domains. These are the paper's own metrics in a test setup. Read the study as a sign that clear, well-sourced content helped in that setting; it does not forecast results for your site.

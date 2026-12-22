@@ -12,8 +12,8 @@ ours:
     why: "If Step 5 turns up wrong facts about your business, it gives you an open, AI-readable profile that sets out your details in one place."
 related: ["what-is-ai-visibility","how-to-rank-in-chatgpt","how-to-rank-in-google-ai-overviews"]
 sources:
-  - label: "Google Search Central: AI features and your website"
-    url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Google Search Central: Optimizing your website for generative AI features on Google Search"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
   - label: "OpenAI: Overview of OpenAI crawlers"
     url: "https://platform.openai.com/docs/bots"
   - label: "Perplexity: Perplexity crawlers"
@@ -30,6 +30,10 @@ sources:
     url: "https://arxiv.org/html/2311.09735v3"
   - label: "Search Console Help: Generative AI performance report (Search)"
     url: "https://support.google.com/webmasters/answer/16984139"
+  - label: "Google: AI Overviews and AI Mode in Search (May 2025)"
+    url: "https://search.google/pdf/google-about-AI-overviews-AI-Mode.pdf"
+  - label: "Google Search Central: Control how your content is used for generative AI at Google"
+    url: "https://developers.google.com/search/docs/fundamentals/gen-ai-controls"
 faq:
   - q: "What is an AI visibility audit?"
     a: "It is a one-off check of whether AI crawlers and search indexes can reach your site, what AI answers say about you for real buyer questions, and which sources those answers cite. It is a snapshot taken on particular dates, done by hand or with a tool."
@@ -87,7 +91,7 @@ Keep in mind what robots.txt is. RFC 9309, the standard, says its rules "are not
 
 Then check four more things:
 
-1. **Firewalls and CDNs.** Google's AI features page lists making sure crawling is allowed "by any CDN or hosting infrastructure" as well as in robots.txt, and Perplexity's crawler page explains how to allow its bots through a web application firewall (documented). Look at your bot-protection settings as well as robots.txt.
+1. **Firewalls and CDNs.** Google's guide to generative AI features asks for crawlable content, and Perplexity's crawler page explains how to allow its bots through a web application firewall (documented). Look at your bot-protection settings as well as robots.txt.
 2. **Rendering.** Bing advises against hiding critical content behind client-side rendering and says content that cannot be reliably rendered may not be indexed or selected for grounding; Google advises making important content available in textual form (documented). Fetch the raw HTML of your key pages and check the main text is there.
 3. **Indexing.** Confirm your important pages are indexed in Google Search Console and Bing Webmaster Tools (recommendation, building on the documented indexing requirement above).
 4. **Meta directives.** Google says `nosnippet`, `data-nosnippet`, `max-snippet` and `noindex` limit what is shown from your pages in Search. Bing says `NOARCHIVE` stops content being used in Copilot responses and `NOCACHE` limits Copilot to the URL, title and snippet (documented). Make sure any of these on your key pages are there on purpose.
@@ -108,7 +112,7 @@ Include all three. Showing up when someone types your name says little about whe
 
 ## Step 3: Run the prompts and record what comes back
 
-Put every prompt to every platform you care about, and run each one more than once (recommendation). Answers vary, so one run proves little. Google's own documentation says AI Overviews and AI Mode may use different models and techniques, so the responses and links they show will vary, and that AI Overviews often do not appear at all (documented). The GEO researchers averaged their experiments over five random seeds to reduce variance (research). That was their lab setup and sets no target for you; it does show why repeat runs matter.
+Put every prompt to every platform you care about, and run each one more than once (recommendation). Answers vary, so one run proves little. Google's own documentation says AI Mode and AI Overviews are likely to show different responses and links for the same query, and that AI Overviews do not appear on every query (documented). The GEO researchers averaged their experiments over five random seeds to reduce variance (research). That was their lab setup and sets no target for you; it does show why repeat runs matter.
 
 Log the conditions for every run (recommendation): date, platform, logged in or not, location, and the model or mode used. Answers can differ with these, and without the log you cannot tell a real change from a different setup.
 
@@ -138,7 +142,7 @@ If Google matters to you, look at Search Console as well. Google says traffic fr
 
 Read every description against the facts. Is your name right? What you sell, where you work, who you serve, your prices if mentioned, whether you are still trading?
 
-Mark each mismatch, then trace it (recommendation). Errors often come from an old page, a stale directory listing or an outdated article, so check the sources from Step 4. A wrong fact and the page feeding it are often the same finding. Google's AI features page also advises keeping your Merchant Center and Business Profile information up to date (documented).
+Mark each mismatch, then trace it (recommendation). Errors often come from an old page, a stale directory listing or an outdated article, so check the sources from Step 4. A wrong fact and the page feeding it are often the same finding. Google's guide to generative AI features also points to Merchant Center and Business Profiles (documented).
 
 Record vague answers as vague rather than wrong. The difference matters when you prioritise.
 

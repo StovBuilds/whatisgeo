@@ -7,8 +7,8 @@ metaDescription: "AI Overviews add a summary to some Google results; AI Mode is 
 category: "compare"
 related: ["google-ai-mode-seo","what-are-google-ai-overviews","how-to-rank-in-google-ai-overviews","how-to-track-ai-overviews"]
 sources:
-  - label: "Google Search Central: AI features and your website"
-    url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Google Search Central: Optimizing your website for generative AI features on Google Search"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
   - label: "Google Search Help: AI Overviews in Google Search"
     url: "https://support.google.com/websearch/answer/14901683"
   - label: "Google Search Help: AI Mode in Google Search"
@@ -31,9 +31,9 @@ faq:
   - q: "Is Google AI Overview just Gemini?"
     a: "No. Google says AI Overviews use a customised Gemini model that works alongside its existing Search systems, such as ranking and the Knowledge Graph. AI Mode uses a custom version of Gemini too, but both are features of Google Search and are separate from the Gemini app."
   - q: "Do AI Mode and AI Overviews show the same sources?"
-    a: "Not necessarily. Google says the two may use different models and techniques, so the responses and links they show will vary, and that a different set of links will likely appear for the same query."
+    a: "Not necessarily. Google says AI Mode uses more advanced models and techniques than AI Overviews, so a different set of links will likely appear for the same query."
   - q: "Do I need to optimise differently for AI Mode and AI Overviews?"
-    a: "No. Google says specific optimisation isn't required for either, and the same foundational SEO practices apply. A page needs to be indexed and eligible to show with a snippet, on a site included in Search generative AI features, and even then Google does not guarantee it will appear."
+    a: "No. Google says optimising for either is still SEO, and the same foundational practices apply. A page needs to be indexed and eligible to show with a snippet, on a site included in Search generative AI features, and even then Google does not guarantee it will appear."
   - q: "Can I turn off AI Mode or AI Overviews?"
     a: "Searchers cannot switch AI Overviews off, but Google's Web filter shows only text links. Site owners can use nosnippet, max-snippet, data-nosnippet or noindex to limit what both features use, though these also affect ordinary results. To leave AI features without that, there is a Search generative AI control in Search Console. Blocking Google-Extended does not affect Search."
 published: 2026-10-18
@@ -55,11 +55,11 @@ The real difference is how people arrive. An AI Overview appears by itself on a 
 | nosnippet and max-snippet | Apply | Apply |
 | Search Console | In Web totals and the generative AI report | In Web totals and the generative AI report |
 
-Google's Search Central guide calls these two features "AI features" in Search, and it gives site owners a single set of advice for both.
+Google's Search Central guide calls these two "generative AI features" on Google Search, and it gives site owners a single set of advice for both.
 
 ## Where each one appears and how people reach it
 
-An AI Overview is something that happens to a search. Google's Help page describes it as "an AI-generated snapshot with key information and links to dig deeper", shown "when our systems determine that generative AI can be especially helpful". Search Central adds that AI Overviews are only shown when they are additive to classic Search, "and as such, often don't trigger." The searcher does not ask for one.
+An AI Overview is something that happens to a search. Google's Help page describes it as "an AI-generated snapshot with key information and links to dig deeper", shown "when our systems determine that generative AI can be especially helpful". Google's longer document on the two features adds that AI Overviews "won't appear on every query". The searcher does not ask for one.
 
 AI Mode is somewhere a search goes. Google's AI Mode Help page lists three ways in: go to google.com/ai, type a question on google.com and tap AI Mode, or tap AI Mode on the Google app's home screen. From there people ask follow-up questions in an "Ask anything" bar.
 
@@ -69,7 +69,7 @@ For each feature in more depth, see [what are Google AI Overviews](/what-are-goo
 
 ## What the two share: query fan-out, links and eligibility
 
-Search Central says both features "may use a 'query fan-out' technique", which means issuing multiple related searches across subtopics and data sources to build a response. AI Mode's Help page describes it in plain terms: it divides your question into subtopics and searches for each one simultaneously. In practice your page could be found for a sub-question the searcher never typed. The [how it works](/guide/#how-it-works) section of our main guide covers this retrieval step in more detail.
+Search Central says both features may use "query fan-out", a set of related searches run at the same time to fetch more results for a response. AI Mode's Help page describes it in plain terms: it divides your question into subtopics and searches for each one simultaneously. In practice your page could be found for a sub-question the searcher never typed. The [how it works](/guide/#how-it-works) section of our main guide covers this retrieval step in more detail.
 
 Eligibility is the same for both. To be eligible as a supporting link in either feature, Google says a page "must be indexed and eligible to be shown in Google Search with a snippet", and the site [must be included in Search generative AI features](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) in Search Console, which is the default. Eligibility is the minimum. It does not mean a page will be shown.
 
@@ -77,9 +77,9 @@ Snippet controls apply to both as well. Google's robots meta tag documentation s
 
 ## What Google says may differ
 
-Search Central puts it in one sentence: "AI Mode and AI Overviews may use different models and techniques, so the set of responses and links they show will vary." Google's longer document on the two features goes further. Because AI Mode uses more advanced models and novel techniques, "a different set of responses and links will likely appear for the same query."
+Google's longer document on the two features is direct. Because AI Mode uses more advanced models and novel techniques, "a different set of responses and links will likely appear for the same query."
 
-Google also describes different jobs. AI Overviews help people "get to the gist" of a topic quickly. AI Mode is meant for queries that need "further exploration, reasoning, or complex comparisons." Google does not publish a mapping that predicts which links each feature will choose, so treat anyone claiming precise knowledge of the gap as working from their own observations.
+Google also describes different jobs. AI Overviews help people "get to the gist" of a topic quickly. AI Mode is meant for queries that need "further exploration, reasoning, or comparisons". Google does not publish a mapping that predicts which links each feature will choose, so treat anyone claiming precise knowledge of the gap as working from their own observations.
 
 ## Are AI Overviews and AI Mode just Gemini?
 
@@ -95,7 +95,7 @@ If you read such a study, check four things before acting on it: how many querie
 
 ## Do you need a different strategy for each?
 
-No. Google says "specific optimization isn't required for AI Overviews and AI Mode" and that the same foundational SEO practices apply. Its list includes allowing crawling in robots.txt and at your CDN or host, internal links, a good page experience, important content in text form, structured data that matches the visible text, and an up-to-date Merchant Center and Business Profile where relevant.
+No. Google says optimising for these features is "still SEO" and that you don't need to write in a specific way for them. Its list includes keeping content crawlable, a good page experience, less duplicate content, and Merchant Center and Business Profile details where relevant.
 
 One idea is worth designing around, and this is our recommendation, not a Google rule. Since both features may fan a query out into subtopics, cover the follow-up questions a topic naturally raises on a page, instead of only the headline query. [How to rank in Google AI Overviews](/how-to-rank-in-google-ai-overviews/) sets out the steps, and they apply to AI Mode too. Nothing you do can guarantee a place in either feature.
 

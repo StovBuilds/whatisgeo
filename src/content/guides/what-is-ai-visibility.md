@@ -11,8 +11,8 @@ ours:
   - product: "hilyt"
     why: "If AI tools describe your business wrongly, it gives you an open, AI-readable profile that sets out your facts in one place."
 sources:
-  - label: "Google Search Central: AI features and your website"
-    url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Google Search Central: Optimizing your website for generative AI features on Google Search"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
   - label: "OpenAI: Overview of OpenAI crawlers"
     url: "https://platform.openai.com/docs/bots"
   - label: "Perplexity: Perplexity crawlers"
@@ -27,6 +27,8 @@ sources:
     url: "https://www.rfc-editor.org/rfc/rfc9309"
   - label: "Search Console Help: Generative AI performance report (Search)"
     url: "https://support.google.com/webmasters/answer/16984139"
+  - label: "Google: AI Overviews and AI Mode in Search (May 2025)"
+    url: "https://search.google/pdf/google-about-AI-overviews-AI-Mode.pdf"
 faq:
   - q: "What does AI visibility mean?"
     a: "It means whether AI answer tools such as ChatGPT, Perplexity, Claude and Google's AI features bring up your business when people ask relevant questions, and whether what they say is right. It is easiest to judge in three parts: are you named, are you linked as a source, and are you described accurately."
@@ -74,7 +76,7 @@ SEO still matters. Google's documentation says that to be eligible as a supporti
 
 ## Why AI visibility is hard to pin down
 
-Google says AI Overviews and AI Mode may use different models and techniques, so the responses and links they show will vary, and that AI Overviews only appear when Google's systems judge them useful, so they often do not trigger. That is a documented reason why one result tells you little.
+Google says AI Mode is likely to show different responses and links from AI Overviews, and that AI Overviews do not appear on every query. That is a documented reason why one result tells you little.
 
 Beyond Google, our working assumption (a recommendation, not a documented rule) is that answers can change between runs, between platforms and when the wording changes. A single screenshot from one tool on one day is an anecdote. Treat AI visibility as a pattern you build up over many questions, tools and dates. Anyone promising a precise, stable figure is claiming more certainty than the thing being measured allows. For how to track it over time, see [measuring progress](/guide/#measurement).
 
@@ -84,7 +86,7 @@ These are three different kinds of evidence. Bad advice often starts when they g
 
 ### Documented by the platforms
 
-- **Google:** pages must be indexed and eligible for a snippet, and the site included in Search generative AI features. Robots.txt rules for Googlebot control crawling for Search, including its AI features. A separate token, Google-Extended, limits training and grounding in some of Google's other systems.
+- **Google:** pages must be indexed and eligible for a snippet, and the site included in Search generative AI features. Googlebot access covers Search, including its AI features. A separate token, Google-Extended, limits training and grounding in some of Google's other systems.
 - **OpenAI:** OAI-SearchBot is for search. Sites that opt out of it will not be shown in ChatGPT search answers, though they can still appear as navigational links. GPTBot crawls content that may be used for training, and each setting is independent. ChatGPT-User handles certain user-initiated actions, and OpenAI says robots.txt rules may not apply to it.
 - **Perplexity:** PerplexityBot surfaces and links sites in Perplexity search results, and Perplexity says it is not used to crawl content for AI foundation models. Perplexity-User fetches pages when a user asks a question, and because a user requested the fetch it generally ignores robots.txt.
 - **Anthropic:** ClaudeBot collects content that may be used for training. Claude-User fetches pages when people ask Claude questions. Claude-SearchBot indexes content to improve search results. Anthropic says its bots honour robots.txt, and that blocking Claude-User or Claude-SearchBot may reduce your visibility in user searches.

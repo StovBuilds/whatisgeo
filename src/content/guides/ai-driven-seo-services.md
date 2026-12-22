@@ -16,8 +16,8 @@ sources:
     url: "https://developers.google.com/search/docs/fundamentals/using-gen-ai-content"
   - label: "Google Search Central Blog: Google Search's guidance about AI-generated content (February 2023)"
     url: "https://developers.google.com/search/blog/2023/02/google-search-and-ai-content"
-  - label: "Google Search Central: AI features and your website"
-    url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Google Search Central: Optimizing your website for generative AI features on Google Search"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
   - label: "Aggarwal et al., GEO: Generative Engine Optimization (KDD 2024)"
     url: "https://arxiv.org/abs/2311.09735"
 faq:
@@ -130,6 +130,6 @@ If the proposal covers crawler access, check each platform's own documentation a
 
 ## When you may not need a service at all
 
-Sometimes the honest answer is that you do not need one. Google says the same SEO fundamentals apply to its AI features: crawling allowed in robots.txt, content findable through internal links, important content in text form, and structured data that matches what is on the page. If your site is small, your offer is clear and someone on the team can write well, doing these basics yourself may go further than a retainer.
+Sometimes the honest answer is that you do not need one. Google says the same SEO fundamentals apply to its AI features: content that can be crawled, a good page experience and little duplicate content. If your site is small, your offer is clear and someone on the team can write well, doing these basics yourself may go further than a retainer.
 
 A service is worth paying for when you lack the time, skills or capacity and can name the specific gap. If you cannot name the gap, you may be paying for reassurance more than for work.

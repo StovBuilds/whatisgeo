@@ -15,8 +15,8 @@ sources:
     url: "https://blog.google/products/ads-commerce/google-search-ai-brand-discovery/"
   - label: "Accelerate with Google: Ads in AI Mode"
     url: "https://business.google.com/us/accelerate/announcements/ads-in-ai-mode/"
-  - label: "Google Search Central: AI features and your website"
-    url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Google Search Central: Optimizing your website for generative AI features on Google Search"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
 faq:
   - q: "Are there ads in Google AI Overviews?"
     a: "Yes. Google Ads Help says ads can show above, below or within AI Overviews. Ads inside the overview are limited to English in a named list of countries, and Google says they carry a \"Sponsored\" label."

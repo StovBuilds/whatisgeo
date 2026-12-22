@@ -26,8 +26,8 @@ sources:
     url: "https://platform.openai.com/docs/bots"
   - label: "Google: Google's common crawlers (Google-Extended)"
     url: "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers"
-  - label: "Google Search Central: AI features and your website"
-    url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Google Search Central: Optimizing your website for generative AI features on Google Search"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
   - label: "RFC 9309: Robots Exclusion Protocol"
     url: "https://www.rfc-editor.org/rfc/rfc9309"
   - label: "llmstxt.org: The /llms.txt file proposal"
@@ -76,7 +76,7 @@ What you get is a first draft of a snippet. You still choose, edit and publish.
 
 Our recommendation is to check every generated line against the page it describes. Does the title say what the page actually covers? Does the description promise something the content does not deliver? Generated copy tends to sound plausible even when it is slightly off, and that is how errors slip through.
 
-A better meta description helps people scanning search results; that is the whole of its job. Google's documentation on AI features says a page needs to be indexed and eligible to show in Google Search with a snippet to appear as a link in AI Overviews or AI Mode, on a site included in Search generative AI features in Search Console. Nothing in that documentation makes a generated meta description a route into those answers.
+A better meta description helps people scanning search results; that is the whole of its job. Google's guide to generative AI features says a page needs to be indexed and eligible to show in Google Search with a snippet to appear as a link in AI Overviews or AI Mode, on a site included in Search generative AI features in Search Console. Nothing in that documentation makes a generated meta description a route into those answers.
 
 ## Blocking or allowing AI crawlers from Yoast
 

@@ -10,14 +10,18 @@ ours:
     why: "If rerunning the manual check by hand gets tedious, it runs buyer questions across ChatGPT, Claude, Gemini and Perplexity and records whether your company is named and cited; ask it the same questions you would ask any checker."
 related: ["how-to-measure-ai-visibility","ai-visibility-audit","generative-engine-optimization-tools","what-is-ai-visibility"]
 sources:
-  - label: "Google Search Central: AI features and your website"
-    url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Google Search Central: Optimizing your website for generative AI features on Google Search"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
   - label: "OpenAI: Overview of OpenAI crawlers"
     url: "https://platform.openai.com/docs/bots"
   - label: "RFC 9309: Robots Exclusion Protocol"
     url: "https://www.rfc-editor.org/rfc/rfc9309"
   - label: "Search Console Help: Generative AI performance report (Search)"
     url: "https://support.google.com/webmasters/answer/16984139"
+  - label: "Google Search Central: Attribution and factuality in Search generative AI features"
+    url: "https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality"
+  - label: "Google: AI Overviews and AI Mode in Search (May 2025)"
+    url: "https://search.google/pdf/google-about-AI-overviews-AI-Mode.pdf"
 faq:
   - q: "What is an AI visibility checker?"
     a: "It is a tool that puts questions to AI assistants, scans your site, or does both, and then reports whether your business is named or cited. What it shows you is a small set of observations from one day, so it is not a full picture."
@@ -53,7 +57,7 @@ The three labels below are ours, for clarity. They are not an industry standard,
 
 The three answer different questions. Sampling asks "was I named?" A readiness scan asks "could I be?" A simulation asks "might I be?" Most misreadings of checker results come from treating one of these as if it answered another.
 
-A readiness scan is on firmest ground when it checks things platforms document themselves. Google's guidance on AI features lists, among its SEO basics, making sure crawling is allowed in robots.txt and by any CDN or hosting setup, and making sure important content is available as text. Anything a scanner scores beyond documented requirements like these is the vendor's own judgement, so read it as their judgement.
+A readiness scan is on firmest ground when it checks things platforms document themselves. Google's guide to generative AI features lists crawlable content among its basics, and its [attribution page](https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality) asks for important information to be available in text. Anything a scanner scores beyond documented requirements like these is the vendor's own judgement, so read it as their judgement.
 
 ## What a single free check cannot tell you
 
@@ -65,7 +69,7 @@ So one run leaves three questions open.
 2. **Phrasing.** Buyers ask the same thing many different ways. A checker only tests the wording it was given.
 3. **Readiness versus outcome.** Good access is good news, and it is only a starting point. For Google, a page must be indexed and eligible to appear with a snippet to be shown as a supporting link in AI Overviews or AI Mode, and the site must be included in Search generative AI features in Search Console. Eligibility is all that gives you. It does not promise inclusion.
 
-Google also notes that AI Overviews and AI Mode may use different models and techniques, so the responses and links they show will vary between the two. A check of one AI feature tells you little about another.
+Google also notes that AI Mode and AI Overviews are likely to show different responses and links for the same query. A check of one AI feature tells you little about another.
 
 ## How to run your own check in 15 minutes
 

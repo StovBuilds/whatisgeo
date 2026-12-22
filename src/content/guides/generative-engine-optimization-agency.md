@@ -10,8 +10,8 @@ ours:
     why: "If you want a repeatable baseline to judge an agency against, it tracks whether ChatGPT, Claude, Gemini and Perplexity name and cite your company for buyers' questions."
 related: ["what-is-generative-engine-optimization","geo-vs-seo","seo-vs-geo-vs-aeo","what-is-ai-visibility"]
 sources:
-  - label: "Google Search Central: AI features and your website"
-    url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Google Search Central: Optimizing your website for generative AI features on Google Search"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
   - label: "Google Search Central: Spam policies for Google web search"
     url: "https://developers.google.com/search/docs/essentials/spam-policies"
   - label: "Aggarwal et al., GEO: Generative Engine Optimization (KDD 2024)"
@@ -43,7 +43,7 @@ published: 2026-10-18
 updated: 2026-12-10
 status: "published"
 ---
-Before you talk to any agency, know that the work is mostly ordinary website work you can check, and the platforms decide the outcome. Google says plainly that "indexing and serving isn't guaranteed" even for pages that meet all its requirements, so a good agency sells a method and a way of measuring it, and a bad one sells certainty.
+Before you talk to any agency, know that the work is mostly ordinary website work you can check, and the platforms decide the outcome. Google says plainly that "Indexing and serving aren't guaranteed" even for pages that meet all its requirements, so a good agency sells a method and a way of measuring it, and a bad one sells certainty.
 
 This page ranks no agencies. It sets out what the work consists of, which parts rest on platform documentation, which on research and which on practice, and how to check an agency's claims yourself. If you want the background first, start with [what GEO is](/guide/#what-is-geo).
 
@@ -70,7 +70,7 @@ This is the section sales pages skip. Claims about GEO come from three different
 
 ### Documented by the platforms
 
-- **Google.** Its "AI features and your website" page says there are "no additional requirements to appear in AI Overviews or AI Mode, nor other special optimizations necessary", that SEO best practices remain relevant, and that a page must be indexed and eligible to show with a snippet.
+- **Google.** Its guide to generative AI features says SEO best practices continue to be relevant, that a page must be indexed and eligible to show with a snippet, and that the site must be included in Search generative AI features in Search Console.
 - **OpenAI.** OAI-SearchBot is for search and GPTBot is used for training its foundation models. OpenAI says each robots.txt setting is independent, so you can allow one and block the other. ChatGPT-User handles visits a user starts, and OpenAI says robots.txt rules may not apply to those.
 - **Perplexity.** PerplexityBot surfaces and links sites in Perplexity's search results. Perplexity-User fetches pages when a user asks a question, and Perplexity says it "generally ignores robots.txt rules" because a person triggered the fetch.
 - **Anthropic.** ClaudeBot collects content that may be used for training, Claude-User fetches pages when people ask Claude questions, and Claude-SearchBot indexes content for search. Each can be controlled in robots.txt, set separately for each subdomain.
@@ -88,7 +88,7 @@ Everything else: prompt tracking, entity work, which page formats seem to get qu
 
 ## Do you need an agency at all?
 
-Possibly not, and sales pages never say so. If you have someone who owns your site's content and someone who can edit robots.txt and markup, you already have most of the skills. Checking robots.txt against the crawler names above, reading Google's AI features page and rewriting key pages so they answer questions clearly is ordinary work for a capable in-house team.
+Possibly not, and sales pages never say so. If you have someone who owns your site's content and someone who can edit robots.txt and markup, you already have most of the skills. Checking robots.txt against the crawler names above, reading Google's guide to generative AI features and rewriting key pages so they answer questions clearly is ordinary work for a capable in-house team.
 
 An agency can earn its fee when you have a large site and no capacity, no technical help, or you want an outside view on measurement. If your SEO basics are shaky, fix those first: Google says they still apply, and a new layer on a weak foundation is poor value. The [30-day plan](/guide/#getting-started) is a reasonable way to try the basics yourself before deciding.
 

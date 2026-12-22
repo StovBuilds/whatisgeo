@@ -18,8 +18,8 @@ sources:
     url: "https://developers.google.com/search/blog/2023/02/google-search-and-ai-content"
   - label: "Google Search Central: Spam policies for Google web search (scaled content abuse)"
     url: "https://developers.google.com/search/docs/essentials/spam-policies"
-  - label: "Google Search Central: AI features and your website"
-    url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Google Search Central: Optimizing your website for generative AI features on Google Search"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
   - label: "OpenAI: New AI classifier for indicating AI-written text (withdrawn July 2023)"
     url: "https://openai.com/index/new-ai-classifier-for-indicating-ai-written-text/"
 faq:

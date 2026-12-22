@@ -32,8 +32,8 @@ sources:
     url: "https://developers.google.com/search/docs/fundamentals/using-gen-ai-content"
   - label: "Google Search Central: Spam policies for Google web search (scaled content abuse)"
     url: "https://developers.google.com/search/docs/essentials/spam-policies"
-  - label: "Google Search Central: AI features and your website"
-    url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Google Search Central: Optimizing your website for generative AI features on Google Search"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
 faq:
   - q: "Is Jasper or Surfer SEO better for SEO?"
     a: "For checking one page against search results, Surfer is the closer fit, because its Content Editor builds its guidelines from top-ranking pages. Jasper is built around producing on-brand marketing content. Neither one guarantees rankings."
@@ -93,7 +93,7 @@ Paying for both only makes sense if you have the first two problems at once. One
 
 Neither tool guarantees rankings or citations in AI answers. Jasper's GEO page has the headline "Get cited by AI", but that is marketing copy, and the page does not promise that any AI engine will cite you.
 
-Google's documentation for AI Overviews and AI Mode says there are "no additional requirements" to appear and no special optimisation is needed. A page has to be indexed and eligible to show with a snippet. Google also says that meeting its requirements does not guarantee your content will be crawled, indexed or shown.
+Google's documentation for AI Overviews and AI Mode says optimising for them is still SEO. A page has to be indexed and eligible to show with a snippet, on a site included in Search generative AI features in Search Console. Google also says that meeting its requirements does not guarantee your content will be crawled, indexed or shown.
 
 A high Surfer score means your page looks similar to pages that already rank. A polished Jasper draft means the copy reads well and matches your voice. Google documents neither as a ranking signal. Use them to help your judgement. For the AI search side, see [how to write content for AI search](/how-to-write-content-for-ai-search/) and the [principles section of our main guide](/guide/#principles).
 

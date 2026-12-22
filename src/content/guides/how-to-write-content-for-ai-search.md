@@ -12,8 +12,8 @@ related: ["how-to-improve-ai-visibility","how-to-rank-in-google-ai-overviews","h
 sources:
   - label: "Google Search Central Blog: Top ways to ensure your content performs well in Google's AI experiences on Search (John Mueller, 21 May 2025)"
     url: "https://developers.google.com/search/blog/2025/05/succeeding-in-ai-search"
-  - label: "Google Search Central: AI features and your website"
-    url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Google Search Central: Optimizing your website for generative AI features on Google Search"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
   - label: "Google Search Central: Robots meta tag, data-nosnippet and X-Robots-Tag specifications"
     url: "https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag"
   - label: "Google Search Central: Creating helpful, reliable, people-first content"
@@ -26,13 +26,13 @@ sources:
     url: "https://arxiv.org/html/2311.09735v3"
 faq:
   - q: "How do you structure content for AI search?"
-    a: "We recommend opening with the direct answer, using headings that describe what each section says, and writing each section so it makes sense on its own. None of this is a documented requirement. Google says its AI features need no special optimisation beyond being indexed and eligible for a snippet."
+    a: "We recommend opening with the direct answer, using headings that describe what each section says, and writing each section so it makes sense on its own. None of this is a documented requirement. Google says you don't need to write in a specific way for its AI features."
   - q: "Should answers be 40 to 60 words?"
     a: "We found no platform documentation or published study that sets an answer length. The 40 to 60 word figure is a rule of thumb repeated on vendor and agency pages. A short, plain answer near the top is good writing, but no exact word count is required."
   - q: "Does writing in a question-and-answer format help you get cited?"
     a: "No platform documentation we read says it does, and the GEO study did not test it. Use a question-and-answer layout where readers really do arrive with separate questions, and keep any FAQ markup matched to text that is visible on the page."
   - q: "Do I need to write differently for AI Overviews, ChatGPT and Perplexity?"
-    a: "Nothing we read says so. Google states there are no special optimisations needed for AI Overviews or AI Mode, and OpenAI's documented requirement is crawler access for OAI-SearchBot. One clear page written for the reader is the sensible default."
+    a: "Nothing we read says so. Google states you don't need to write in a specific way for AI Overviews or AI Mode, and OpenAI's documented requirement is crawler access for OAI-SearchBot. One clear page written for the reader is the sensible default."
   - q: "Can I use AI to write content for AI search?"
     a: "You can, as long as the result is accurate, specific and useful to the reader. Google's people-first guidance asks you to consider who made the content, how and why, so check every fact and add what only you know before you publish."
 published: 2026-10-18
@@ -43,7 +43,7 @@ No platform documents a special writing style for AI search. What Google and Ope
 
 ## What AI search systems do with your writing
 
-Google documents that AI Overviews and AI Mode may use a "query fan-out" technique: they run several related searches across subtopics and data sources, then build one response that can link to a wider set of pages than a classic results page. OpenAI says its OAI-SearchBot crawler is used to surface websites in ChatGPT's search features.
+Google documents that AI Overviews and AI Mode may use "query fan-out": they run several related searches at once to fetch more results for a response. OpenAI says its OAI-SearchBot crawler is used to surface websites in ChatGPT's search features.
 
 The documentation does not say how passages are picked. Our working model, which is a recommendation and not a documented fact, is that one part of your page may be used next to parts of other pages. So each part should make sense on its own, say something specific and be easy to check. The home guide's [principles](/guide/#principles) set out the same idea for the whole site.
 
@@ -58,7 +58,7 @@ Google's Search Central post of 21 May 2025, by John Mueller, lists what it advi
 - Make sure "all the content in your markup is also visible on your web page".
 - Support the text with high-quality images and videos.
 
-Google's AI features documentation says a page must be indexed and eligible to show in Search with a snippet, that "there are no additional technical requirements", and that no special optimisations are needed for AI Overviews or AI Mode. It adds that there is no special schema.org markup you need to add, and that indexing and serving are not guaranteed. More on markup is in [schema markup for AI](/schema-markup-for-ai/).
+Google's guide to generative AI features says a page must be indexed and eligible to show in Search with a snippet, that the site must be included in Search generative AI features in Search Console, and that you don't need to write in a specific way for them. It adds that there is no special schema.org markup you need to add, and that indexing and serving are not guaranteed. More on markup is in [schema markup for AI](/schema-markup-for-ai/).
 
 Two documented points matter to writers because they can stop good sentences from ever being used:
 

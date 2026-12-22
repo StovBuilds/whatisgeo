@@ -12,8 +12,8 @@ related: ["generative-engine-optimization-tools","how-to-measure-ai-visibility",
 sources:
   - label: "Aggarwal et al., GEO: Generative Engine Optimization (KDD 2024), arXiv:2311.09735"
     url: "https://arxiv.org/abs/2311.09735"
-  - label: "Google Search Central: AI features and your website"
-    url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Google Search Central: Optimizing your website for generative AI features on Google Search"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
   - label: "OpenAI: Overview of OpenAI crawlers"
     url: "https://platform.openai.com/docs/bots"
   - label: "Perplexity: Perplexity crawlers"
@@ -22,6 +22,8 @@ sources:
     url: "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"
   - label: "Aggarwal et al., GEO: Generative Engine Optimization, full text (arXiv HTML, v3)"
     url: "https://arxiv.org/html/2311.09735v3"
+  - label: "Google: AI Overviews and AI Mode in Search (May 2025)"
+    url: "https://search.google/pdf/google-about-AI-overviews-AI-Mode.pdf"
 faq:
   - q: "Which AI optimisation software improves visibility the most?"
     a: "Nobody can honestly name one. We know of no independent study that compares products by the visibility they added to the same sites under the same conditions. Test any tool on your own site with a fixed prompt set, a repeated baseline and an untouched control."
@@ -61,7 +63,7 @@ The evidence comes in two kinds: what the platforms document, and what one resea
 
 ### What the platforms document
 
-**Google.** Google's guidance on AI Overviews and AI Mode says you can apply the same foundational SEO best practices as for Search overall. To be eligible as a supporting link, a page must be indexed and eligible to be shown in Search with a snippet, on a site included in Search generative AI features in Search Console. Any tool claiming a special method for Google's AI features is claiming something Google's own documentation does not support.
+**Google.** Google's guide to generative AI features says SEO best practices continue to be relevant to AI Overviews and AI Mode. To be eligible as a supporting link, a page must be indexed and eligible to be shown in Search with a snippet, on a site included in Search generative AI features in Search Console. Any tool claiming a special method for Google's AI features is claiming something Google's own documentation does not support.
 
 **Crawler access.** Whether an AI system can reach your pages is something you control, and the platforms document it:
 
@@ -74,7 +76,7 @@ The evidence comes in two kinds: what the platforms document, and what one resea
 | Anthropic | Claude-SearchBot, Claude-User | Anthropic says blocking either may reduce your site's visibility in user search results or user-directed web search. |
 | Anthropic | ClaudeBot | Collects content that may be used for training; blocking it signals that future material should be excluded. |
 
-Checking these in your robots.txt costs nothing, and the platforms state the effect themselves. Google's same guidance also lists making sure crawling is allowed in robots.txt "and by any CDN or hosting infrastructure", so check your firewall too. For more detail, see [AI crawlers and robots.txt](/ai-crawlers-robots-txt/).
+Checking these in your robots.txt costs nothing, and the platforms state the effect themselves. Google's same guide also asks for crawlable content, so check your firewall too. For more detail, see [AI crawlers and robots.txt](/ai-crawlers-robots-txt/).
 
 ### What the research found
 
@@ -94,7 +96,7 @@ Most of the top results for this question are lists, often published by a vendor
 
 A ranking only means something if it states a method. Which prompts? How many runs? Which sites, starting from what baseline, changed in what way, over what period? Without those answers, a ranking is an opinion with a number attached.
 
-Variation is a problem underneath all of this. Google says AI Mode and AI Overviews may use different models and techniques, so the responses and links they show will vary, and that AI Overviews often do not appear at all. The GEO researchers sampled every answer five times for the same reason. You can see it yourself by asking an assistant the same question several times in fresh chats and comparing the answers. If the answer changes when you repeat the question, one snapshot before and one after proves very little.
+Variation is a problem underneath all of this. Google says AI Mode is likely to show different responses and links from AI Overviews, and that AI Overviews do not appear on every query. The GEO researchers sampled every answer five times for the same reason. You can see it yourself by asking an assistant the same question several times in fresh chats and comparing the answers. If the answer changes when you repeat the question, one snapshot before and one after proves very little.
 
 Measurement can still tell you a lot. It just has to be repeated and controlled before it means anything.
 

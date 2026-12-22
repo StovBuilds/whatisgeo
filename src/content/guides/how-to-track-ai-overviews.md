@@ -10,8 +10,8 @@ ours:
     why: "Search Console only covers Google, so if you also want to know whether ChatGPT, Claude, Gemini and Perplexity name and cite your company for buyers' questions, it tracks that."
 related: ["how-to-rank-in-google-ai-overviews","what-is-ai-visibility"]
 sources:
-  - label: "Google Search Central: AI features and your website"
-    url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Google Search Central: Optimizing your website for generative AI features on Google Search"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
   - label: "Search Console Help: What are impressions, position, and clicks?"
     url: "https://support.google.com/webmasters/answer/7042828"
   - label: "Search Console Help: Performance report (Search results)"
@@ -32,6 +32,8 @@ sources:
     url: "https://support.google.com/webmasters/answer/16984139"
   - label: "Google Search Central: Identify Google Search traffic"
     url: "https://developers.google.com/search/docs/monitor-debug/identify-google-search-traffic"
+  - label: "Google: AI Overviews and AI Mode in Search (May 2025)"
+    url: "https://search.google/pdf/google-about-AI-overviews-AI-Mode.pdf"
 faq:
   - q: "Can you see AI Overviews in Google Search Console?"
     a: "Yes. The generative AI performance report shows clicks, impressions and click-through rate for AI Overviews and AI Mode together, not AI Overviews alone. The traffic is also in the Performance report under the \"Web\" search type."
@@ -42,7 +44,7 @@ faq:
   - q: "Do I need a paid tool to track AI Overviews?"
     a: "No. Search Console, GA4 and a regular manual log cover a lot. A paid tracker adds scale across more queries, but what it gives you is still a sample of results, so judge it on how openly it shows its working."
   - q: "Why do I see different AI Overviews from other people for the same search?"
-    a: "Google says AI Overviews and AI Mode may use different models and techniques, so the responses and links vary. In our experience wording, location, device and timing also make a difference, which is why a dated log tells you more than one screenshot."
+    a: "Google says AI Mode and AI Overviews are likely to show different links for the same query. In our experience wording, location, device and timing also make a difference, which is why a dated log tells you more than one screenshot."
 published: 2026-10-18
 updated: 2026-12-10
 status: "published"
@@ -63,7 +65,7 @@ None of these gives you a complete count of every AI Overview a real person saw.
 
 ## What Google itself reports about AI features
 
-Google's Search Central page "AI features and your website" says that sites appearing in AI features such as AI Overviews and AI Mode are included in the overall search traffic in Search Console. They are reported in the Performance report, within the "Web" search type.
+Traffic from AI Overviews and AI Mode is included in the overall search traffic in Search Console. It is reported in the Performance report, within the "Web" search type.
 
 Search Console Help ("What are impressions, position, and clicks?") sets out how they are counted:
 
@@ -75,13 +77,13 @@ Search Console Help ("What are impressions, position, and clicks?") sets out how
 
 Search Console also has a [generative AI performance report](https://support.google.com/webmasters/answer/16984139), available to all properties since 31 August 2026, with [clicks and click-through rate added on 1 December](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights). It separates AI Overviews and AI Mode from the rest of your web search data, but not from each other.
 
-Google also says AI Mode and AI Overviews may use different models and techniques, so the responses and links they show will vary. Both may use "query fan-out", running related searches across subtopics to build a response. That is one documented reason a page can be cited for a search where it does not rank in the classic results.
+Google also says AI Mode is likely to show different responses and links from AI Overviews. Both may use "query fan-out", running related searches to build a response. That is one documented reason a page can be cited for a search where it does not rank in the classic results.
 
 ## Tracking visibility: is your site cited in AI Overviews?
 
-Google provides no feed that tells you a page was cited. You find out by looking, either yourself or through a tool, and both are sampling.
+Search Console's generative AI performance report shows which of your pages appeared in AI Overviews or AI Mode, but not for which searches or what the answer said. For that you look, either yourself or through a tool, and both are sampling.
 
-On variation, Google's documentation says responses differ between AI Mode and AI Overviews. It does not list every other cause. In practice (our observation, not a Google statement) the same search can show a different AI Overview, or none, depending on the wording, location, device and the time you check. A single screenshot is one data point, so log every check with its date, device and location.
+On variation, Google's documentation says responses are likely to differ between AI Mode and AI Overviews. It does not list every other cause. In practice (our observation, not a Google statement) the same search can show a different AI Overview, or none, depending on the wording, location, device and the time you check. A single screenshot is one data point, so log every check with its date, device and location.
 
 ## Tracking traffic: what Search Console and GA4 can and cannot show
 

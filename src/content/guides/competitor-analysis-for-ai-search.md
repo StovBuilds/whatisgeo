@@ -10,8 +10,8 @@ ours:
     why: "Once your manual sheet shows which buyer questions matter, it reruns them across ChatGPT, Claude, Gemini and Perplexity and records whether your company is named and cited, so you don't have to repeat the copy and paste by hand."
 related: ["how-to-measure-ai-visibility","ai-visibility-audit","generative-engine-optimization-tools","ai-search-optimization-tool-data-accuracy","ai-crawlers-robots-txt"]
 sources:
-  - label: "Google Search Central: AI features and your website"
-    url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Google Search Central: Optimizing your website for generative AI features on Google Search"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
   - label: "OpenAI: Overview of OpenAI crawlers"
     url: "https://platform.openai.com/docs/bots"
   - label: "Perplexity: Perplexity crawlers"
@@ -22,6 +22,10 @@ sources:
     url: "https://arxiv.org/abs/2311.09735"
   - label: "Search Console Help: Generative AI performance report (Search)"
     url: "https://support.google.com/webmasters/answer/16984139"
+  - label: "Google: AI Overviews and AI Mode in Search (May 2025)"
+    url: "https://search.google/pdf/google-about-AI-overviews-AI-Mode.pdf"
+  - label: "Google Search Central: Control how your content is used for generative AI at Google"
+    url: "https://developers.google.com/search/docs/fundamentals/gen-ai-controls"
 faq:
   - q: "How do I find out which competitors ChatGPT and Perplexity recommend instead of me?"
     a: "Ask them the questions your buyers ask, without naming your business, and record who is named and which pages are cited. Run each question more than once, because answers vary between runs and users, and count how often each brand appears."
@@ -69,7 +73,7 @@ A hand count you can check line by line is worth more than a dashboard figure yo
 You need a spreadsheet, a list of questions and free access to a few assistants.
 
 1. **Write the questions.** Our suggestion is 15 to 25 that a real buyer would type: "best X for Y", "X vs Y", "is X worth it", "alternatives to X". Use the buyer's words, not your marketing terms, and mostly leave your brand name out.
-2. **Run them.** Use ChatGPT, Perplexity and any other assistant your buyers use, and run the same queries in Google Search to see whether an AI Overview appears. Google says AI Overviews often don't trigger, and that AI Overviews and AI Mode may use different models, so the responses and links they show will vary.
+2. **Run them.** Use ChatGPT, Perplexity and any other assistant your buyers use, and run the same queries in Google Search to see whether an AI Overview appears. Google says AI Overviews do not appear on every query, and that AI Mode is likely to show different responses and links from AI Overviews.
 3. **Record.** Paste each answer into the sheet and fill in the columns above.
 4. **Repeat.** Run every question again, ideally in a fresh session. Answers can vary between runs and between users, so one pass is an anecdote. Our suggestion, in line with [how to measure AI visibility](/how-to-measure-ai-visibility/), is at least three runs per question to start.
 5. **Tally.** Count mentions per brand as a rate across runs, then group the citations by source.
@@ -89,7 +93,7 @@ Once the sheet is full, look for reasons as well as counts.
 | ChatGPT | OAI-SearchBot (OpenAI says sites that opt it out will not be shown in ChatGPT search answers, though can still appear as navigational links) | GPTBot |
 | Perplexity | PerplexityBot | Perplexity says PerplexityBot is not used for foundation model training |
 | Claude | Claude-SearchBot (Anthropic says disabling it may reduce visibility in search results) | ClaudeBot |
-| Google AI Overviews and AI Mode | Googlebot (Google says robots.txt for Googlebot is the control for Search, including its AI features) | Google-Extended covers some of Google's other systems |
+| Google AI Overviews and AI Mode | Googlebot (Google says Googlebot access covers Search, including its AI features) | Google-Extended covers some of Google's other systems |
 
 If a competitor allows these bots and you block them, that is worth fixing first. The check has limits. Blocking can also happen at a CDN or firewall, which robots.txt won't show, and user-triggered fetchers (ChatGPT-User, Perplexity-User) are handled differently: OpenAI says robots.txt rules may not apply to them, and Perplexity says its fetcher generally ignores them. The [AI crawlers and robots.txt](/ai-crawlers-robots-txt/) guide covers the detail.
 

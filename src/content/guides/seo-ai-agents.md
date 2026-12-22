@@ -16,8 +16,8 @@ sources:
     url: "https://developers.google.com/search/docs/fundamentals/using-gen-ai-content"
   - label: "Google Search Central: Creating helpful, reliable, people-first content"
     url: "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
-  - label: "Google Search Central: AI features and your website"
-    url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Google Search Central: Optimizing your website for generative AI features on Google Search"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
   - label: "Ahrefs blog: AI Agents for SEO (Louise Linehan, May 2026), vendor page"
     url: "https://ahrefs.com/blog/ai-agents-for-seo/"
   - label: "Gumloop: SEO automation with AI agents, vendor page"
@@ -36,7 +36,7 @@ faq:
   - q: "Is it safe to let an AI agent publish content or edit my site automatically?"
     a: "Our recommendation is no, not by default. Google says it is critical to manually fact-check and review all AI-generated content before publishing, and its spam policies cover generating many pages without adding value for users, however they are made."
   - q: "Will an SEO AI agent get my site cited in ChatGPT or AI Overviews?"
-    a: "Nobody can promise that. Google says there are no special optimisations needed to appear in AI Overviews or AI Mode beyond SEO best practice, so an agent can help you audit and track, but it does not control whether you are cited."
+    a: "Nobody can promise that. Google says optimising for AI Overviews and AI Mode is still SEO, so an agent can help you audit and track, but it does not control whether you are cited."
 published: 2026-10-23
 updated: 2026-12-10
 status: "published"
@@ -116,7 +116,7 @@ Our recommendation, not a claim from any source. Keep all five:
 
 Agents fit the level 1 groundwork: checking whether pages are crawlable and indexable, collecting what AI answers say about your business, and tracking which sources get cited. That is the same work described in [how to measure AI visibility](/how-to-measure-ai-visibility/).
 
-What no agent can do is guarantee a citation. Google says there are "no additional requirements to appear in AI Overviews or AI Mode, nor other special optimizations necessary", and that SEO best practices remain relevant there. An agent can help you do that work, but it cannot change how Google or an AI assistant picks its sources.
+What no agent can do is guarantee a citation. Google says SEO best practices "continue to be relevant" there, and that even a page meeting every requirement is not guaranteed to be served. An agent can help you do that work, but it cannot change how Google or an AI assistant picks its sources.
 
 The research is about content, not agents. The GEO paper by Aggarwal et al. (KDD 2024) tested ways of rewriting content on its own benchmark, GEO-bench, in the authors' own generative engine setup. It found that effects varied by domain. It did not study SEO agents and is not evidence that they improve visibility. The site's [principles](/guide/#principles) cover what the evidence does support.
 

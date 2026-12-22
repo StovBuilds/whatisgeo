@@ -12,8 +12,8 @@ ours:
     why: "For the entity step, Hilyt publishes an open AI-readable profile so the same name, place and offer are stated in one consistent place."
 related: ["ai-crawlers-robots-txt","how-to-improve-ai-visibility","how-to-measure-ai-visibility","schema-markup-for-ai","llms-txt","what-is-answer-engine-optimization","geo-vs-seo"]
 sources:
-  - label: "Google Search Central: AI features and your website"
-    url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Google Search Central: Optimizing your website for generative AI features on Google Search"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
   - label: "Google Search Central: Creating helpful, reliable, people-first content"
     url: "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
   - label: "Bing Webmaster Tools: Webmaster Guidelines"
@@ -32,6 +32,12 @@ sources:
     url: "https://llmstxt.org/"
   - label: "Search Console Help: Generative AI performance report (Search)"
     url: "https://support.google.com/webmasters/answer/16984139"
+  - label: "Google: AI Overviews and AI Mode in Search (May 2025)"
+    url: "https://search.google/pdf/google-about-AI-overviews-AI-Mode.pdf"
+  - label: "Google Search Central Blog: Top ways to ensure your content performs well in AI experiences on Search (May 2025)"
+    url: "https://developers.google.com/search/blog/2025/05/succeeding-in-ai-search"
+  - label: "Google Search Central: Control how your content is used for generative AI at Google"
+    url: "https://developers.google.com/search/docs/fundamentals/gen-ai-controls"
 faq:
   - q: "What should be on a generative engine optimization checklist?"
     a: "Crawler access, indexing and snippet eligibility, quotable content, a clear and consistent business identity, and a fixed way to measure. The first two rest on platform documentation; the rest ranges from one research paper to our own recommendation."
@@ -55,7 +61,7 @@ Many GEO checklists are long runs of tick-boxes that never say what each item re
 
 A checklist can do three useful things. It can make sure the right systems are allowed to reach your pages. It can make those pages easy to quote accurately. And it can give you a repeatable way to check what happens next.
 
-It cannot promise a citation. AI answers are assembled by systems you don't control, and none of the platform documents below offers a guarantee. Google even notes that AI Overviews are only shown when its systems judge them additive to classic Search, "and as such, often don't trigger". If someone sells you guaranteed inclusion, that tells you something about the seller.
+It cannot promise a citation. AI answers are assembled by systems you don't control, and none of the platform documents below offers a guarantee. Google even notes that AI Overviews [won't appear on every query](https://search.google/pdf/google-about-AI-overviews-AI-Mode.pdf). If someone sells you guaranteed inclusion, that tells you something about the seller.
 
 The same list serves whether you call the work GEO, AEO or LLM SEO. The terms are used loosely and the practical steps overlap almost completely.
 
@@ -87,7 +93,7 @@ What each platform says, in short:
 - **OpenAI** says sites opted out of OAI-SearchBot will not be shown in ChatGPT search answers, though they can still appear as navigational links. Each setting is independent, so you can allow OAI-SearchBot while disallowing GPTBot. Because ChatGPT-User acts on a user's request, OpenAI says robots.txt rules may not apply to it. OpenAI also lists OAI-AdsBot, which only visits pages submitted as ads.
 - **Perplexity** recommends allowing PerplexityBot if you want to appear in its search results, says PerplexityBot is not used to crawl content for AI foundation models, and says Perplexity-User generally ignores robots.txt because a user requested the fetch.
 - **Anthropic** says its bots honour robots.txt, and that disabling Claude-SearchBot or Claude-User may reduce your visibility in user search results.
-- **Google** says robots.txt rules for Googlebot are the control for its AI features in Search, and that crawling should be allowed in robots.txt "and by any CDN or hosting infrastructure". That second part is easy to miss: a firewall or bot-blocking setting at your host can shut out crawlers your robots.txt allows.
+- **Google** says Googlebot's access covers its AI features in Search, and it asks for crawlable content. Check your host as well as robots.txt: a firewall or bot-blocking setting at your host can shut out crawlers your robots.txt allows.
 
 So check each crawler separately, and check your CDN as well as the file. Search crawlers and training crawlers are different decisions, and a blanket "block all AI bots" rule may remove you from the answers you wanted to appear in.
 
@@ -99,7 +105,7 @@ The full walkthrough, with example rules, is in [AI crawlers and robots.txt](/ai
 
 **Label: documented.**
 
-Google's guidance on its AI features is direct. To be eligible as a supporting link in AI Overviews or AI Mode, a page must be indexed and eligible to be shown in Google Search with a snippet. The site must also be included in Search generative AI features in Search Console.
+Google's guide to generative AI features is direct. To be eligible as a supporting link in AI Overviews or AI Mode, a page must be indexed and eligible to be shown in Google Search with a snippet. The site must also be included in Search generative AI features in Search Console.
 
 That makes the first Google check an ordinary one. Is the page indexed? Can it show with a snippet, or has a `nosnippet` or `noindex` rule removed it? Google suggests verifying your site in Search Console to catch technical problems. Fix these before anything cleverer.
 
@@ -111,7 +117,7 @@ For Google detail, see [how to rank in Google AI Overviews](/how-to-rank-in-goog
 
 **Label: partly documented, partly researched, partly our recommendation.**
 
-*Documented.* Google says specific optimisation isn't required for its AI features and that existing SEO fundamentals still apply. Its list includes making sure important content is available in textual form, providing a good page experience, making content findable through internal links, and creating helpful, reliable, people-first content. Its helpful-content guidance asks whether content earns trust through "clear sourcing" and evidence of expertise. None of this is specific to AI, and that is the point.
+*Documented.* Google says optimising for its AI features is still SEO and that existing SEO fundamentals still apply. Its list includes providing a good page experience, keeping content crawlable, reducing duplicate content and creating helpful, reliable, people-first content. Its helpful-content guidance asks whether content earns trust through "clear sourcing" and evidence of expertise. None of this is specific to AI, and that is the point.
 
 *Researched.* Aggarwal et al., in "GEO: Generative Engine Optimization" (KDD 2024), tested nine ways of rewriting source content on GEO-bench, a benchmark of queries the authors built. Their generative engine fed the top five Google results for each query to a language model. Adding citations, quotations and statistics performed best, with reported visibility gains of up to 40% on the authors' own metrics; keyword stuffing did not perform well; and the effect varied by subject area. They also ran the methods on Perplexity.ai. Because it is a benchmark study of rewritten pages, treat it as a reason to test these changes on your own pages. It cannot tell you what any one edit will do on a live platform today.
 
@@ -129,7 +135,7 @@ More on the content side is in [how to improve AI visibility](/how-to-improve-ai
 
 **Label: mostly our recommendation, one documented item.**
 
-*Documented.* For Google, keep your Business Profile and, if you sell products, your Merchant Center information up to date. Google lists both in its SEO best practices for AI features.
+*Documented.* For Google, keep your Business Profile and, if you sell products, your Merchant Center information up to date. Google points to both for appearing in AI responses.
 
 *Our recommendation.* Use the same business name, location and description of what you offer across your site and every profile you control. A system trying to work out who you are has to match scattered mentions to one business, and inconsistency makes that harder. That is our reasoning; no platform documents it as a requirement. It is cheap to do and unlikely to hurt.
 
@@ -137,9 +143,9 @@ More on the content side is in [how to improve AI visibility](/how-to-improve-ai
 
 **Label: documented for what Google requires; otherwise our recommendation.**
 
-*Schema.* Google says structured data is not required for generative AI search, so it is not a gate. Where you do use it, Google's advice is to make sure it matches the visible text on the page. Use it for its own reasons and keep it honest.
+*Schema.* Google says structured data is not required for generative AI search, so it is not a gate. Where you do use it, [Google's advice](https://developers.google.com/search/blog/2025/05/succeeding-in-ai-search) is to make sure it matches the visible content. Use it for its own reasons and keep it honest.
 
-*llms.txt.* This is a proposal published at llmstxt.org, with no standards-body status. The proposal notes that thousands of sites publish one and that the AI labs publish llms.txt files for their own developer docs. None of the crawler documents from OpenAI, Perplexity or Anthropic that we read for this page mentions using it, and neither does Google's AI features guidance. It is cheap to add, and that is the whole case for it. The detail is in our [llms.txt guide](/llms-txt/).
+*llms.txt.* This is a proposal published at llmstxt.org, with no standards-body status. The proposal notes that thousands of sites publish one and that the AI labs publish llms.txt files for their own developer docs. None of the crawler documents from OpenAI, Perplexity or Anthropic that we read for this page mentions using it, and Google says Google Search ignores it. It is cheap to add, and that is the whole case for it. The detail is in our [llms.txt guide](/llms-txt/).
 
 Both are optional, and neither belongs ahead of access, eligibility or content.
 

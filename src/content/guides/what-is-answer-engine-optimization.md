@@ -9,8 +9,8 @@ ours:
   - product: "visibilitytoai"
     why: "Once your pages are in order, the next question is whether ChatGPT, Claude, Gemini and Perplexity actually name and cite you, and this tracks exactly that."
 sources:
-  - label: "Google Search Central: AI features and your website"
-    url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Google Search Central: Optimizing your website for generative AI features on Google Search"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
   - label: "OpenAI: Overview of OpenAI crawlers"
     url: "https://platform.openai.com/docs/bots"
   - label: "Perplexity: Perplexity crawlers"
@@ -70,7 +70,7 @@ An answer engine replies to a question with a written answer, usually with links
 
 The detail differs by platform, but the broad shape is the same. The system has to reach your page, either through its own index or by fetching it when a user asks. Then it has to read the page and decide whether to use it.
 
-**Platform documentation:** Google says AI Overviews and AI Mode may use "query fan-out", issuing multiple related searches across subtopics and data sources to build a response, which lets them show a wider set of supporting links. The mechanics are covered in [how AI answers happen](/guide/#how-it-works).
+**Platform documentation:** Google says AI Overviews and AI Mode may use "query fan-out", a set of related searches run at the same time to fetch more results for a response. The mechanics are covered in [how AI answers happen](/guide/#how-it-works).
 
 ## What the platforms themselves say you need to do
 

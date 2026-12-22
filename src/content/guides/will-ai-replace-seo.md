@@ -10,8 +10,8 @@ ours:
     why: "If you want to see whether ChatGPT, Claude, Gemini and Perplexity actually name and cite your company for your buyers' questions, it does that check for you."
 related: ["geo-vs-seo","what-is-ai-seo","how-to-rank-in-google-ai-overviews","what-is-ai-visibility"]
 sources:
-  - label: "Google Search Central: AI features and your website"
-    url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Google Search Central: Optimizing your website for generative AI features on Google Search"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
   - label: "Google Search Central Blog: Top ways to ensure your content performs well in Google's AI experiences on Search (May 2025)"
     url: "https://developers.google.com/search/blog/2025/05/succeeding-in-ai-search"
   - label: "OpenAI: Overview of OpenAI crawlers"
@@ -56,7 +56,7 @@ They have different answers. A channel can change shape while the work inside it
 
 ## What platforms document about AI answers and ordinary search
 
-**Documented (Google).** Google's page on AI features and your website says that to be eligible as a supporting link in AI Overviews or AI Mode, "a page must be indexed and eligible to be shown in Google Search with a snippet", and that the site must be included in Search generative AI features in Search Console. It adds that the best practices for SEO "continue to be relevant". Its examples include crawlable content, a good page experience and less duplicate content.
+**Documented (Google).** Google's guide to generative AI features says that to be eligible as a supporting link in AI Overviews or AI Mode, "a page must be indexed and eligible to be shown in Google Search with a snippet", and that the site must be included in Search generative AI features in Search Console. It adds that the best practices for SEO "continue to be relevant". Its examples include crawlable content, a good page experience and less duplicate content.
 
 Google's Search Central blog post on succeeding in its AI experiences (May 2025) says the same in plainer words: "The underpinnings of what Google has long advised carries across to these new experiences," and "Meeting the technical requirements covers you for search generally, including AI formats."
 
@@ -87,9 +87,9 @@ One detail of the method is worth noticing. In that setup a page could only be c
 
 Two things are documented: where visibility shows up, and how you measure it.
 
-**Where it shows up.** Google says AI Overviews and AI Mode may use a "query fan-out" technique, running several related searches to build a response, and can display "a wider and more diverse set of helpful links" than a classic results page. It also says AI Overviews appear only when its systems judge them additive to classic Search, "and as such, often don't trigger." So a page can be used inside an answer, shown as a supporting link, or left out entirely, and each of those looks different in a report.
+**Where it shows up.** Google says AI Overviews and AI Mode may use a "query fan-out" technique, running several related searches to build a response. Its [longer document on the two features](https://search.google/pdf/google-about-AI-overviews-AI-Mode.pdf) says AI Overviews "won't appear on every query". So a page can be used inside an answer, shown as a supporting link, or left out entirely, and each of those looks different in a report.
 
-**How you measure it.** Google documents that sites appearing in AI Overviews and AI Mode are counted in the overall search traffic in the Search Console Performance report, under the "Web" search type. A separate [generative AI performance report](https://support.google.com/webmasters/answer/16984139) also shows clicks and impressions for those two features on their own. Google also says clicks from results pages with AI Overviews are "higher quality". That is Google's own observation, and the page publishes no figures behind it. For ChatGPT, Perplexity and Claude, none of the crawler pages we read offers a reporting tool. The [measurement](/guide/#measurement) section covers practical ways to check.
+**How you measure it.** Google documents that sites appearing in AI Overviews and AI Mode are counted in the overall search traffic in the Search Console Performance report, under the "Web" search type. A separate [generative AI performance report](https://support.google.com/webmasters/answer/16984139) also shows clicks and impressions for those two features on their own. A May 2025 Google post also says clicks from results pages with AI Overviews are "higher quality". That is Google's own observation, and the post publishes no figures behind it. For ChatGPT, Perplexity and Claude, none of the crawler pages we read offers a reporting tool. The [measurement](/guide/#measurement) section covers practical ways to check.
 
 On the platforms' own account, the dependency on pages that are reachable, indexed and eligible is unchanged.
 
@@ -105,8 +105,8 @@ A person still needs to make the judgement calls. Is this page factually right? 
 
 **Keep doing:**
 
-1. **Keep pages crawlable and indexable.** Google documents this as the requirement for AI Overviews and AI Mode, including allowing crawling at the CDN or hosting level.
-2. **Make sure structured data matches what is visible on the page.** Google lists this among the SEO fundamentals for AI features.
+1. **Keep pages crawlable and indexable.** Google requires indexed, snippet-eligible pages for AI Overviews and AI Mode, on a site included in those features. Check your CDN or host is not blocking crawlers.
+2. **Make sure structured data matches what is visible on the page.** Google's May 2025 post asks for this.
 3. **Keep factual pages accurate and clear.** Our recommendation: if a machine summarises you, you want the summary to be right.
 4. **Decide, crawler by crawler, what your robots.txt allows.** OpenAI and Anthropic document separate crawlers for search and for training, so this is a real choice.
 

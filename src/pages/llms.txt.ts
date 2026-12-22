@@ -11,7 +11,7 @@ const firstSentence = (text: string) => { const parts = text.replace(/\s+/g, ' '
 const chapterNote = (s: { id: string; markdown: string }) => s.id === 'questions' ? 'Ten plain answers about GEO cost, timelines, guarantees, llms.txt and the training/search split.' : firstSentence(s.markdown.replace(/^###? .*$/gm, '').replace(/\|.*\|/g, ''));
 // Short factual notes on each cited source, taken from how the guide itself describes it.
 const sourceNotes: Record<string, string> = {
-  'https://developers.google.com/search/docs/appearance/ai-features': "Google's guidance on AI features in Search, which the guide uses for the point that a page must be indexed and eligible for a search snippet to be a supporting link in AI Overviews or AI Mode.",
+  'https://developers.google.com/search/docs/fundamentals/ai-optimization-guide': "Google's guidance on AI features in Search, which the guide uses for the point that a page must be indexed and eligible for a search snippet to be a supporting link in AI Overviews or AI Mode.",
   'https://arxiv.org/abs/2311.09735': 'the KDD 2024 research paper that the guide cites for its finding that adding citations, quotations and statistics could improve visibility in benchmark tests, with results varying by domain and topic.',
   'https://developers.openai.com/api/docs/bots': "OpenAI's crawler documentation, which the guide uses for the split between OAI-SearchBot (search retrieval), GPTBot (training data collection) and ChatGPT-User (visits triggered by a user's request).",
   'https://docs.perplexity.ai/docs/resources/perplexity-crawlers': "Perplexity's crawler documentation, which the guide uses for the point that PerplexityBot exists to surface and link sites within answers rather than to train a foundation model.",

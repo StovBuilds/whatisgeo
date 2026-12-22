@@ -18,8 +18,8 @@ sources:
     url: "https://developers.google.com/search/docs/fundamentals/using-gen-ai-content"
   - label: "Google Search Central: Spam policies for Google web search (scaled content abuse)"
     url: "https://developers.google.com/search/docs/essentials/spam-policies"
-  - label: "Google Search Central: AI features and your website"
-    url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Google Search Central: Optimizing your website for generative AI features on Google Search"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
   - label: "Aggarwal et al., GEO: Generative Engine Optimization (KDD 2024)"
     url: "https://arxiv.org/abs/2311.09735"
 faq:
@@ -106,7 +106,7 @@ For other no-cost options, see [free AI tools for SEO](/free-ai-tools-for-seo/).
 
 People type short phrases into a search box, but they often ask an AI assistant a full question with context attached. "Which accountant suits a small bakery that has just hired its first employee?" carries far more detail than "bakery accountant". We recommend adding a second layer to your research to cover questions like that.
 
-Google's documentation on AI features adds a relevant detail. AI Overviews and AI Mode may use a "query fan-out" technique, issuing multiple related searches across subtopics and data sources to build a response. So a single question can touch several subtopics, which is a good reason to cover the follow-up questions around a topic as well as the main phrase. The same page says that to be shown as a supporting link in AI Overviews or AI Mode, a page must be indexed and eligible to appear in Google Search with a snippet, on a site included in Search generative AI features in Search Console.
+Google's guide to generative AI features adds a relevant detail. AI Overviews and AI Mode may use "query fan-out", a set of related searches run at the same time to build a response. So a single question can touch several subtopics, which is a good reason to cover the follow-up questions around a topic as well as the main phrase. The same page says that to be shown as a supporting link in AI Overviews or AI Mode, a page must be indexed and eligible to appear in Google Search with a snippet, on a site included in Search generative AI features in Search Console.
 
 To build a prompt list (our recommendation):
 

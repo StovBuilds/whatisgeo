@@ -22,8 +22,8 @@ sources:
     url: "https://visible.seranking.com/"
   - label: "SE Visible: Inside SE Visible: what you see and where the data comes from (29 September 2026)"
     url: "https://visible.seranking.com/blog/how-se-visible-works/"
-  - label: "Google Search Central: AI features and your website"
-    url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Google Search Central: Optimizing your website for generative AI features on Google Search"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
   - label: "Search Console Help: Generative AI performance report (Search)"
     url: "https://support.google.com/webmasters/answer/16984139"
 faq:
@@ -150,4 +150,4 @@ A tool earns its cost when you need many prompts, several engines and a daily re
 
 Start with the gaps: prompts where you are never named, or named but never cited. Those are your to-do list.
 
-For Google's AI features, Google Search Central says "there are no additional requirements to appear in AI Overviews or AI Mode" beyond normal Search eligibility. It also says sites shown in them are reported in Search Console's Performance report, within the "Web" search type. So Search Console remains the place to see Google traffic, and crawlable, indexed, useful pages remain the starting point. The [measurement section](/guide/#measurement) of our main guide shows how tracker data, referral traffic and Search Console fit together.
+For Google's AI features, Google Search Central says a page must be indexed and eligible for a snippet, on a site included in Search generative AI features in Search Console. Search Console counts traffic from them within the Performance report's "Web" search type and in a separate generative AI performance report. So Search Console remains the place to see Google traffic, and crawlable, indexed, useful pages remain the starting point. The [measurement section](/guide/#measurement) of our main guide shows how tracker data, referral traffic and Search Console fit together.

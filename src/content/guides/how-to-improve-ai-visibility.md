@@ -11,8 +11,8 @@ ours:
   - product: "hilyt"
     why: "If assistants describe your business inconsistently, an open AI-readable profile gives them one clear statement of who you are and what you do."
 sources:
-  - label: "Google Search Central: AI features and your website"
-    url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Google Search Central: Optimizing your website for generative AI features on Google Search"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
   - label: "OpenAI: Overview of OpenAI crawlers"
     url: "https://platform.openai.com/docs/bots"
   - label: "Perplexity: Perplexity crawlers"
@@ -27,6 +27,12 @@ sources:
     url: "https://arxiv.org/html/2311.09735v3"
   - label: "Search Console Help: Generative AI performance report (Search)"
     url: "https://support.google.com/webmasters/answer/16984139"
+  - label: "Google: AI Overviews and AI Mode in Search (May 2025)"
+    url: "https://search.google/pdf/google-about-AI-overviews-AI-Mode.pdf"
+  - label: "Google Search Central Blog: Top ways to ensure your content performs well in AI experiences on Search (May 2025)"
+    url: "https://developers.google.com/search/blog/2025/05/succeeding-in-ai-search"
+  - label: "Google Search Central: Ask Google to recrawl your URLs"
+    url: "https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl"
 faq:
   - q: "How do I improve my business's visibility in ChatGPT and AI Overviews?"
     a: "Record a baseline, check the right crawlers can reach you, make pages clear and quotable, keep your business details consistent, then re-check the same way. For ChatGPT search, OpenAI recommends allowing OAI-SearchBot in robots.txt. For AI Overviews and AI Mode, Google says a page must be indexed and eligible for a snippet, and the site must be included in Search generative AI features in Search Console."
@@ -37,7 +43,7 @@ faq:
   - q: "How do I check whether AI mentions my business?"
     a: "Ask the assistants your customers use the questions a buyer would ask, several times each on different days, and record whether you are named, cited and described correctly. Answers vary between runs, so compare patterns across many runs. For Google, Search Console's generative AI performance report shows clicks and impressions from AI Overviews and AI Mode."
   - q: "How long does it take to improve AI visibility?"
-    a: "Nobody can honestly promise a timeframe. Google says crawling can take anywhere from several days to several months, depending on how often its systems decide a page needs refreshing, and assistants change independently of anything you do. Judge progress against your own baseline."
+    a: "Nobody can honestly promise a timeframe. Google says crawling can take anywhere from a few days to a few weeks, and assistants change independently of anything you do. Judge progress against your own baseline."
 published: 2026-10-18
 updated: 2026-12-10
 status: "published"
@@ -58,7 +64,7 @@ Three things have to happen. The assistant names you. It cites you, with a link 
 
 Miss any one and you have a problem. Being named but described wrongly is arguably worse than not being named at all.
 
-Visibility is not a ranking. There is no fixed results page to sit at the top of, and no guaranteed slot for a given question. Google's own documentation says AI Overviews and AI Mode may use different models and techniques, so the responses and links they show will vary, and that AI Overviews only appear when Google's systems judge them useful, so they often don't trigger at all. What you can realistically aim for is better odds, measured properly.
+Visibility is not a ranking. There is no fixed results page to sit at the top of, and no guaranteed slot for a given question. Google's own documentation says AI Mode is likely to show different responses and links from AI Overviews, and that AI Overviews do not appear on every query. What you can realistically aim for is better odds, measured properly.
 
 That is why the order of work matters: measure first, change things second, check again third. For the wider picture of how answers are assembled, see [how AI answers happen](/guide/#how-it-works).
 
@@ -89,11 +95,11 @@ If a crawler cannot read your pages, it cannot use them. The major providers doc
 
 Because search and training crawlers are separate, opting out is not all-or-nothing. OpenAI states plainly that you can allow OAI-SearchBot to appear in search results while disallowing GPTBot. Read each provider's page before you edit anything, since the names and behaviour are theirs to define and the pages get updated.
 
-Robots.txt is only part of it. Google lists making sure crawling is allowed "by any CDN or hosting infrastructure" as a best practice, and Perplexity's documentation explains how to allow its bots through a web application firewall. A firewall rule set up years ago can block crawlers that your robots.txt welcomes.
+Robots.txt is only part of it. Google asks for content to be crawlable, and Perplexity's documentation explains how to allow its bots through a web application firewall. A firewall rule set up years ago can block crawlers that your robots.txt welcomes.
 
 Two cautions. First, robots.txt is a request, not a lock. RFC 9309, the standard that defines it, says its rules "are not a form of access authorization". If something needs to be private, put it behind a login.
 
-Second, Google works differently. For AI Overviews and AI Mode, Google says the same foundational SEO best practices apply. To be shown as a supporting link, a page must be indexed and eligible to appear in Search with a snippet, and the site must be included in Search generative AI features in Search Console. Google also says robots.txt rules for Googlebot are the control for Search, including its AI features. Google-Extended is a separate control for training and grounding in some of Google's other systems, so it is not the switch for AI Overviews. More detail is in [crawler access](/guide/#crawler-access).
+Second, Google works differently. For AI Overviews and AI Mode, Google says the same foundational SEO best practices apply. To be shown as a supporting link, a page must be indexed and eligible to appear in Search with a snippet, and the site must be included in Search generative AI features in Search Console. Google also says Googlebot access covers Search, including its AI features. Google-Extended is a separate control for training and grounding in some of Google's other systems, so it is not the switch for AI Overviews. More detail is in [crawler access](/guide/#crawler-access).
 
 ## Step 3: Make pages easy to quote
 
@@ -113,7 +119,7 @@ Assistants do not only read your site. They also draw on what others say about y
 
 Keep your business name, location, services and key facts consistent across your own site and your profiles. Spell the name the same way, use the same address format and list the same services. If you move or drop a service, update it everywhere, not just on your home page.
 
-This is mostly a recommendation from practice, though Google's AI features page does list two related checks: keep your Business Profile and Merchant Center information up to date, and make sure your structured data matches the visible text on the page. It costs little and reduces the chance of an assistant stitching a muddled description together from conflicting sources. You cannot make a third party say anything, but you can make sure everything you control says the same thing.
+This is mostly a recommendation from practice, though Google's May 2025 post on AI experiences does list two related checks: keep your Business Profile and Merchant Center information up to date, and make sure your structured data matches the visible content. It costs little and reduces the chance of an assistant stitching a muddled description together from conflicting sources. You cannot make a third party say anything, but you can make sure everything you control says the same thing.
 
 ## What the research says, and its limits
 
@@ -139,6 +145,6 @@ Go back to your baseline log. Run the same questions again, the same number of t
 
 Compare patterns, not single answers. One run where you are named proves little, and so does one run where you are missing. If, across many runs, you are named more often, cited more reliably or described more accurately than before, that is worth taking seriously. If nothing changes, that tells you something too.
 
-For Google specifically, traffic from AI Overviews and AI Mode is included in Search Console's Performance report, counted within the "Web" search type, and a separate [generative AI performance report](https://support.google.com/webmasters/answer/16984139) shows it on its own. Remember that changes take time to be picked up: Google says crawling can take anywhere from several days to several months, depending on how often its systems decide a page needs refreshing.
+For Google specifically, traffic from AI Overviews and AI Mode is included in Search Console's Performance report, counted within the "Web" search type, and a separate [generative AI performance report](https://support.google.com/webmasters/answer/16984139) shows it on its own. Remember that changes take time to be picked up: Google says crawling can take anywhere from a few days to a few weeks.
 
 Be careful about giving your changes the credit. Assistants change on their own, so a better result might come from your work or from an update you never saw. Note what you changed and when, and don't declare success early. There is more on this in [measuring progress](/guide/#measurement).

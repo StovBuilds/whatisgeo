@@ -9,8 +9,8 @@ ours:
   - product: "visibilitytoai"
     why: "If you want to check whether ChatGPT, Claude, Gemini and Perplexity actually name and cite your business for buyers' questions, this measures it."
 sources:
-  - label: "Google Search Central: AI features and your website"
-    url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Google Search Central: Optimizing your website for generative AI features on Google Search"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
   - label: "Aggarwal et al., GEO: Generative Engine Optimization (KDD 2024)"
     url: "https://arxiv.org/abs/2311.09735"
   - label: "OpenAI: overview of OpenAI crawlers"
@@ -31,7 +31,7 @@ faq:
   - q: "Is AI SEO the same as GEO?"
     a: "It depends who is writing. Search Engine Land's guide treats AI SEO as the broader practice with GEO inside it, while other writers use the two as synonyms. GEO as a term comes from a 2023 research paper, published at KDD 2024."
   - q: "Do I need a separate strategy for AI search, or is normal SEO enough?"
-    a: "For Google, its documentation says specific optimisation is not required for AI Overviews and AI Mode, and the same SEO fundamentals apply. For other AI products, the documented extra step is making sure their search crawlers are allowed in robots.txt. Answer-first writing and testing with real questions are sensible practice, not requirements."
+    a: "For Google, its documentation says optimising for AI Overviews and AI Mode is still SEO, and the same fundamentals apply. For other AI products, the documented extra step is making sure their search crawlers are allowed in robots.txt. Answer-first writing and testing with real questions are sensible practice, not requirements."
   - q: "Can ChatGPT do SEO for me?"
     a: "It can help with tasks such as outlining, drafting and summarising, but it does not check its own facts or take responsibility for what you publish. You still need to review the work and make sure the page genuinely helps the reader."
   - q: "Can anyone guarantee my site will be cited in AI answers?"
@@ -40,7 +40,7 @@ published: 2026-10-18
 updated: 2026-12-10
 status: "published"
 ---
-When someone says "AI SEO", first find out which job they mean, because the advice for each is different. For the visibility job, Google's own documentation says its AI features need no special optimisation beyond normal SEO. The other AI companies document crawlers you can allow or block.
+When someone says "AI SEO", first find out which job they mean, because the advice for each is different. For the visibility job, Google's own documentation says optimising for its AI features is still SEO. The other AI companies document crawlers you can allow or block.
 
 ## The two meanings of AI SEO
 
@@ -72,11 +72,11 @@ This is the most solid ground, because it is written down by the companies runni
 
 ### Google AI Overviews and AI Mode
 
-Google Search Central's page on AI features says:
+Google Search Central's guide to generative AI features says:
 
-- **No special optimisation is required.** It says optimising for these features is still SEO, and you don't need to write in a specific way for them.
+- **Still SEO.** It says optimising for these features is still SEO, and you don't need to write in a specific way for them.
 - **Eligibility.** To be shown as a supporting link, a page must be indexed and eligible to appear in Google Search with a snippet. The site must also be included in Search generative AI features in Search Console.
-- **Controls.** Robots.txt rules for Googlebot control crawling for Search, including its AI features. To limit what is shown from your pages, use `nosnippet`, `data-nosnippet`, `max-snippet` or `noindex`. Google-Extended is the separate control for limiting AI training and grounding in some of Google's other systems.
+- **Controls.** Googlebot access covers Search, including its AI features, and Search Console has a setting to exclude a site from them. To limit what is shown from your pages, use `nosnippet`, `data-nosnippet`, `max-snippet` or `noindex`. Google-Extended is the separate control for limiting AI training and grounding in some of Google's other systems.
 - **Measurement.** Traffic from AI features is included in Search Console's Performance report, under the "Web" search type. A separate [generative AI performance report](https://support.google.com/webmasters/answer/16984139) shows clicks and impressions for AI Overviews and AI Mode.
 
 ### OpenAI, Anthropic and Perplexity

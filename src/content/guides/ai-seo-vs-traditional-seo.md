@@ -10,8 +10,8 @@ ours:
     why: "Once the foundations are in place, it checks whether ChatGPT, Claude, Gemini and Perplexity actually name and cite your company for your buyers' questions."
 related: ["what-is-ai-seo","geo-vs-seo","seo-vs-geo-vs-aeo","is-ai-content-good-for-seo","how-to-measure-ai-visibility","will-ai-replace-seo"]
 sources:
-  - label: "Google Search Central: AI features and your website"
-    url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Google Search Central: Optimizing your website for generative AI features on Google Search"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
   - label: "Search Console Help: Generative AI performance report (Search)"
     url: "https://support.google.com/webmasters/answer/16984139"
   - label: "Google Search Central: Guidance on using generative AI content on your website"
@@ -28,6 +28,8 @@ sources:
     url: "https://arxiv.org/abs/2311.09735"
   - label: "Aggarwal et al., GEO: Generative Engine Optimization (full text, v3)"
     url: "https://arxiv.org/html/2311.09735v3"
+  - label: "Google: AI Overviews and AI Mode in Search (May 2025)"
+    url: "https://search.google/pdf/google-about-AI-overviews-AI-Mode.pdf"
 faq:
   - q: "Is AI SEO replacing traditional SEO?"
     a: "Not according to the platforms. Google says the same foundational SEO best practices apply to AI Overviews and AI Mode, with the added condition that a site is included in Google's Search generative AI features, so traditional SEO stays the base for both meanings of AI SEO."
@@ -75,12 +77,12 @@ Cost, ROI and speed figures attached to AI SEO tools usually come from the compa
 
 ### Google AI Overviews and AI Mode
 
-Google's AI features page is the clearest primary source here (documented):
+Google's guide to generative AI features is the clearest primary source here (documented):
 
-- You can apply the same foundational SEO best practices to AI features as to Google Search overall.
+- The best practices for SEO continue to be relevant to AI features.
 - To be shown as a supporting link, a page must be indexed and eligible to be shown in Google Search with a snippet. The site must also be included in Search generative AI features in Search Console, which is the default.
-- Specific optimisation "isn't required" for AI Overviews and AI Mode, though existing SEO fundamentals "continue to be worthwhile".
-- AI Overviews only appear when Google's systems judge them to add something to classic Search, and they "often don't trigger".
+- Optimising for generative AI search is "still SEO", and you don't need to write in a specific way for it.
+- AI Overviews do not appear on every query, as Google's [longer document on the two features](https://search.google/pdf/google-about-AI-overviews-AI-Mode.pdf) says.
 - robots.txt rules for Googlebot control how your site is crawled for Search. Google-Extended is a separate control for training and grounding in some of Google's other systems.
 
 ### ChatGPT, Claude and Perplexity
@@ -115,7 +117,7 @@ The middle column changes only the method. The real difference is in the last co
 
 ## What stays the same across all three
 
-Pages that can be crawled and indexed. Content that is accurate and answers the question properly. Internal links a crawler can follow. Important content available as text, and structured data that matches what is visible on the page. Google lists each of these as still worthwhile for its AI features (documented).
+Pages that can be crawled and indexed. Content that is accurate and answers the question properly. A good page experience and little duplicate content. Google lists these as still worthwhile for its AI features (documented).
 
 If you have been doing traditional SEO well, that work carries straight over. If you have not, adding AI on top will not make up for it. The home guide's [GEO vs SEO section](/guide/#geo-vs-seo) covers where they overlap in more depth.
 
@@ -123,7 +125,7 @@ If you have been doing traditional SEO well, that work carries straight over. If
 
 | Kind of claim | Examples on this page | How much weight to give it |
 |---|---|---|
-| Documented | Google's AI features page, its AI content guidance, spam policies and Search Console help; the OpenAI, Anthropic and Perplexity crawler pages | The platform's own statement. Check the page date, because these change |
+| Documented | Google's guide to generative AI features, its AI content guidance, spam policies and Search Console help; the OpenAI, Anthropic and Perplexity crawler pages | The platform's own statement. Check the page date, because these change |
 | Research | Aggarwal et al., KDD 2024 | Evidence under stated conditions, with stated limits |
 | Practice | The order of work suggested below | A recommendation. Useful, never a guarantee |
 
@@ -138,6 +140,6 @@ We recommend the same order in both situations: the foundations first, then your
 
 ## What nobody can promise
 
-Google's AI features page explains what makes a page eligible. It does not promise inclusion, and AI Overviews often do not appear at all. None of the crawler pages from OpenAI, Anthropic or Perplexity says that allowing their bots will get you cited. The GEO research reports results on its own benchmark and tells you nothing certain about your site.
+Google's guide to generative AI features explains what makes a page eligible. It does not promise inclusion, and AI Overviews often do not appear at all. None of the crawler pages from OpenAI, Anthropic or Perplexity says that allowing their bots will get you cited. The GEO research reports results on its own benchmark and tells you nothing certain about your site.
 
 So anyone promising citations, a fixed timeline or a return on investment is promising something the platforms themselves do not. What you can do is make your pages eligible, accessible and useful, test changes carefully, and read research with its limits in mind.

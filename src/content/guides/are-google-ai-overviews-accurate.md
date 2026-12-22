@@ -12,14 +12,18 @@ related: ["what-are-google-ai-overviews","how-to-track-ai-overviews","ai-visibil
 sources:
   - label: "Google Search Help: AI Overviews in Google Search"
     url: "https://support.google.com/websearch/answer/14901683"
-  - label: "Google Search Central: AI features and your website"
-    url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Google Search Central: Optimizing your website for generative AI features on Google Search"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
   - label: "Google blog, 30 May 2024: AI Overviews: About last week"
     url: "https://blog.google/products/search/ai-overviews-update-may-2024/"
   - label: "Oumi, 14 April 2026: Oumi's Study Finds 50% of AI Overviews Untrustworthy (method and findings)"
     url: "https://oumi.ai/blog/oumis-study-finds-50-of-ai-overviews"
   - label: "Ars Technica, April 2026: Testing suggests Google's AI Overviews tell millions of lies per hour (includes Google's response)"
     url: "https://arstechnica.com/google/2026/04/analysis-finds-google-ai-overviews-is-wrong-10-percent-of-the-time/"
+  - label: "Google Search Central Blog: Top ways to ensure your content performs well in AI experiences on Search (May 2025)"
+    url: "https://developers.google.com/search/blog/2025/05/succeeding-in-ai-search"
+  - label: "Google Search Central: Attribution and factuality in Search generative AI features"
+    url: "https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality"
 faq:
   - q: "Are Google AI Overviews accurate?"
     a: "Often, but not reliably. Oumi's test for The New York Times found about 91% of overviews gave the right answer to hard factual questions, but only 39% were correct and fully supported by their cited sources. Google itself says AI Overviews can and will make mistakes."
@@ -41,7 +45,7 @@ This page keeps three kinds of claim apart: what Google documents, what a named 
 
 ## What Google says about accuracy and mistakes
 
-**Google's documentation.** The Search Help page on AI Overviews says generative AI "may provide inaccurate or offensive information" and that "AI Overviews can and will make mistakes". It also carries a shorter warning: "AI responses may include mistakes." Google gives no accuracy percentage on that page or on its Search Central page "AI features and your website".
+**Google's documentation.** The Search Help page on AI Overviews says generative AI "may provide inaccurate or offensive information" and that "AI Overviews can and will make mistakes". It also carries a shorter warning: "AI responses may include mistakes." Google gives no accuracy percentage on that page or on its Search Central guide to generative AI features.
 
 **Google's account of how overviews are built.** In "AI Overviews: About last week" (30 May 2024), Google's VP of Search, Elizabeth Reid, wrote that the model behind AI Overviews is "integrated with our core web ranking systems" and is "built to only show information that is backed up by top web results". She said overviews "generally don't 'hallucinate'" in the way other chatbots can. When they go wrong, she wrote, it is usually from "misinterpreting queries, misinterpreting a nuance of language on the web, or not having a lot of great information available". The post also says Google's own tests put AI Overviews' accuracy "on par with" featured snippets. That is Google's claim about its own product, and the post gives no figure or method.
 
@@ -112,10 +116,10 @@ The page adds that you can also give feedback from the three-dot menu at the top
 
 Start by capturing the evidence: the exact search, a screenshot, the date and the cited links. The cited pages often show where the wrong fact came from.
 
-Then work through these steps. The first two come from Google's Search Central guidance on AI features; the rest are our recommendations. None of them guarantees a correction or a timeframe.
+Then work through these steps. The first two draw on Google's Search Central guidance; the rest are our recommendations. None of them guarantees a correction or a timeframe.
 
-1. **Keep your Business Profile and Merchant Center details up to date.** Google lists this among its SEO best practices for AI features, along with making sure structured data matches the visible text on the page.
-2. **Make important facts available as text on your own pages**, which is also on Google's list. State prices, locations, services and opening hours plainly, in one place, and keep them current.
+1. **Keep your Business Profile and Merchant Center details up to date.** Google points to these for AI responses, and separately asks that structured data matches the visible content.
+2. **Make important facts available as text on your own pages**, which Google also advises. State prices, locations, services and opening hours plainly, in one place, and keep them current.
 3. **Fix contradictions elsewhere.** If an old directory listing, press release or review site carries the wrong detail, correct it at the source where you can.
 4. **Report the overview** using the steps above, and link to the page with the correct information.
 5. **Check again over time.** An [AI visibility audit](/ai-visibility-audit/) sets out how to record what AI tools say about you, and [how to track AI Overviews](/how-to-track-ai-overviews/) covers monitoring the overviews themselves. For measuring progress in general, see [measuring progress](/guide/#measurement).

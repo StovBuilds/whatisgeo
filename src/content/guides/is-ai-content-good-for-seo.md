@@ -18,8 +18,8 @@ sources:
     url: "https://developers.google.com/search/docs/essentials/spam-policies"
   - label: "Google Search Central: Creating helpful, reliable, people-first content"
     url: "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
-  - label: "Google Search Central: AI features and your website"
-    url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Google Search Central: Optimizing your website for generative AI features on Google Search"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
 faq:
   - q: "Does Google penalise AI-generated content?"
     a: "Not for being AI-generated. Google says appropriate use of AI or automation is not against its guidelines, and that using automation to generate content primarily to manipulate search rankings breaks its spam policies."
@@ -112,7 +112,7 @@ The [GEO principles](/guide/#principles) in our main guide apply the same thinki
 
 ## Does this change for AI Overviews, ChatGPT and Perplexity?
 
-For Google, no. Google's page on AI features says the same foundational SEO best practices apply to AI Overviews and AI Mode as to Search overall, including creating helpful, reliable, people-first content. To be shown as a supporting link, a page must be indexed and eligible to appear in Search with a snippet, and the site must be included in Search generative AI features in Search Console. Our guide to [Google AI Overviews](/how-to-rank-in-google-ai-overviews/) goes into more detail.
+For Google, no. Google's guide to generative AI features says SEO best practices continue to apply to AI Overviews and AI Mode, including creating helpful, reliable, people-first content. To be shown as a supporting link, a page must be indexed and eligible to appear in Search with a snippet, and the site must be included in Search generative AI features in Search Console. Our guide to [Google AI Overviews](/how-to-rank-in-google-ai-overviews/) goes into more detail.
 
 For ChatGPT, Perplexity and other assistants, this page quotes no documentation on AI-written content, and we will not invent any. As practice and no more: accurate, clearly sourced pages with a named author seem sensible to aim for if you want to be cited, and nothing guarantees a mention. For how the two disciplines overlap, see [GEO vs SEO](/guide/#geo-vs-seo) and our guide to [LLM SEO](/llm-seo/).
 

@@ -14,8 +14,8 @@ sources:
     url: "https://blog.google/inside-google/company-announcements/expanded-reddit-partnership/"
   - label: "OpenAI and Reddit: OpenAI and Reddit Partnership (16 May 2024)"
     url: "https://openai.com/index/openai-and-reddit-partnership/"
-  - label: "Google Search Central: AI features and your website"
-    url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Google Search Central: Optimizing your website for generative AI features on Google Search"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
   - label: "Google Search Central: Discussion forum structured data"
     url: "https://developers.google.com/search/docs/appearance/structured-data/discussion-forum"
   - label: "Reddit Rules"
@@ -71,7 +71,7 @@ Neither announcement says how much weight Reddit content gets in an answer, or t
 
 ### What Google documents for its AI features
 
-Google's page on AI features and your website says there are "no additional requirements to appear in AI Overviews or AI Mode, nor other special optimizations necessary" beyond normal Search eligibility. It describes "query fan-out", where the features run several related searches across subtopics and data sources. That is one reason they can show a wider set of links than a classic results page. The page does not single out forums or Reddit.
+Google's guide to generative AI features says a page must be indexed and eligible for a snippet, and the site included in Search generative AI features in Search Console. It describes "query fan-out", where the features run several related searches at once. That is one reason they can show a wider set of links than a classic results page. The page does not single out forums or Reddit.
 
 Google also publishes discussion forum structured data (`DiscussionForumPosting`) for forum-style sites where people "collectively share first-hand perspectives". It says this helps Search "better identify online discussions across the web". The markup is for sites that host user posts. Google says not to use it for content written by a site's own publishers, so a business cannot add it to its own articles.
 
@@ -110,7 +110,7 @@ The best-known paper is Aggarwal et al., *GEO: Generative Engine Optimization*, 
 
 ## Reddit versus your own site and other sources AI cites
 
-Reddit is one source among many, and which sources an answer uses depends on the question. Google's own documentation describes its AI features searching across subtopics and data sources to build a response.
+Reddit is one source among many, and which sources an answer uses depends on the question. Google's own documentation describes its AI features running related searches to build a response.
 
 For a business, the differences look like this:
 

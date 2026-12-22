@@ -10,8 +10,8 @@ ours:
     why: "If you want a tool to put through this test, it runs buyer questions across ChatGPT, Claude, Gemini and Perplexity and records whether your company is named and cited, and you should check it the same way as any other."
 related: ["generative-engine-optimization-tools","how-to-measure-ai-visibility","ai-visibility-checker","ai-visibility-audit"]
 sources:
-  - label: "Google Search Central: AI features and your website"
-    url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Google Search Central: Optimizing your website for generative AI features on Google Search"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
   - label: "Anthropic (Claude docs): Glossary, temperature"
     url: "https://docs.claude.com/en/docs/about-claude/glossary"
   - label: "OpenAI Cookbook: How to make your completions outputs consistent with the seed parameter"

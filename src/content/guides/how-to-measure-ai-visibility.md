@@ -9,8 +9,8 @@ ours:
   - product: "visibilitytoai"
     why: "Once you know what you want to track, it runs buyer questions across ChatGPT, Claude, Gemini and Perplexity and records whether your company is named and cited, so you don't have to rerun them by hand."
 sources:
-  - label: "Google Search Central: AI features and your website"
-    url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Google Search Central: Optimizing your website for generative AI features on Google Search"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
   - label: "Bing Webmaster Tools help: AI Performance"
     url: "https://www.bing.com/webmasters/help/ai-performance-9f8e7d6c"
   - label: "Bing Webmaster Blog: Introducing AI Performance in Bing Webmaster Tools Public Preview (February 2026)"
@@ -31,6 +31,8 @@ sources:
     url: "https://arxiv.org/html/2311.09735v3"
   - label: "Search Console Help: Generative AI performance report (Search)"
     url: "https://support.google.com/webmasters/answer/16984139"
+  - label: "Google: AI Overviews and AI Mode in Search (May 2025)"
+    url: "https://search.google/pdf/google-about-AI-overviews-AI-Mode.pdf"
 faq:
   - q: "How do I check if ChatGPT mentions my business?"
     a: "Ask it the questions your buyers ask, mostly without naming your business, in a fresh or temporary chat. Run each question more than once and record whether you are named, cited and described correctly. A rate across runs tells you far more than one answer."
@@ -61,7 +63,7 @@ You can measure:
 - crawler and user-triggered visits from AI companies in your server logs
 - the figures Google and Bing report to site owners
 
-You cannot measure a stable position. Google says AI Mode and AI Overviews "may use different models and techniques, so the set of responses and links they show will vary", and that AI Overviews often don't appear at all. Bing says its own AI Performance report "does not measure rankings, authority, performance, or importance". Treat every figure as a sample from a system that keeps moving. For how these answers get put together in the first place, see [how AI answers happen](/guide/#how-it-works).
+You cannot measure a stable position. Google says "a different set of responses and links will likely appear" in AI Mode and AI Overviews for the same query, and that AI Overviews don't appear on every query. Bing says its own AI Performance report "does not measure rankings, authority, performance, or importance". Treat every figure as a sample from a system that keeps moving. For how these answers get put together in the first place, see [how AI answers happen](/guide/#how-it-works).
 
 ## Step 1: Build a fixed prompt set from real buyer questions
 

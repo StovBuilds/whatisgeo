@@ -21,8 +21,8 @@ sources:
     url: "https://developers.google.com/search/blog/2023/02/google-search-and-ai-content"
   - label: "Google Search Central: Spam policies for Google web search (scaled content abuse)"
     url: "https://developers.google.com/search/docs/essentials/spam-policies"
-  - label: "Google Search Central: AI features and your website"
-    url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Google Search Central: Optimizing your website for generative AI features on Google Search"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
 faq:
   - q: "Is Surfer SEO's AI content detector accurate?"
     a: "Surfer describes it as known for its accuracy, but the page we read publishes no measured accuracy rate or test method. Surfer's own FAQ says detectors are not perfect, produce false positives and need human oversight."
@@ -31,7 +31,7 @@ faq:
   - q: "Can an AI detector prove a text was written by AI?"
     a: "No. A detector only estimates how closely a text resembles machine writing. Liang et al. (2023) found that the detectors they tested wrongly flagged more than half of a set of essays by non-native English writers as AI-generated."
   - q: "Does passing an AI detector help a page rank or get cited in AI answers?"
-    a: "None of the Google documentation we have read says a detector score affects ranking or AI features. Google says the same foundational SEO practices apply to its AI features as to Search overall."
+    a: "None of the Google documentation we have read says a detector score affects ranking or AI features. Google says SEO best practices continue to be relevant to its AI features."
   - q: "Should I use an AI humaniser to get past a detector?"
     a: "We do not recommend it. Rewriting for a classifier does nothing for accuracy or value, which is what Google's guidance asks for. Time spent fact-checking and adding first-hand detail does more for readers."
 published: 2026-10-19
@@ -100,4 +100,4 @@ Put the time into the page itself. Answer the question directly, back up claims 
 
 ## Detectors and AI visibility
 
-AI visibility means whether assistants such as ChatGPT, Gemini, Perplexity and Google's AI features mention and cite you. Google says you can apply the same foundational SEO best practices to its AI features as to Search overall. Nothing in the Google documentation we have read, and nothing on Surfer's page, says a detector score affects whether a page is cited in an AI answer. A low AI score is not a visibility strategy. The documented guidance points to clear, accurate, well-sourced pages that crawlers can reach.
+AI visibility means whether assistants such as ChatGPT, Gemini, Perplexity and Google's AI features mention and cite you. Google says the best practices for SEO continue to be relevant to its AI features. Nothing in the Google documentation we have read, and nothing on Surfer's page, says a detector score affects whether a page is cited in an AI answer. A low AI score is not a visibility strategy. The documented guidance points to clear, accurate, well-sourced pages that crawlers can reach.

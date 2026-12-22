@@ -10,8 +10,8 @@ ours:
     why: "If your next question is how AI systems describe your business, Hilyt publishes an open, AI-readable profile alongside the markup on your own site."
 related: ["how-to-rank-in-google-ai-overviews","what-is-ai-visibility","how-to-rank-in-chatgpt"]
 sources:
-  - label: "Google Search Central: AI features and your website"
-    url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Google Search Central: Optimizing your website for generative AI features on Google Search"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
   - label: "Google Search Central: Introduction to structured data markup"
     url: "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data"
   - label: "Google Search Central: General structured data guidelines"
@@ -59,7 +59,7 @@ No platform we cite here says that schema decides which sources an AI answer use
 
 ### Google on AI Overviews and AI Mode
 
-Google's guide to AI features says that to be eligible as a supporting link in AI Overviews or AI Mode, "a page must be indexed and eligible to be shown in Google Search with a snippet, fulfilling the Search technical requirements", and that the site must be included in Search generative AI features in Search Console. It adds: "Structured data isn't required for generative AI search, and there's no special schema.org markup you need to add."
+Google's guide to generative AI features says that to be eligible as a supporting link in AI Overviews or AI Mode, "a page must be indexed and eligible to be shown in Google Search with a snippet, fulfilling the Search technical requirements", and that the site must be included in Search generative AI features in Search Console. It adds: "Structured data isn't required for generative AI search, and there's no special schema.org markup you need to add."
 
 The guide still suggests using structured data as part of SEO, for rich results. Google's [May 2025 post on AI experiences](https://developers.google.com/search/blog/2025/05/succeeding-in-ai-search) asks that the markup matches what is visible on the page. Neither presents schema as a way in. Our guide to [ranking in Google AI Overviews](/how-to-rank-in-google-ai-overviews/) covers the rest of Google's advice.
 

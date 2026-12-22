@@ -10,8 +10,8 @@ ours:
     why: "If you want to see, after a course, whether ChatGPT, Claude, Gemini and Perplexity name and cite your company for your buyers' questions, it is one way to track that over time."
 related: ["what-is-ai-seo","ai-seo-tools","generative-engine-optimization-agency","how-to-measure-ai-visibility"]
 sources:
-  - label: "Google Search Central: AI features and your website"
-    url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Google Search Central: Optimizing your website for generative AI features on Google Search"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
   - label: "Google Search Central: Google Search's guidance on using generative AI content on your website"
     url: "https://developers.google.com/search/docs/fundamentals/using-gen-ai-content"
   - label: "Google Search Central Blog: Google Search's guidance about AI-generated content (February 2023)"
@@ -67,7 +67,7 @@ Plenty of people need both. Check which one a course actually teaches before you
 
 These are the topics we would expect. Most can be checked against a document the platform publishes itself.
 
-**The foundations are ordinary SEO.** Google's guidance on AI features says you can apply the same foundational SEO best practices to AI Overviews and AI Mode as to Search overall. To be eligible to appear as a supporting link, a page must be indexed and eligible to be shown in Google Search with a snippet, and the site must be included in Search generative AI features in Search Console, which is the default. A course that skips this, or hides it under a new acronym, is starting in the wrong place.
+**The foundations are ordinary SEO.** Google's guide to generative AI features says SEO best practices continue to be relevant to AI Overviews and AI Mode. To be eligible to appear as a supporting link, a page must be indexed and eligible to be shown in Google Search with a snippet, and the site must be included in Search generative AI features in Search Console, which is the default. A course that skips this, or hides it under a new acronym, is starting in the wrong place.
 
 **AI-assisted content, with its limits.** Google's 2023 guidance says appropriate use of AI or automation is not against its guidelines, while using it to generate content mainly to manipulate rankings breaks its spam policies. Its current page on generative AI content warns that generating many pages without adding value for users may breach the scaled content abuse policy, and says it is critical to fact-check and review AI-generated content before publishing. A good course teaches that review step. One that shows you how to publish hundreds of pages with no checking is teaching you to break a published policy.
 

@@ -9,8 +9,8 @@ ours:
   - product: "visibilitytoai"
     why: "Search Console cannot show you whether ChatGPT, Claude, Gemini and Perplexity name and cite your company for buyers' questions, and this measures that."
 sources:
-  - label: "Google Search Central: AI features and your website"
-    url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Google Search Central: Optimizing your website for generative AI features on Google Search"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
   - label: "Google Search Help: Get AI-powered responses with AI Mode in Google Search"
     url: "https://support.google.com/websearch/answer/16011537?hl=en"
   - label: "Search Console Help: What are impressions, position, and clicks?"
@@ -23,11 +23,15 @@ sources:
     url: "https://arxiv.org/abs/2311.09735"
   - label: "Search Console Help: Generative AI performance report (Search)"
     url: "https://support.google.com/webmasters/answer/16984139"
+  - label: "Google: AI Overviews and AI Mode in Search (May 2025)"
+    url: "https://search.google/pdf/google-about-AI-overviews-AI-Mode.pdf"
+  - label: "Google Search Central: Ask Google to recrawl your URLs"
+    url: "https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl"
 faq:
   - q: "Do I need to do anything different for Google AI Mode?"
     a: "No special technique, Google says. The same foundational SEO best practices apply. A page has to be indexed and eligible to show with a snippet, and the site included in Search generative AI features in Search Console, before it can be a supporting link."
   - q: "Is AI Mode SEO different from AI Overviews SEO?"
-    a: "Google gives one set of guidance that covers both. It also says the two may use different models and techniques, so the answers and links each one shows will vary."
+    a: "Google gives one set of guidance that covers both. Google also says the answers and links each one shows are likely to differ."
   - q: "How do I stop my content appearing in AI Mode?"
     a: "Use nosnippet, or max-snippet, to stop or limit your content being used as a direct input. Use data-nosnippet for parts of a page, or noindex to keep the page out of Search entirely. Blocking Google-Extended will not do it, because Google says it does not affect inclusion in Google Search."
   - q: "Will AI Mode reduce my traffic?"
@@ -46,25 +50,25 @@ AI Mode is a conversational search experience inside Google Search. Google's hel
 
 ## What Google says you need to do (and what it says you do not)
 
-Google's page "AI features and your website" covers AI Overviews and AI Mode together. In its own words, you can apply "the same foundational SEO best practices for AI features as you do for Google Search overall", and "specific optimization isn't required for AI Overviews and AI Mode". On technical requirements it is blunt: "There are no additional technical requirements."
+Google's guide to generative AI features covers AI Overviews and AI Mode together. In its own words, "The best practices for SEO continue to be relevant" and optimising for generative AI search is "still SEO". On eligibility, it says that on top of Search's technical requirements, "a site must be included in Search generative AI features in Search Console".
 
 It then lists SEO fundamentals it still calls worthwhile. This list is Google's:
 
-- allow crawling in robots.txt, and by any CDN or hosting infrastructure
-- make content easy to find through internal links
+- keep your content crawlable
+- use semantic HTML where possible
+- follow JavaScript SEO best practices if you use JavaScript
 - provide a good page experience
-- make sure important content is available in textual form
+- reduce duplicate content
 - support text with high-quality images and video where relevant
-- make sure structured data matches the visible text on the page
-- keep Merchant Center and Business Profile information up to date
+- use Merchant Center and Business Profile where appropriate
 
 That is the documented baseline. Many top results for this search come from agencies and vendors with a reason to say the rules have changed, and Google's own documentation does not say so. Documentation can't tell you everything about how a system behaves. Still, it is the only primary source on what Google asks of site owners, so start there.
 
 ## How AI Mode finds pages: query fan-out and what it means for your content
 
-Google says both AI Overviews and AI Mode "may use a 'query fan-out' technique", issuing multiple related searches across subtopics and data sources to build a response. The AI Mode help page puts it more plainly: AI Mode divides your question into subtopics, searches for each one at the same time, then brings the results together. Google says this lets it show "a wider and more diverse set of helpful links" than a classic web search.
+Google says both AI Overviews and AI Mode may use "query fan-out", a set of related searches run at the same time to build a response. The AI Mode help page puts it more plainly: AI Mode divides your question into subtopics, searches for each one at the same time, then brings the results together. Google's longer document says this helps it show "a wider and more diverse set of helpful web content".
 
-Google also says AI Mode and AI Overviews "may use different models and techniques", so the responses and links they show will vary. The guidance for site owners is the same for both, but you should expect different outputs.
+Google also says AI Mode uses more advanced models and techniques, so "a different set of responses and links will likely appear for the same query". The guidance for site owners is the same for both, but you should expect different outputs.
 
 What this means for your content is our interpretation, because Google publishes no recipe. If one question turns into several searches, a page that covers the question properly, plus the subtopics and follow-ups a reader would naturally have, has more chances to match one of them. Padding is a different matter. Thin sections written to touch more phrases help nobody, and the GEO research below found keyword stuffing did little. For the bigger picture of how AI answers are put together, see [how AI answers happen](/guide/#how-it-works). For where this overlaps with ordinary search work, see [GEO and SEO](/guide/#geo-vs-seo).
 
@@ -72,9 +76,9 @@ What this means for your content is our interpretation, because Google publishes
 
 This part is documented and mechanical, so it is worth getting exactly right.
 
-**Eligibility.** Google says: "To be eligible to be shown as a supporting link in AI Overviews or AI Mode, a page must be indexed and eligible to be shown in Google Search with a snippet". That is two conditions. If a page fails either one, it can't be a supporting link.
+**Eligibility.** Google says "a page must be indexed and eligible to be shown in Google Search with a snippet", and the site "must be included in Search generative AI features in Search Console". If a page fails any of those, it can't be a supporting link.
 
-**Controls.** Google says robots.txt rules for Googlebot are how you manage crawling for Search, AI features included. To limit what is shown, it points to `nosnippet`, `data-nosnippet`, `max-snippet` and `noindex`. Its robots meta tag documentation spells out what each one does to AI features:
+**Controls.** Google says Googlebot access covers Search, AI features included. To limit what is shown, it points to `nosnippet`, `data-nosnippet`, `max-snippet` and `noindex`. Its robots meta tag documentation spells out what each one does to AI features:
 
 | Control | What Google documents |
 | --- | --- |
@@ -87,7 +91,7 @@ Watch for two traps. First, Google can only read these rules on pages it is allo
 
 Restricting snippets is a trade-off, because it limits what AI Mode can use and show. Choose it deliberately.
 
-What if you have added a preview control and your content still appears in AI features? Google suggests using the URL Inspection tool to check that Googlebot actually received the control, then allowing time for a recrawl. It says recrawling can take "several days to several months".
+What if you have added a preview control and your content still appears in AI features? Use the URL Inspection tool to check that Googlebot received the control and to ask for a recrawl. Google says crawling can take anywhere from a few days to a few weeks.
 
 ## What to check and improve: a practical checklist
 
@@ -114,7 +118,7 @@ The same caution applies to vendor claims. This page uses no traffic, click-thro
 
 ## How to see AI Mode in your reporting
 
-Google says traffic from AI features is included in your overall search traffic in Search Console, in the Performance report under the "Web" search type. A separate [generative AI performance report](https://support.google.com/webmasters/answer/16984139) shows clicks, impressions and click-through rate for AI Overviews and AI Mode together.
+Traffic from AI features is included in your overall search traffic in Search Console, in the Performance report under the "Web" search type. A separate [generative AI performance report](https://support.google.com/webmasters/answer/16984139) shows clicks, impressions and click-through rate for AI Overviews and AI Mode together.
 
 Search Console's help page on how data is counted gives these details for AI Mode:
 

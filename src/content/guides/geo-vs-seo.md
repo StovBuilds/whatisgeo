@@ -9,8 +9,8 @@ ours:
   - product: "visibilitytoai"
     why: "Once the foundations are in place, it checks whether ChatGPT, Claude, Gemini and Perplexity actually name and cite your company for your buyers' questions."
 sources:
-  - label: "Google Search Central: AI features and your website"
-    url: "https://developers.google.com/search/docs/appearance/ai-features"
+  - label: "Google Search Central: Optimizing your website for generative AI features on Google Search"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
   - label: "Bing Webmaster Guidelines"
     url: "https://www.bing.com/webmasters/help/webmaster-guidelines-30fba23a"
   - label: "Google Search Central: In-depth guide to how Google Search works"
@@ -27,6 +27,10 @@ sources:
     url: "https://arxiv.org/abs/2311.09735"
   - label: "Aggarwal et al., GEO: Generative Engine Optimization (full text, v3)"
     url: "https://arxiv.org/html/2311.09735v3"
+  - label: "Google: AI Overviews and AI Mode in Search (May 2025)"
+    url: "https://search.google/pdf/google-about-AI-overviews-AI-Mode.pdf"
+  - label: "Search Console Help: Generative AI performance report (Search)"
+    url: "https://support.google.com/webmasters/answer/16984139"
 faq:
   - q: "What is the difference between GEO and SEO?"
     a: "SEO aims to rank pages in search results. GEO aims to get your content cited or accurately described in AI-generated answers. The technical foundations are largely shared; the goal and the way you measure it differ."
@@ -37,7 +41,7 @@ faq:
   - q: "What is AEO vs GEO vs SEO?"
     a: "SEO targets rankings in search results. AEO (answer engine optimisation) and GEO both target being used in answers rather than a list of links. No standards body defines these labels, so ask anyone using them what they would actually change."
   - q: "Does Google treat AI Overviews content differently from normal ranking?"
-    a: "A page must be indexed and eligible to show with a snippet, the site must be included in Google's Search generative AI features, and existing SEO fundamentals still apply. Google also notes that AI Overviews and AI Mode may use different models and techniques, so the links they show vary."
+    a: "A page must be indexed and eligible to show with a snippet, the site must be included in Google's Search generative AI features, and existing SEO fundamentals still apply. Google also notes that AI Mode is likely to show different links from AI Overviews."
   - q: "Is Google Ads part of SEO?"
     a: "No. Google Ads is paid advertising, while SEO concerns unpaid results. Google states that it does not accept payment for crawling, indexing or ranking."
 published: 2026-10-18
@@ -75,7 +79,7 @@ The middle rows barely change. The differences sit at the top and bottom: what y
 
 Everything in this section is documented behaviour. Where a platform says nothing, we leave the gap.
 
-**Google (AI Overviews and AI Mode).** To be shown as a supporting link, "a page must be indexed and eligible to be shown in Google Search with a snippet", and the site must be included in Search generative AI features in Search Console. Google adds that optimising for these features is still SEO. It also notes that the two features may use different models and techniques, so the links they show will vary.
+**Google (AI Overviews and AI Mode).** To be shown as a supporting link, "a page must be indexed and eligible to be shown in Google Search with a snippet", and the site must be included in Search generative AI features in Search Console. Google adds that optimising for these features is still SEO. Its longer document on the two features says they are likely to show different links for the same query.
 
 **Bing (Copilot).** Bing's guidelines say its search and Copilot experiences "rely on the same core crawling, indexing, and ranking foundation as traditional search", and that SEO best practices also support eligibility for AI answers and citations. They also flag that some page controls affect Copilot: for example, NOCACHE limits Copilot to the URL, title and snippet.
 
@@ -97,7 +101,7 @@ The limits matter. These results come from a benchmark the authors built, metric
 
 ## Where GEO and SEO overlap
 
-Mostly everywhere. Both need pages that can be crawled and indexed, content that answers the question properly, and a site that is technically sound and clear about who is behind it. Google's AI features page lists ordinary SEO work as still worthwhile: allowing crawling in robots.txt and at your CDN, internal links, page experience, important content in text form, and structured data that matches the visible text (documented).
+Mostly everywhere. Both need pages that can be crawled and indexed, content that answers the question properly, and a site that is technically sound and clear about who is behind it. Google's guide to generative AI features lists ordinary SEO work as still worthwhile: crawlable content, page experience, less duplicate content and semantic HTML where possible (documented).
 
 If your SEO is weak, GEO work will not make up for it.
 
