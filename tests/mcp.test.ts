@@ -99,3 +99,21 @@ test('list_pages pages through a section', async () => {
   assert.equal(r.structuredContent.total, 1);
   assert.equal((await tool('list_pages', { section: 'nope' })).isError, true);
 });
+
+// Our own servers skip the count, so a check run from them never reaches it. This calls a tool as anyone else would, with
+// stand-ins for the bindings this site really has (wrangler.jsonc). visibilitytoai's calls failed this way, 2026-12-22.
+test('a tool call from an outside visitor is answered and counted once, without the IP or user agent', async () => {
+  const conf = readFileSync(new URL('../wrangler.jsonc', import.meta.url), 'utf8');
+  const bindings = (key: string) => [...(conf.match(new RegExp(`"${key}"\\s*:\\s*\\[([\\s\\S]*?)\\]`))?.[1] ?? '').matchAll(/"binding"\s*:\s*"(\w+)"/g)].map(m => m[1]);
+  const rows: unknown[][] = [];
+  const d1 = { prepare: () => ({ bind: (...values: unknown[]) => ({ run: async () => { rows.push(values); } }) }) };
+  assert.ok(bindings('d1_databases').length, 'wrangler.jsonc has a D1 binding');
+  const live = { ...env, ...Object.fromEntries([...bindings('analytics_engine_datasets').map(b => [b, { writeDataPoint() {} }]), ...bindings('d1_databases').map(b => [b, d1])]) };
+  const visit = async (ip: string) => (await (await mcp(new Request(`${env.SITE_URL}/mcp`, { method: 'POST', headers: { 'content-type': 'application/json', 'CF-Connecting-IP': ip, 'cf-ipcountry': 'GB', 'user-agent': 'Claude-User' }, body: JSON.stringify({ jsonrpc: '2.0', id: 1, method: 'tools/call', params: { name: 'list_pages', arguments: {} } }) }), live as never)).json()) as { result?: { isError?: boolean } };
+  const r = await visit('203.0.113.9');
+  assert.ok(r.result && !r.result.isError);
+  assert.equal(rows.length, 1);
+  assert.deepEqual(rows[0].slice(1), ['mcp_call', '/mcp', 'GB', JSON.stringify({ tool: 'list_pages', client: 'claude', error: false })]);
+  await visit('65.21.52.116');
+  assert.equal(rows.length, 1, 'our own calls are not counted');
+});
