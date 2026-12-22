@@ -1,7 +1,7 @@
 ---
 title: "What is GEO MCP server: use this site from your AI assistant"
 description: "A free, read-only MCP server at whatisgeo.app/mcp. Connect Claude, ChatGPT, Cursor or VS Code and your assistant can search and read every page here."
-updated: "2026-12-10"
+updated: "2026-12-22"
 ---
 <!-- copy: intro drafted by ScriptGrain in the whatisgeo.app voice profile (generation 34847705-81c1-46be-9657-0708c1ab341b), edited; setup steps checked against Anthropic and OpenAI docs 2026-11-02 -->
 
@@ -75,7 +75,11 @@ Add this to `.vscode/mcp.json`:
 
 ## What we record
 
-When a tool is called, we may count it: which tool, whether it worked, and a rough label for the kind of client (Claude, ChatGPT, Cursor and so on). We don't store what you searched for, which pages you asked for, your IP address or anything else about you.
+When a tool is called, we may count it. For each call we store the time, which tool it was, whether it worked, a rough label for the kind of client (Claude, ChatGPT, Cursor and so on) and the country the request came from, as reported by Cloudflare, our hosting provider.
+
+We also keep a log of visits from AI assistants and search engine crawlers across the whole site, and that includes requests to this server. For each one we store the time, the address requested (here, just `/mcp`), the country and the user agent, which is the name the software gives itself, such as `Claude-User`. We use the IP address to check whether the request really came from the company it names, and store the result of that check but not the address.
+
+We don't store what you searched for or which pages you asked for.
 
 ## Other machine-readable files
 
