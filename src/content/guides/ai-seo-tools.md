@@ -40,7 +40,7 @@ faq:
   - q: "What should a small business look for in an AI SEO tool?"
     a: "Our recommendation: one clearly named job, a trial on your own site, output you can verify, a person reviewing before anything goes live, and data you can export. Treat any promise of guaranteed rankings or citations as a warning sign."
 published: 2026-10-18
-updated: 2026-12-10
+updated: 2026-12-22
 status: "published"
 ---
 Before you compare a single product, decide which of the two groups you're shopping in and which job you need done. Most disappointment with these tools starts with buying the wrong kind for the problem you actually have.

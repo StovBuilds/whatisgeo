@@ -38,7 +38,7 @@ faq:
   - q: "Can I track AI visibility without paying for a tool?"
     a: "Yes, on a small scale. Run a fixed list of prompts by hand several times each, record whether you are named and cited, and repeat monthly. For Google, Search Console has a generative AI performance report for AI Overviews and AI Mode."
 published: 2026-10-22
-updated: 2026-12-10
+updated: 2026-12-22
 status: "published"
 ---
 SE Ranking sells AI tracking in two forms. The first is prompt tracking inside its main SEO platform, called the AI Results Tracker and grouped under what SE Ranking calls its AI Search Toolkit. The second is SE Visible, a standalone dashboard at visible.seranking.com. Below is what each covers, what its numbers mean and how to check them.

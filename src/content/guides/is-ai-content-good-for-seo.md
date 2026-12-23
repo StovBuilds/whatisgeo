@@ -32,7 +32,7 @@ faq:
   - q: "Do you need to disclose that content is AI-generated?"
     a: "The Search Central pages do not require it for ordinary web pages; Google suggests adding a disclosure where readers would reasonably expect one. Merchant Center is stricter: Google says AI-generated images need IPTC metadata and AI-generated product titles and descriptions must be labelled."
 published: 2026-10-18
-updated: 2026-12-10
+updated: 2026-12-22
 status: "published"
 ---
 The deciding question is why a page exists and what a reader gets from it. Google documents this clearly, and it also tells you to fact-check AI output before publishing, a step most flat "yes" or "no" answers leave out.

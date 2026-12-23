@@ -45,7 +45,7 @@ faq:
   - q: "Is llms.txt needed, and how is it different from robots.txt?"
     a: "It is not needed. robots.txt is an IETF standard (RFC 9309) that tells crawlers what they may access. llms.txt is an informal proposal that only describes your site, and no tool is obliged to read it."
 published: 2026-10-18
-updated: 2026-12-10
+updated: 2026-12-22
 status: "published"
 ---
 An llms.txt file is a plain Markdown index of your site, written for AI agents that fetch pages while they help someone. Whether it gets you cited by ChatGPT, Perplexity or Google's AI features is unproven: none of those platforms documents reading it for that purpose, and the largest analysis we found saw no link between having one and being cited.

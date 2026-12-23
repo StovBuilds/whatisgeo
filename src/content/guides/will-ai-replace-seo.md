@@ -38,7 +38,7 @@ faq:
   - q: "Will SEO exist in five years?"
     a: "Nobody can predict that, and a source that claims to know is guessing. What we can tell you is what platforms document today, and today they all depend on pages their crawlers can reach."
 published: 2026-10-18
-updated: 2026-12-10
+updated: 2026-12-22
 status: "published"
 ---
 Nothing we have read from Google, OpenAI, Perplexity or Anthropic, or in the best-known research paper on the topic, says that pages crawlers can reach stop mattering once AI writes the answers. The documented changes are narrower: where your content appears, and how you can see it. Anything about the longer term is a forecast.

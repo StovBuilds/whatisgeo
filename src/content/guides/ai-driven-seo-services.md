@@ -32,7 +32,7 @@ faq:
   - q: "Can an AI SEO service guarantee I appear in ChatGPT or AI Overviews?"
     a: "No. Nobody outside the platforms controls what an AI answer says, and Google says a page must be indexed and eligible to show with a snippet, on a site included in its Search generative AI features, and that meeting the requirements does not guarantee it will be served. Treat any guarantee as a red flag."
 published: 2026-10-26
-updated: 2026-12-10
+updated: 2026-12-22
 status: "published"
 ---
 Before you compare providers, find out which of the two meanings a proposal uses, because the deliverables, the risks and the way you measure them all differ. This guide sets out what Google documents, what research shows and what is just sales copy, then gives you questions to ask and red flags to watch for.

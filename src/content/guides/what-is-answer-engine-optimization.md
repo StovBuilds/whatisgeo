@@ -39,7 +39,7 @@ faq:
   - q: "Do I need special markup or an llms.txt file for AEO?"
     a: "Not for Google: its documentation says you do not need new machine-readable files, AI text files, markup or special schema.org structured data to appear in its AI features. llms.txt is a community proposal, and none of the platform documents cited on this page say they require it."
 published: 2026-10-18
-updated: 2026-12-10
+updated: 2026-12-22
 status: "published"
 ---
 Short answer: AEO is mostly the same work as good SEO, aimed at a new place where the answer appears. The platforms' own documentation asks for very little beyond letting their crawlers in and being indexable. Everything below is labelled as **platform documentation**, a **research finding** or **our recommendation**, so you can see what kind of claim each one is.

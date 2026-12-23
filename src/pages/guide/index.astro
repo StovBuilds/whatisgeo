@@ -31,10 +31,10 @@ const schema = { '@context': 'https://schema.org', '@graph': [
     <div class="lf-shell" data-page="guide">
       <FileRail page="guide" />
       <div class="lf-pane" data-lf-file={gf.count}>
-        <FileBar name="guide.md" meta={[`${gf.count} lines`, `${gf.words.toLocaleString('en-GB')} words`, `${gf.minutes} min read`, `Reviewed ${updated}`]} href="/guide.md" />
+        <FileBar name="guide.md" meta={[`${gf.count} lines`, `${gf.words.toLocaleString('en-GB')} words`, `${gf.minutes} min read`, `Updated ${updated}`]} href="/guide.md" />
         <article class="lf-doc" aria-label="guide.md" set:html={doc.html} />
-        <p class="lf-in lf-note">Reviewed <time datetime={updatedISO}>{updated}</time>.</p>
-        <div class="lf-sec lf-in"><SourceList sources={srcs} cited={doc.cited} note={`Reviewed ${updated}. Practical recommendations are distinguished from platform requirements and research findings.`} /></div>
+        <p class="lf-in lf-note">Updated <time datetime={updatedISO}>{updated}</time>.</p>
+        <div class="lf-sec lf-in"><SourceList sources={srcs} cited={doc.cited} note={`Updated ${updated}. Practical recommendations are distinguished from platform requirements and research findings.`} /></div>
       </div>
     </div>
   </main>

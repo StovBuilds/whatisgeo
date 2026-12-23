@@ -45,7 +45,7 @@ faq:
   - q: "Is Google Ads part of SEO?"
     a: "No. Google Ads is paid advertising, while SEO concerns unpaid results. Google states that it does not accept payment for crawling, indexing or ranking."
 published: 2026-10-18
-updated: 2026-12-10
+updated: 2026-12-22
 status: "published"
 ---
 Short answer: if a page cannot be crawled, indexed and understood, it will struggle in both classic search and AI answers, so the SEO basics come first. GEO adds a different target on top of them. You want to be named, quoted or described accurately inside an answer, and you need a different way to check whether that is happening.

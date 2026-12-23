@@ -38,7 +38,7 @@ faq:
   - q: "Do schema markup or llms.txt help me appear in AI Overviews?"
     a: "Google says structured data is not required for generative AI search, and you don't need AI text files such as llms.txt. It asks that any structured data you use matches the visible text."
 published: 2026-10-18
-updated: 2026-12-10
+updated: 2026-12-22
 status: "published"
 ---
 There is no position inside an AI Overview to climb, and no tag, form or setting that asks Google to include you. What you can control is whether a page qualifies to be used as a supporting link, and Google spells out those conditions in its own documentation.

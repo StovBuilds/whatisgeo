@@ -46,7 +46,7 @@ faq:
   - q: "Can any tool guarantee my site is cited by ChatGPT or Google AI Overviews?"
     a: "No. No tool controls what an engine writes. Google documents that a page must be indexed and eligible for a snippet, on a site included in its Search generative AI features, and that serving is not guaranteed."
 published: 2026-10-18
-updated: 2026-12-10
+updated: 2026-12-22
 status: "published"
 ---
 Before you compare products, work out which problem you have. You may not know whether AI answers mention you, you may suspect crawlers can't reach your pages, or you may need help with content. Each one needs a different kind of tool, and the platforms already give you some of the data free.

@@ -46,7 +46,7 @@ faq:
   - q: "How can I check whether AI bots are crawling my site?"
     a: "Search your server or CDN logs for the user-agent names the vendors document, and note which URLs they request. User-agent text can be faked, so check the request's IP address against the lists OpenAI, Anthropic and Perplexity publish."
 published: 2026-10-18
-updated: 2026-12-10
+updated: 2026-12-22
 status: "published"
 ---
 There is no single switch for "AI". OpenAI, Anthropic, Perplexity and Google each document separate crawlers for separate jobs, and each name gets its own group in your robots.txt. So decide bot by bot, based on what each one is for, then check your logs to see what actually arrives.

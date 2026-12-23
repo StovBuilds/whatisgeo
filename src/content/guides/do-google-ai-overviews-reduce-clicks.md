@@ -52,7 +52,7 @@ faq:
   - q: "Are clicks from an AI Overview higher quality?"
     a: "Google says they are, meaning people spend more time on the site, but it has not published the data behind that. The Agarwal and Sen field experiment found no difference in engagement on websites once a click happened."
 published: 2026-10-18
-updated: 2026-12-10
+updated: 2026-12-22
 status: "published"
 ---
 The studies that measure this agree on the direction and disagree on the size, because each one measures something different. The question that matters for you is whether it is happening to your queries, and only your own Search Console data can start to answer that.

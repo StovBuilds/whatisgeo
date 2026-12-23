@@ -45,7 +45,7 @@ faq:
   - q: "How long does it take to improve AI visibility?"
     a: "Nobody can honestly promise a timeframe. Google says crawling can take anywhere from a few days to a few weeks, and assistants change independently of anything you do. Judge progress against your own baseline."
 published: 2026-10-18
-updated: 2026-12-10
+updated: 2026-12-22
 status: "published"
 ---
 Start by measuring, because AI answers vary from one run to the next and you need a baseline to compare against. Then check crawler access, make your pages easy to quote, remove contradictions about your business across the web, and re-check the same way. Each step below says what kind of claim it rests on: a platform's own documentation, published research, or sensible practice.
