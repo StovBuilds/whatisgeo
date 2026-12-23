@@ -42,7 +42,7 @@ faq:
   - q: "How often should you review a GEO strategy?"
     a: "Set a regular rhythm you can keep; how often depends on your resources and how quickly you can act on what you find. Each review should be able to change something: the questions, the platforms or where effort goes."
 published: 2026-10-18
-updated: 2026-12-10
+updated: 2026-12-22
 status: "published"
 ---
 Write the decisions down before you touch a single page: a goal, a fixed set of buyer questions, the platforms you will check, what you will fix first and how you will review it. The rest of this page takes those decisions in order.

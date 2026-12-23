@@ -46,7 +46,7 @@ faq:
   - q: "Is Yoast SEO AI+ worth it, and how do I check its brand tracking numbers?"
     a: "That depends on whether you need weekly brand monitoring. On 30 October 2026 AI+ cost $358.80 a year excluding VAT and covered up to five questions per brand, analysed weekly across ChatGPT, Gemini, Claude and Perplexity. To check its findings, ask the same questions yourself and read the actual answers."
 published: 2026-10-30
-updated: 2026-12-10
+updated: 2026-12-22
 status: "published"
 ---
 Yoast's AI features do three different jobs. Some help you write: titles, meta descriptions and summaries. Some control what AI crawlers and agents can read on your site: the bot blocker, llms.txt and schema output. One, in the separate Yoast SEO AI+ plan, reports how AI assistants mention your brand. Everything below about the products comes from Yoast's own product, feature and release pages and its WordPress.org listing, read on 30 October 2026. Where we give advice, we say it is ours.

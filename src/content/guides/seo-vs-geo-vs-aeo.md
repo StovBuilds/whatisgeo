@@ -37,7 +37,7 @@ faq:
   - q: "Can anyone guarantee my site will be cited in an AI answer?"
     a: "No. Google describes indexing and snippet eligibility as what makes a page eligible, and says AI Overviews do not appear on every query. Good foundations improve your chances, and nobody can promise a citation."
 published: 2026-10-18
-updated: 2026-12-10
+updated: 2026-12-22
 status: "published"
 ---
 Short answer: treat SEO, AEO and GEO as three names for one job. That job is to be the page a system picks when someone asks a question, and to be easy to quote when it does. The labels help you describe where you want to appear. They are a poor reason to split your team, budget or plan three ways.

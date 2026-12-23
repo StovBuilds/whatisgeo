@@ -49,7 +49,7 @@ faq:
   - q: "Do AI Overview extensions or blocking rules stop working?"
     a: "They can. They are third-party tools that depend on how Google builds its results page or its URLs, and Google can change either without notice."
 published: 2026-10-18
-updated: 2026-12-10
+updated: 2026-12-22
 status: "published"
 ---
 Google's own help page is plain about it: AI Overviews are "a core Google Search feature" and "Features cannot be turned off." You can still get results without them, one search at a time with the Web filter or by default with a browser shortcut, and each method below is labelled by how far it depends on Google leaving things as they are.

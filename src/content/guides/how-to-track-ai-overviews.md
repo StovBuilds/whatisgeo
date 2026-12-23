@@ -46,7 +46,7 @@ faq:
   - q: "Why do I see different AI Overviews from other people for the same search?"
     a: "Google says AI Mode and AI Overviews are likely to show different links for the same query. In our experience wording, location, device and timing also make a difference, which is why a dated log tells you more than one screenshot."
 published: 2026-10-18
-updated: 2026-12-10
+updated: 2026-12-22
 status: "published"
 ---
 Search Console already counts AI Overview clicks and impressions, and GA4 already files those visits under Organic Search. Search Console's generative AI report does not split AI Overviews from AI Mode or show queries, so the missing piece is a record of when an AI Overview appears and whether it links to you, from your own checks or from a tool's sample.

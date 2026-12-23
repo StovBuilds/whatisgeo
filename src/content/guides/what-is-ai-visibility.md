@@ -41,7 +41,7 @@ faq:
   - q: "What is an AI visibility score?"
     a: "It is a number a vendor's tool calculates to sum up how you appear in AI answers. Each vendor defines and weights its own score, so a score only means something next to other scores from the same tool and method."
 published: 2026-10-18
-updated: 2026-12-10
+updated: 2026-12-22
 status: "published"
 ---
 Put simply, when someone asks ChatGPT, Perplexity, Claude or Google's AI features a question your business could answer, AI visibility covers whether you appear in the reply and whether the reply gets you right. The useful way to look at it is in three separate parts, because each one goes wrong for different reasons and needs a different fix.

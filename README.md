@@ -84,8 +84,8 @@ form's button is disabled and signups return 503. It never pretends to save an a
 
 Everything readers see is in `src/data/content.ts` (sections, UI strings, privacy
 notice) and `src/data/crawlers.ts`. The `site`, `updated` and `updatedISO` constants
-are the single source for the domain, publisher, contact address and review date.
-Change the review date only when the content has genuinely been reviewed.
+are the single source for the domain, publisher, contact address and last-updated date.
+Change the date only when the text has genuinely changed; the site says "Updated", not "Reviewed".
 
 ## Licence
 

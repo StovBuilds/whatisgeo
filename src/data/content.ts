@@ -93,8 +93,8 @@ export const ui = {
   "sourcesTitle": "Sources",
   "updatedLabel": "Last updated"
 } as const;
-export const updated = '10 December 2026';
-export const updatedISO = '2026-12-10';
+export const updated = '22 December 2026';
+export const updatedISO = '2026-12-22';
 export const publishedISO = '2026-09-14';
 export const site = {
   name: 'What is GEO',

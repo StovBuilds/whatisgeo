@@ -31,7 +31,7 @@ const schema = { '@context': 'https://schema.org', '@graph': [
   { '@type': 'Organization', '@id': org['@id'], name: site.publisher.name, url: site.publisher.url, logo: site.publisher.logo, email: site.publisher.email, sameAs: site.publisher.sameAs }
 ] };
 ---
-<Base title={g.fm.seoTitle ?? `${g.fm.title} | What is GEO`} description={g.fm.metaDescription ?? g.fm.summary} markdown={g.md} current="guides">
+<Base title={g.fm.seoTitle ?? `${g.fm.title} | What is GEO`} description={g.fm.metaDescription ?? g.fm.summary} markdown={g.md} current="guides" pageUpdated={fmtDate(g.fm.updated)}>
   <main id="main">
     <script is:inline type="application/ld+json" set:html={JSON.stringify(schema).replace(/</g, '\\u003c')} />
     <div class="lf-shell" data-page="article">
@@ -44,7 +44,7 @@ const schema = { '@context': 'https://schema.org', '@graph': [
         </ol></nav>
         <FileBar name={`${g.slug}.md`} meta={[`${file.count} lines`, `${fmt(file.words)} words`, `${file.minutes} min read`, `Updated ${fmtDate(g.fm.updated)}`]} href={g.md} />
         <article class="lf-doc" aria-labelledby="L1-title" set:html={doc.html.replace('<h1 class="lf-t"', '<h1 class="lf-t" id="L1-title"')} />
-        <p class="lf-in lf-note lf-disclaimer">Reviewed <time datetime={g.fm.updated}>{fmtDate(g.fm.updated)}</time>. General information about how AI search works, not a promise of placement in any AI answer. New to this? <a class="ds-text-link" href="/guide/">Start with the full guide</a>.</p>
+        <p class="lf-in lf-note lf-disclaimer">Updated <time datetime={g.fm.updated}>{fmtDate(g.fm.updated)}</time>. General information about how AI search works, not a promise of placement in any AI answer. New to this? <a class="ds-text-link" href="/guide/">Start with the full guide</a>.</p>
         {related.length > 0 && <nav class="lf-sec lf-in" aria-labelledby="next-title">
           <h2 class="lf-h2" id="next-title">Read next</h2>
           <ul class="lf-rows">{related.map(r => { const s = guideStats(r); return <li class="lf-row" data-kind="next"><a class="lf-row__t" href={r.url}>{r.fm.title}</a><p class="lf-row__s">{r.fm.summary}</p><span class="lf-row__m">{r.slug}.md · {fmt(s.words)} words · {s.sources} sources</span></li>; })}</ul>

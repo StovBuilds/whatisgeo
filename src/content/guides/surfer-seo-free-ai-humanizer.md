@@ -34,7 +34,7 @@ faq:
   - q: "What should I do instead of using a humanizer?"
     a: "Edit for substance: fact-check every claim, answer the query properly, add first-hand detail and have a named person stand behind the page. If the prose still reads stiff after that, a humanizer can serve as a final polish, followed by another accuracy check."
 published: 2026-10-21
-updated: 2026-12-10
+updated: 2026-12-22
 status: "published"
 ---
 Surfer's humanizer is free to try within a word limit, and Surfer markets it partly on getting past AI detectors. Nothing Google publishes treats a detector score as a ranking signal, so a humanised page succeeds or fails on the same things as any other page: whether it is accurate, original and useful.

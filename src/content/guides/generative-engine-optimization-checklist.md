@@ -50,7 +50,7 @@ faq:
   - q: "How do I know if the checklist worked?"
     a: "Put a fixed set of buyer questions to the same AI platforms on a regular schedule and record who is named, cited and how you are described. For Google, AI feature traffic is counted inside the Search Console Performance report's Web search type and also shown in a separate generative AI performance report."
 published: 2026-10-18
-updated: 2026-12-10
+updated: 2026-12-22
 status: "published"
 ---
 Work through it in order: first make sure the crawlers behind AI search can reach your pages, then that those pages are indexed and eligible for a snippet, then make each page easy to quote. Only the first two steps rest mainly on what platforms document; the content step leans partly on one research paper, and most of the rest is our recommendation, labelled as such.

@@ -40,7 +40,7 @@ faq:
   - q: "Is Gemini better than ChatGPT for SEO?"
     a: "We have no evidence to rank them. They reach web content in different ways, so test each one with your own buyer questions and compare the answers you actually get."
 published: 2026-10-18
-updated: 2026-12-10
+updated: 2026-12-22
 status: "published"
 ---
 Start by working out which Gemini your customers actually use, because Google documents each one in a different place and the controls differ. In every case Google describes, the web content Gemini uses comes through Google Search, so the work starts with ordinary crawlability and indexing. This page labels each claim. **Documented** means Google publishes it. **Researched** means a paper tested it, under conditions we state. **Recommended** is our own advice.

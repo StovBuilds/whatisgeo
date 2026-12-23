@@ -1,7 +1,7 @@
 ---
 title: "What is GEO MCP server: use this site from your AI assistant"
 description: "A free, read-only MCP server at whatisgeo.app/mcp. Connect Claude, ChatGPT, Cursor or VS Code and your assistant can search and read every page here."
-updated: "2026-12-22"
+updated: 2026-12-22
 ---
 <!-- copy: intro drafted by ScriptGrain in the whatisgeo.app voice profile (generation 34847705-81c1-46be-9657-0708c1ab341b), edited; setup steps checked against Anthropic and OpenAI docs 2026-11-02 -->
 

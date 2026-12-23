@@ -37,7 +37,7 @@ faq:
   - q: "Can I turn off AI Mode or AI Overviews?"
     a: "Searchers cannot switch AI Overviews off, but Google's Web filter shows only text links. Site owners can use nosnippet, max-snippet, data-nosnippet or noindex to limit what both features use, though these also affect ordinary results. To leave AI features without that, there is a Search generative AI control in Search Console. Blocking Google-Extended does not affect Search."
 published: 2026-10-18
-updated: 2026-12-10
+updated: 2026-12-22
 status: "published"
 ---
 The real difference is how people arrive. An AI Overview appears by itself on a results page when Google's systems decide it helps, while AI Mode is somewhere a person chooses to go, ask a question and keep following up. Everything below comes from Google's own documentation unless it says otherwise.

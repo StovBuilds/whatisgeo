@@ -42,7 +42,7 @@ faq:
   - q: "How do I measure my own GEO numbers instead of quoting others?"
     a: "Track Google search performance in Search Console, watch referrals from AI assistants in your analytics, and check a fixed set of buyer questions on each platform on a regular schedule. Log the date, platform, location and exact wording every time so the results stay comparable."
 published: 2026-10-18
-updated: 2026-12-10
+updated: 2026-12-22
 status: "published"
 ---
 Only a handful of the numbers quoted about GEO lead back to something you can open and check. Even those describe one benchmark, one browsing panel or one survey at one point in time, so use them as context for your own measurements and never as a forecast for your site. Nobody can guarantee that a page will be included in an AI answer, and no statistic changes that.

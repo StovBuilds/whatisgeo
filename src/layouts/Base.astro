@@ -16,10 +16,13 @@ interface Props {
   /** Fleet suggestions card above the footer; off on form pages. */ suggest?: boolean;
   /** Which top-bar route is this page (aria-current). */ current?: 'guide' | 'guides';
   /** Canonical path when it differs from this page's own. */ canonicalPath?: string;
+  /** This page's own last-updated date, "22 December 2026"; without it the header gives the main guide's. */ pageUpdated?: string;
 }
-const { title, description, noindex = false, markdown = '/guide.md', suggest = true, current, canonicalPath } = Astro.props;
+const { title, description, noindex = false, markdown = '/guide.md', suggest = true, current, canonicalPath, pageUpdated } = Astro.props;
 const canonical = new URL(canonicalPath ?? Astro.url.pathname, site.url);
-const reviewedShort = `Reviewed ${updated.replace(/^(\d+) (\w{3})\w* (\d{4})$/, '$1 $2 $3')}`;
+// "Updated", never "Reviewed": these are the dates the text last changed, not of a full re-check.
+const short = (d: string) => d.replace(/^(\d+) (\w{3})\w* (\d{4})$/, '$1 $2 $3');
+const updatedShort = pageUpdated ? `Updated ${short(pageUpdated)}` : `Guide updated ${short(updated)}`;
 const links = [
   { label: 'The guide', href: '/guide/', key: 'guide' },
   { label: 'All guides', href: '/guides/', key: 'guides' },
@@ -74,7 +77,7 @@ const wordmark = '<b>w</b>hat<b>i</b>s<b>g</b>eo<i>.</i>';
             </div>
           </nav>
           <div class="ds-marketing-nav__utilities">
-            <a class="ds-marketing-nav__status" href="/guide.md" data-status="version"><span class="ds-marketing-nav__status-text">{reviewedShort}</span></a>
+            <a class="ds-marketing-nav__status" href="/guide.md" data-status="version"><span class="ds-marketing-nav__status-text">{updatedShort}</span></a>
           </div>
           <button class="ds-marketing-nav__menu-toggle" type="button" aria-expanded="false" aria-controls="nav-drawer" aria-label="Menu">
             <svg class="ds-marketing-nav__icon ds-marketing-nav__icon--menu" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4h12M2 8h12M2 12h12"/></svg>
@@ -127,7 +130,7 @@ const wordmark = '<b>w</b>hat<b>i</b>s<b>g</b>eo<i>.</i>';
           <div class="ds-footer__legal">
             <div class="ds-footer__legal-start">
               <p class="ds-footer__copy">© {new Date().getFullYear()} What is GEO. Operated by {site.publisher.name}. {site.registration}</p>
-              <a class="ds-footer__status" href="/guide.md" data-status="ok">{reviewedShort}</a>
+              <a class="ds-footer__status" href="/guide.md" data-status="ok">{updatedShort}</a>
             </div>
             <div class="ds-footer__legal-end">
               <fieldset class="ds-footer__theme" role="radiogroup" aria-label="Theme">
