@@ -20,6 +20,8 @@ sources:
     url: "https://arxiv.org/abs/2311.09735"
   - label: "Aggarwal et al., GEO: Generative Engine Optimization, full paper (HTML, v3)"
     url: "https://arxiv.org/html/2311.09735v3"
+  - label: "OpenAI Help Center: ChatGPT search recommendation, ranking, and personalization (read 27 December 2026)"
+    url: "https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization"
 faq:
   - q: "Is ChatGPT search free?"
     a: "Yes. OpenAI's help centre says web search is available on ChatGPT Free, Go, Plus, Pro, Business, Enterprise and Edu, and to people who are not signed in, subject to each plan's usage limits (checked 18 October 2026)."
@@ -32,7 +34,7 @@ faq:
   - q: "Does blocking GPTBot keep me out of ChatGPT search?"
     a: "Not according to OpenAI. Its crawler page says each robots.txt setting is independent, so you can allow OAI-SearchBot for search while disallowing GPTBot, which collects content that may be used for training."
 published: 2026-10-18
-updated: 2026-12-10
+updated: 2026-12-27
 status: "published"
 ---
 For a site owner, the useful part is the citations. They are the only route by which ChatGPT sends a reader to your page. OpenAI documents one thing you control, crawler access, and says plainly that placement is not guaranteed.
@@ -50,7 +52,7 @@ It works on chatgpt.com and in the desktop and mobile apps. OpenAI also offers a
 There are two routes, and OpenAI documents both:
 
 - **ChatGPT decides.** The help centre says ChatGPT "may search the web automatically when your question would benefit from current information".
-- **The user asks.** People can pick Search from the tools menu, type / in the message box, or regenerate an answer with "Search the web".
+- **The user asks.** On chatgpt.com, people can select + in the message box and choose Web search, or type @ and select it there. If ChatGPT has already answered without searching, they can ask it to search the web in a follow-up message.
 
 OpenAI does not publish a list of what triggers an automatic search, so treat any list you see elsewhere as guesswork. What follows for you is simple: if ChatGPT answers a question from what it already knows, no search happens and no page gets a citation, however good your site is. For how this fits into AI answers generally, see [how AI answers happen](/guide/#how-it-works).
 
@@ -60,12 +62,28 @@ OpenAI's help article describes the parts that matter to a site owner:
 
 1. **It rewrites the question.** When ChatGPT search uses other search providers, it "typically rewrites your query into one or more targeted queries". After reviewing the first results, it may send further, more specific queries.
 2. **It draws on outside search providers and partners.** The launch post says ChatGPT search "leverages third-party search providers, as well as content provided directly by our partners". The help article names Microsoft and Shopify among the providers whose privacy policies apply.
-3. **It uses location.** ChatGPT may estimate a user's general location from their IP address and pass that general location to search providers. A question like "good restaurants near me" can become "top restaurants San Francisco". If memory is turned on, saved memories can shape the rewritten query too.
+3. **It uses location.** ChatGPT may estimate a user's general location from their IP address and pass that general location to search providers. A question like "good restaurants near me" can become "top restaurants San Francisco". If Memory is on, what it remembers about the person can shape the rewritten query too.
 4. **It writes an answer with citations.** Responses that use search may include citations, and a Sources button lists the cited pages and other relevant links.
 
-This tells you two things. First, your page has to be findable by the searches ChatGPT runs, which partly means ordinary search indexes. Second, two people asking the same question from different places, or with different memories saved, may see different sources. One screenshot of "what ChatGPT says about us" is an anecdote.
+This tells you two things. First, your page has to be findable by the searches ChatGPT runs, which partly means ordinary search indexes. Second, two people asking the same question from different places, or with different things in Memory, may see different sources. One screenshot of "what ChatGPT says about us" is an anecdote.
 
-OpenAI also says it "ranks search results using multiple factors intended to help users find relevant, reliable information". It does not say what those factors are.
+## How does ChatGPT search rank results?
+
+OpenAI's help article on ranking says "Several factors can influence which results appear and how prominently they are displayed." It names three, with an example for each (read 27 December 2026):
+
+- **Relevance:** "How closely a web page matches the subject of your search." Ask about seasonal allergies, and a page about them may rank higher than a general page about respiratory conditions.
+- **Recency:** "How up to date the information is." OpenAI adds that "Recent information may carry more weight when searching for train delays or election results."
+- **Intent:** "How well a result addresses what you're trying to accomplish." Ask how to renew your passport and a step-by-step guide may rank higher. Ask where to apply online and the renewal form itself may appear first.
+
+Other companies' systems play a part too. When ChatGPT search works with other search providers, "Their ranking systems can influence the order of related links in the Sources panel."
+
+The article leaves a lot out. It gives no weights for the three factors, does not say the list is complete and does not tell site owners what to change. Read it as a description of a good result. Anyone selling a scoring formula has added something OpenAI did not say.
+
+### Why do two people see different results?
+
+OpenAI says "Your location and, when enabled, preferences from Memory may also influence these queries." Memory is off by default for users in the EEA. Turning it off does not make a search neutral: earlier messages in the same chat, custom instructions, connected apps and location can still affect it.
+
+So when someone says they "rank first" in ChatGPT search, the fair question is: first for whom, and where?
 
 ## Is ChatGPT search a search engine like Google?
 
@@ -113,7 +131,7 @@ There is no OpenAI console for this, so you check by hand and keep records. This
 1. Write down the questions your customers actually ask.
 2. Ask them in ChatGPT with Search turned on, and note whether a search ran, whether you were cited, and who was cited instead.
 3. Check your server logs for OAI-SearchBot visits. Visits show the crawler can reach you. They do not show you are being cited.
-4. Repeat the same questions on a regular schedule, because answers change with location, memory and time.
+4. Repeat the same questions on a regular schedule, because answers change with location, Memory and time.
 
 One check is a snapshot; a series of checks shows a trend. The guide on [how to measure AI visibility](/how-to-measure-ai-visibility/) sets out a fuller method, and [what is AI visibility](/what-is-ai-visibility/) explains the term.
 

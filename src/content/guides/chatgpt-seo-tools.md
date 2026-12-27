@@ -22,6 +22,8 @@ sources:
     url: "https://developers.google.com/search/blog/2023/02/google-search-and-ai-content"
   - label: "Aggarwal et al., GEO: Generative Engine Optimization (KDD 2024)"
     url: "https://arxiv.org/abs/2311.09735"
+  - label: "OpenAI Help Center: ChatGPT search recommendation, ranking, and personalization (read 27 December 2026)"
+    url: "https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization"
 faq:
   - q: "Is ChatGPT an SEO tool?"
     a: "It is a general assistant that can help with SEO tasks such as drafting, rewriting and analysing text you give it. It has no view of your rankings or Search Console data unless you supply them, so treat anything it says about your positions as unverified (our recommendation)."
@@ -34,7 +36,7 @@ faq:
   - q: "Does Google penalise content written with ChatGPT?"
     a: "Google says appropriate use of AI or automation is not against its guidelines and that it rewards high-quality content however it is produced. Using AI to generate many pages without adding value for users may breach its spam policy on scaled content abuse, and Google says to fact-check AI content before publishing."
 published: 2026-10-20
-updated: 2026-12-10
+updated: 2026-12-27
 status: "published"
 ---
 Work out which job you need before you compare anything. If you want help writing and analysing SEO material, ChatGPT itself is the tool and its limits come from what it can see. If you want to know whether ChatGPT recommends you, you need a separate check that asks it questions and records the answers.
@@ -93,8 +95,8 @@ Its limits:
 1. **It shows what happened without the reason.** The cause is still yours to work out (recommended).
 2. **It only covers the prompts it was given.** Real buyers phrase questions in ways no list fully predicts (recommended).
 3. **One reading is a sample.** Because answers shift between runs and wording, look at results over time before drawing conclusions (recommended).
-4. **Your customers may see something else.** Documented: OpenAI says ChatGPT may use an approximate location based on the user's IP address, and saved memories if memory is on, when it rewrites a search query. A tool's results show one view among many.
-5. **It cannot guarantee inclusion.** Documented: OpenAI's help article says ChatGPT ranks search results using multiple factors and that placement is not guaranteed. No tool can change that.
+4. **Your customers may see something else.** Documented: OpenAI says ChatGPT may use an approximate location based on the user's IP address, and what it remembers about them if Memory is on, when it rewrites a search query. A tool's results show one view among many.
+5. **It cannot guarantee inclusion.** Documented: OpenAI's help article says ChatGPT ranks search results using multiple factors and that placement is not guaranteed. Its separate article on ranking names relevance, recency and intent, without saying how much each one counts. No tool can change that.
 
 Our guide on [how to measure AI visibility](/how-to-measure-ai-visibility/) sets out a method, and the [measurement section](/guide/#measurement) of our main guide is the short version.
 
@@ -125,7 +127,7 @@ A free manual check (recommended):
 
 1. Confirm your robots.txt allows OAI-SearchBot and your host or CDN is not blocking it.
 2. Write a handful of questions a real customer would ask before buying what you sell.
-3. Ask them in ChatGPT with search switched on. OpenAI's help article says you can choose Search from the tools menu, or type / in the message box and select Search.
+3. Ask them in ChatGPT with search switched on. OpenAI's help article says you can select + in the message box and choose Web search, or type @ and select it there.
 4. Note whether you are named, whether you are linked, and which sources are cited. Open those sources.
 5. Repeat on another day and with different wording, and compare.
 
