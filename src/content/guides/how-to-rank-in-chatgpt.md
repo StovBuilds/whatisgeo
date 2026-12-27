@@ -19,6 +19,8 @@ sources:
     url: "https://arxiv.org/html/2311.09735v3"
   - label: "RFC 9309: Robots Exclusion Protocol"
     url: "https://www.rfc-editor.org/rfc/rfc9309"
+  - label: "OpenAI Help Center: ChatGPT search recommendation, ranking, and personalization (read 27 December 2026)"
+    url: "https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization"
 faq:
   - q: "How do I get my website to show up in ChatGPT answers?"
     a: "You can make your site eligible and improve your odds, but you cannot force it. OpenAI says to allow OAI-SearchBot in robots.txt and let its published IP addresses through your host or CDN. After that, clear pages that ordinary search can find give ChatGPT search something to cite."
@@ -31,7 +33,7 @@ faq:
   - q: "Can I pay to rank higher in ChatGPT?"
     a: "OpenAI's documentation mentions ads on ChatGPT, but nothing we read says paying changes which sources ChatGPT search cites. OpenAI's help centre says placement in search results is not guaranteed, so be wary of anyone who sells guaranteed placement."
 published: 2026-10-18
-updated: 2026-12-10
+updated: 2026-12-27
 status: "published"
 ---
 "Rank" is a search engine word. Google shows an ordered list of results. ChatGPT gives one answer, sometimes with citations, and OpenAI's own help centre says that placement in its search results is not guaranteed. A better question is what makes your site eligible to be cited, and what improves the odds once it is.
@@ -61,7 +63,13 @@ Three more documented points matter here:
 - **Changes are not instant.** OpenAI says it can take around 24 hours after a robots.txt update for its search systems to adjust.
 - **Eligibility has two parts.** The help centre says that to make a site eligible, you should allow OAI-SearchBot to crawl it and confirm that your host or content delivery network (CDN) allows traffic from OpenAI's published search bot IP addresses.
 
-On ranking itself, OpenAI says only that ChatGPT "ranks search results using multiple factors intended to help users find relevant, reliable information" and that placement is not guaranteed. It does not publish those factors. Anyone selling a ChatGPT "ranking formula" is guessing, whatever they call it.
+On ranking itself, OpenAI says ChatGPT "ranks search results using multiple factors intended to help users find relevant, reliable information" and that placement is not guaranteed. A separate help article on ranking, read on 27 December 2026, names three of those factors:
+
+- **Relevance:** "How closely a web page matches the subject of your search."
+- **Recency:** "How up to date the information is."
+- **Intent:** "How well a result addresses what you're trying to accomplish."
+
+The article gives no weights, does not say the list is complete and does not tell site owners what to do about it. Anyone selling a ChatGPT "ranking formula" is still guessing at the rest. For OpenAI's examples of each factor, see [how ChatGPT search ranks results](/chatgpt-search/#how-does-chatgpt-search-rank-results).
 
 ## Step 1: make sure OAI-SearchBot can reach you
 
@@ -122,7 +130,7 @@ None of this is clever, and it helps human readers whether or not a model ever c
 
 ## What you cannot control, and claims to ignore
 
-You cannot control whether ChatGPT decides to search for a given question, which sources it picks or how it weighs them. Answers also vary by user. OpenAI says ChatGPT may use a person's approximate location and, if memory is turned on, their saved memories when rewriting a search query.
+You cannot control whether ChatGPT decides to search for a given question, which sources it picks or how it weighs them. Answers also vary by user. OpenAI says ChatGPT may use a person's approximate location and, if Memory is on, details it remembers about them when rewriting a search query. With Memory off, earlier messages in the same chat, custom instructions and connected apps can still affect a search.
 
 Treat these claims as red flags:
 

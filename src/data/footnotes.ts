@@ -174,6 +174,7 @@ export const footnotes: Record<string, Footnote[]> = {
     { phrase: "search results and citations can be incomplete, outdated, or incorrect", source: 2 },
     { phrase: "The help centre says that, to make a site eligible, you should allow OAI-SearchBot", source: 2 },
     { phrase: "OpenAI's own words are", source: 2 },
+    { phrase: "OpenAI's help article on ranking says", source: 6 },
   ],
   'chatgpt-seo-tools': [
     { phrase: "Google's guidance on generative AI content warns that generative models predict a likely sequence of words from their training data", source: 3 },
@@ -183,7 +184,8 @@ export const footnotes: Record<string, Footnote[]> = {
     { phrase: "OpenAI's help centre says responses that use web search may include citations", source: 2 },
     { phrase: "OpenAI's help article says ChatGPT ranks search results using multiple factors and that placement is not guaranteed", source: 2 },
     { phrase: "Its help article adds that to make a site eligible for search results, you should allow OAI-SearchBot", source: 2 },
-    { phrase: "OpenAI's help article says you can choose Search from the tools menu, or type / in the message box and select Search", source: 2 },
+    { phrase: "OpenAI's help article says you can select + in the message box and choose Web search", source: 2 },
+    { phrase: "Its separate article on ranking names relevance, recency and intent", source: 6 },
   ],
   'claim-business-in-chatgpt': [
     { phrase: "OpenAI puts ChatGPT at 1.2 billion weekly users", source: 1 },
@@ -431,6 +433,7 @@ export const footnotes: Record<string, Footnote[]> = {
     { phrase: "Responses that use web search may include citations", source: 2 },
     { phrase: "The help centre says that to make a site eligible, you should allow OAI-SearchBot to crawl it", source: 2 },
     { phrase: "ranks search results using multiple factors intended to help users find relevant, reliable information", source: 2 },
+    { phrase: "A separate help article on ranking, read on 27 December 2026, names three of those factors", source: 6 },
     { phrase: "OpenAI's help centre says ChatGPT search sometimes works with other search providers", source: 2 },
     { phrase: "The article lists Microsoft's privacy statement among the providers' policies", source: 2 },
     { phrase: "OpenAI says people who are not signed in can also use web search", source: 2 },
